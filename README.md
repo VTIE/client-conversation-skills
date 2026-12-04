@@ -126,7 +126,7 @@ The tests use one invented seller and client so results are comparable:
 
 To make a skill yours, replace the sample offer and numbers in it with your own, then re-run its test file with your numbers in the facts block.
 
-Where a situation needs a fact the test does not give, the answer should use a bracketed slot such as `[name]` rather than invent one. Each test file ends with a Baseline log. First run (03 Dec 2026): 43 skills x 5 situations, all passed (the start-here skill was added after and is logged in its own file), but every run was self-graded by the agent that wrote the answers, so treat it as a smoke test, not independent proof. Many passes depend on bracketed slots or two-message answers; the gaps seen are logged in each file and not yet applied.
+Where a situation needs a fact the test does not give, the answer should use a bracketed slot such as `[name]` rather than invent one. Each test file keeps its history: a first run, then edits and re-runs by different agents. Latest state (04 Dec 2026): every skill passed a cold re-run (5 of 5 situations), and a separate grader who saw only the situations and the written replies then flagged invented facts, promised results and unsendable replies. Those found real faults, which were fixed and re-tested. Treat the results as a strong smoke test, not independent proof: every runner and grader was an AI agent. Many passes depend on bracketed slots or two-message answers, and small wording gaps found in the last rounds are logged in each file and not yet applied.
 
 ## House rules the skills follow
 
@@ -154,9 +154,9 @@ No. It isn't legal, financial or career advice. Have a lawyer read any contract 
 
 ## Limits
 
-- Tests are self-graded by the agent that wrote the answers, so they catch obvious breakage, not subtle weakness.
+- Tests were run and graded by AI agents (the grader separate from the runner), not by independent humans, so they catch obvious breakage and invented facts, not subtle weakness.
 - The examples assume a small service business selling to other businesses. Adjust for your market, culture and relationship.
-- Gaps found during testing are logged in each test file and not yet applied to the skills.
+- The most recent small gaps found during testing are logged in each test file and not yet applied.
 
 ## Credits and sources
 
@@ -167,6 +167,8 @@ The moves are written in new words from well-known books and common professional
 MIT, see [LICENSE](LICENSE).
 
 Found a wrong or weak line in a skill? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Want the research-backed version, where every tip is cited and rated for strength? See the sibling repo [evidence-skills](https://github.com/VTIE/evidence-skills).
 
 ## All 44 skills
 
