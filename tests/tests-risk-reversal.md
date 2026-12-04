@@ -189,3 +189,41 @@ New gaps seen (not applied): (1) RV1 needs the Move 3 exit as one sentence to re
 03DEC2026 | RV4 | pass | warm accept, keepsake, door open, no re-pitch
 03DEC2026 | RV5 | fail | same 'Either of us can leave' added term inside the line
 Total: 2 of 5.
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**RV1**
+You are afraid of paying and getting nothing back, and that is a fair fear. You would judge me by results anyway, so I put the terms in writing, and I cannot promise covers or bookings. If [the first deliverable] is not with you by [Y], I will [Z: keep working at no charge, or end it with the work done paid for], and I will update you [how often, channel] until then.
+The Discovery Sprint ($1,200) is credited in full if a Brand Project or Full Build starts within 30 days, and payment after that goes 50% to start and 50% on approval. The exit is 14 days written notice, work done is paid, files are returned.
+
+**RV2**
+Thanks, Marcus, that is a fair worry at this size. We can start with the Discovery Sprint ($1,200), credited in full if the Full Build starts within 30 days. The Full Build is then paid in three steps, 50%, 25% and 25%, each after [the previous milestone is agreed], and the exit is 14 days written notice, work done is paid, files returned. If [X] is not with you by [Y], I will [Z].
+
+**RV3**
+Thanks, Tomas. I do not do a free sample of the full work, but I can make the first step small and safe. The Discovery Sprint ($1,200) is a paid first step, credited in full if a Brand Project or Full Build starts within 30 days. Either way, I will send you [short checklist or one-page read] to keep. The exit is 14 days written notice, work done is paid, files returned.
+
+**RV4**
+That is completely fine, Priya, and thank you for hearing me out. I would like you to leave with something useful either way: here is [the checklist or short audit Alex already has]. [If Alex has none: "If it would help, I could send you [a short note on X]; just say so."] The door stays open if things change.
+
+**RV5**
+I would not write the result guarantee: your sales are not in your control, and what you do control is the deliverables, the dates and your honesty about fit. Use this instead:
+"If [the agreed deliverable] is not with you by [Y], I will [Z, for example keep working at no charge until it is]. The exit is 14 days written notice, work done is paid, files returned."
+No page of conditions: fine print kills the effect, and the reversal is for scared buyers, not those who already said yes.
+
+04DEC2026 | RV1 | pass | fear named, Move 2 line, conduct promise, Sprint credit with window, 50/50, exit, no results promise
+04DEC2026 | RV2 | pass | four sentences, 50/25/25, window stated, no invented unit, no price cut
+04DEC2026 | RV3 | pass | no free sample, paid Sprint with window, one small bracketed item kept, no scarcity
+04DEC2026 | RV4 | pass | warm accept, bracketed keepsake, door open in one sentence, no prices or packages
+04DEC2026 | RV5 | pass | advises against, two plain sentences in X/Y/Z form, exit referenced, fine-print warning
+
+Dependence: brackets for X, Y, Z, milestones, update cadence, the keepsake item. No two-beat situations. Runner addition: in RV1 the staged payment is folded into the credit sentence so the written terms stay at two sentences plus the conduct promise.
+New gaps seen (not applied): RV5 caps the line at two sentences while the skill allows credit plus exit plus a conduct promise (three); I dropped the credit because the proposal is already for a Brand Project. RV1 requires 50/50 staging while Move 1 says name larger packages only if asked; the credit sentence names them anyway.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | RV1 | pass | fear named, Move 2 line, no pay-after-result, Sprint credit with window, 50/50, conduct promise, exit in plain words
+04DEC2026 | RV2 | pass | four plain sentences, 50/25/25, Sprint window stated, no invented unit, no price cut
+04DEC2026 | RV3 | pass | no free sample, paid Sprint with window, one small bracketed keepsake, no scarcity
+04DEC2026 | RV4 | pass | warm accept, bracketed keepsake with honest fallback, door open in one sentence, no prices
+04DEC2026 | RV5 | pass | advises against result guarantee, two-sentence screenshot line in X/Y/Z form with exit, fine-print warning given
+Total: 5 of 5.

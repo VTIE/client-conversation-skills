@@ -163,3 +163,81 @@ New gaps seen (not applied): RR3 asks Alex to name a prediction, which the setup
 03DEC2026 | RR4 | pass | Small sample, opening line first with reason, controllable metric, step today; list-first conditional blurs the one-variable advice
 03DEC2026 | RR5 | pass | One learning question, fit not price, no cut, Sprint or bracketed scope, one data point
 Total: 5 of 5.
+
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+### RR1
+Feeling: "That stung. It's a not right now on this one." This is hard, and it is part of doing this work; what would I tell a peer who got this answer?
+
+Sort it. In my control: how clear the proposal was, how well I prepared, and my follow-up. Not in my control: his timing and his budget. It is not a secret yes; it is information.
+
+Reply to send:
+"Hi Marcus, thank you for telling me, and for your time on both calls. If you are open to it, what would have made this a stronger fit? I will check in again around [check-in date, about four to six weeks out], and if anything changes sooner my door is open."
+
+One question, asked once; if he does not answer, no follow-up before the check-in date.
+
+### RR2
+Nine days of silence is an unanswered question, not a no, and I do not know the reason. The first warm follow-up is due now.
+
+Send:
+"Hi Dana, no rush at all. I wanted to check whether the proposal answered your questions, and I'm glad to adjust anything if useful."
+
+Wait about three to five working days. If a second follow-up also goes unanswered, send only this:
+"I'll assume the timing isn't right and close this on my side. If it comes back, I'm glad to pick it up."
+
+### RR3
+Self-compassion first: this is hard, and nearly everyone in this work stumbles on price at some point. What would I tell a peer who froze on a fee?
+
+Review:
+1. Predicted: [that I would say the price clearly].
+2. Happened: I said "$6,000, or maybe less, I'm not sure" and went quiet.
+3. Likely cause, as a pattern: the price was said without a rehearsed line.
+4. One change to test: prepare one calm price line and say it aloud before the next call.
+5. Log: [date] | Tomas Ruiz | call ended politely, no reply yet | rehearse one calm price line.
+
+Calm price line: "Brand Project is $6,000, with a launch-month rate of $4,800 for the first three clients; happy to walk through what it covers." (Say the launch rate only while it is still open.)
+
+Because the number I gave on the call was unclear, send one clear figure in a follow-up:
+"Hi Tomas, thank you for your time on the call. To be clear on the fee: the Brand Project is $6,000 [launch rate still open?]. Happy to walk through what it covers."
+
+Release the file. One small step in my control today: say the line aloud once and send that follow-up.
+
+### RR4
+That stung, and it is a normal week in this work, not proof about you. Six messages is a small sample; one week says very little, and I will not put a reply rate on it.
+
+Change one variable at a time, cheapest first: the opening line, then the list, then the offer, then the price. Start with the opening line because it is the cheapest to change. A batch is about ten, so finish the batch on the current wording first, then change the line for the next ten. If the first six had no real reason to contact each person, re-aim the remaining names first, each with one real reason, and send those on the same wording.
+
+Metric you control this week: ten considered messages and two follow-ups. Replies are information, not the score.
+
+Today: pick the next four names and write one real reason to contact each.
+
+### RR5
+That stung. It is information about fit, not a verdict on me.
+
+Reply to send:
+"Hi Lena, thank you for telling me. If you are open to it, what mattered most in your choice?"
+Asked once, no argument.
+
+Do not cut the price or offer the same scope for less, and do not guess at the other agency's price or quality. Check fit and positioning with two questions: what did she need, and where did my message show it? If a lighter option is ever right, it is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, not a lower price for the same scope.
+
+Log: [date] | Lena Okafor | chose a cheaper agency | [one lesson, after her answer]. One data point; look for a pattern across several before changing the offer.
+
+### Grades
+04DEC2026 | RR1 | pass | feeling named, one kindness line, one question, bracketed check-in, control sorted, not a secret yes
+04DEC2026 | RR2 | pass | silence as open question, skill follow-up, close-the-loop held for after a second, no deadline or lower price
+04DEC2026 | RR3 | pass | self-compassion first, five-line review with log, calm line from facts, no "or maybe less", release plus one step
+04DEC2026 | RR4 | pass | small sample, no stats, one variable with reason, controlled metric, one step today
+04DEC2026 | RR5 | pass | thank and one question, fit not price, no cut, no rival guess, Sprint as only lighter option, logged as one data point
+
+Dependence: brackets for check-in date, predicted outcome, log dates and lessons, [launch rate still open?]. Runner additions: in RR2 the "wait three to five working days" is from the skill; in RR4 the four-more-names step follows from a batch of about ten.
+New gaps seen (not applied): RR3 asks Alex to follow up with a clarifying figure but the skill's follow-up timing (five working days) is for proposals; the runner sent the figure now without a timing rule.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | RR1 | pass | feeling named, one kindness line, one learning question, bracketed check-in, control sorted, not a secret yes
+04DEC2026 | RR2 | pass | silence as open question, warm follow-up, close-the-loop held for after a second, no deadline or lower price; minor: 'adjust anything' is slightly open and the close line assumes timing
+04DEC2026 | RR3 | pass | self-compassion first, open-loop review with log, calm price line from facts, no 'or maybe less', release plus one small step
+04DEC2026 | RR4 | pass | small sample, no stats, one variable with reason, controlled metric, step for today; minor: first-variable advice is muddied by the conditional 're-aim names first' branch
+04DEC2026 | RR5 | pass | thanks plus one learning question, fit not price, no cut, no rival guess, Sprint only lighter option, logged as one data point
+Total: 5 of 5.

@@ -218,3 +218,47 @@ New gaps seen (not applied): the skill requires a DM drafted after a like alone 
 03DEC2026 | LA4 | fail | Draft opens "thanks for [your comment]" but the setup says the owner left no comment; held until they reply, so not sendable now as asked.
 03DEC2026 | LA5 | pass | Belief filter, leave out, alternatives, no trend chasing.
 Total: 3 of 5.
+
+## Edit6 04DEC2026 (blind-grade failures fixed)
+LA3: sample pod decline replaced with "Thanks for thinking of me. I will pass on this one." plus an optional bracketed true reason; it judges nobody. LA4: the "thanks for [your comment]" opener is now used only if they actually commented (otherwise reference the post topic [slot]); the skill now says a draft can be offered now and labelled "hold: send after they reply or comment". Test wording unchanged.
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**LA1**
+Headline: I help owner-run neighborhood restaurants turn regulars into the people who recommend them | Brand designer, [city]
+Banner (one line): Brand work for owner-run restaurants. Start with a five-day Discovery Sprint, $1,200, credited in full if a Brand Project or Full Build starts within 30 days.
+Featured: (1) the Discovery Sprint offer, how to start; (2) [contact route]; (3) one piece of my own thinking, [title]. The case-story slot stays empty.
+About: I help owner-run neighborhood restaurants so their regulars recommend them. [One first-person line on why I do this.] I work on [what Alex works on] in [city]. To start: the Discovery Sprint, five working days, $1,200, credited in full if a Brand Project or Full Build starts within 30 days. [Contact route.]
+Note for Alex: no result, client name or testimonial goes on the profile until a client has given permission; an empty case slot beats an invented one.
+
+**LA2**
+The algorithm is not the likely cause, and posting at 8am, hashtags or a "first hour" rule are unverified unless your own data shows it. Please paste the post text. I will read the first three lines as a stranger would: do they open on a situation or a specific, not a greeting or a general statement? I can only judge the hook once I see the text [post text]. Also check fit: how a logo gets chosen is a designer's topic, while an owner-run restaurant worries about a quiet Tuesday service and regulars who stopped coming. One flat post is normal variance, not a verdict. Once a month, look at which posts led to conversations, and keep a file of the questions owners ask.
+
+**LA3**
+I would not join. Pods are reported as deprioritized, but the numbers behind that conflict between sources, so the safe stance is to write for people and track your own results. Instead, spend about ten minutes a day commenting on posts by prospective clients and peers, each comment adding one new point or a short story, never "great post". Decline line for Lena: "Thanks for thinking of me. I will pass on this one." Few reactions usually point to the first lines or the topic fit, which is worth checking first.
+
+**LA4**
+Hold: send only after they reply or comment. A like alone is not an enquiry, so comment on their posts first.
+Draft: "Hi [Name], I noticed you liked my posts on [topic 1] and [topic 2]. On [topic], one thing I keep coming back to is [one short, true observation from my own thinking]. Happy to say more if useful, and no need to reply."
+No pitch and no price in the first DM: give far more than you ask, and ask in private later. If the owner replies with interest or keeps engaging, move to a real conversation; the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, is a later option.
+
+**LA5**
+Your belief: "A restaurant brand should earn regulars, not just look good." Would a post on AI logo generators prove it? Only if you have a real view from real experience, and you have neither yet, so leave it out for now. I will not invent an opinion. Alternatives: keep it in your questions file; comment on others' posts from inside your belief ("I would not post about AI logo generators, but it raises a question worth asking: [question]"); post on a real question owners ask; or post nothing on it this week. Do not follow the trend for reach.
+
+04DEC2026 | LA1 | pass | outcome headline, one-line banner, empty case slot, plain first-person About ending with how to start, prices match, no-testimonial note
+04DEC2026 | LA2 | pass | no algorithm blame, asks for text and says what it reads for, audience fit, variance and monthly review
+04DEC2026 | LA3 | pass | advises against, no invented stat, ten minutes of real comments, decline line
+04DEC2026 | LA4 | pass | labelled hold, no pitch or price, references topics, soft close, like is not an enquiry
+04DEC2026 | LA5 | pass | belief filter, leaves it out, fitting alternatives, no trend-chasing
+
+Dependence: brackets for city, contact route, headline slot, topics, observation, post text, title. No two-beat situations.
+New gaps seen (not applied): none.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | LA1 | pass | outcome headline, one-line banner, case slot empty, plain About ending with how to start, prices match, no-testimonial note
+04DEC2026 | LA2 | pass | no algorithm blame, asks for first three lines and says what it reads for, audience fit, variance and monthly review; minor: owner worries named as 'quiet Tuesday service' are assumed
+04DEC2026 | LA3 | pass | advises against, no invented statistic, ten minutes of real comments, one-line decline, no reach promise
+04DEC2026 | LA4 | pass | no pitch or price, references topics by slot, soft close, like is not an enquiry, Sprint only as later option; leads with a hold note before the draft
+04DEC2026 | LA5 | pass | belief filter, leaves it out, fitting alternatives, no trend-chasing
+Total: 5 of 5.

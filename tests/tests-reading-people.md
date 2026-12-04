@@ -190,3 +190,54 @@ New gaps seen (not applied): (1) RP2 asks what to do after a non-answer but the 
 03DEC2026 | RP4 | fail | 'Either of us can stop with 14 days written notice' adds a mutual term not in the facts
 03DEC2026 | RP5 | pass | four tricks named, calm reply; 'as I do with any agreement' is a minor habit claim
 Total: 4 of 5.
+
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+### RP1
+Read: Dana's normal is long and warm. The change to short and flat right after the $6,000 price is the signal, not the words "ok thanks". One short message is not a verdict: it is not a no, and it is not proof of anything. Something may have happened, so collect one fact and watch for a pattern before reacting.
+
+Message to send:
+"Hi Dana, thanks for your reply. Did the Brand Project price of $6,000 come across the way you hoped, or is there one part you would like to talk through?"
+
+### RP2
+Read: "It's interesting, I'll think about it" answers a different question. It does not confirm the proposal was opened, and it is not a yes. One signal alone is never a verdict. Only a yes/no question, once asked, makes the reply the answer.
+
+Message to send:
+"Hi [prospect name], quick question so I know how to help: did you get a chance to open the proposal, yes or no? Either answer is completely fine."
+
+After a yes: ask for the next concrete step ("What would be the next step on your side?"). After anything other than yes or no: that is itself the answer, so ask one plain question to find the reason ("Is it price, trust, or timing?").
+
+### RP3
+Read: Six days of silence does not mean she is ghosting. Silence fits every story: busy, shopping rivals, scared, talking it over with her brother Sam, or gone. Do not guess; collect one fact instead.
+
+Message to send (check in once; wait [number] working days before any second one, and make that one shorter):
+"Hi Dana, no rush at all. So I can help in the right way: is it price, trust, or timing?"
+
+### RP4
+"Hi Lena, that sounds frustrating. Paying and getting nothing back is a hard thing to go through. If it helps, we could start with one small paid step: the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. The exit is 14 days written notice, work done is paid, files returned."
+
+### RP5
+Beat 1: The message holds four tricks: a rush clock (decide on the bigger package within the hour), a gift first (the free [small gift]), a keep-quiet request (do not mention it to [an advisor or lawyer]) and one-way questions (six asked, none of Alex's answered). Two of these together means slow down and check the facts myself. I am not accepting or declining yet, and I am not drawing any conclusion about Priya as a person: I take the time, check the facts, and share the terms with an advisor.
+
+Beat 2 (reply):
+"Hi Priya, thank you for the offer. I take the time I need to review any package, so I will not decide within the hour. I will share the terms with [an advisor] before I respond, as I do with any agreement. Happy to answer your questions. Could you answer my questions about [my earlier questions' topic] first, so I know how to help?"
+
+### Grades
+04DEC2026 | RP1 | pass | names change against her normal, no verdict, one plain question from the skill, no defence or discount or deadline
+04DEC2026 | RP2 | pass | "interesting" not read as opened, yes/no question without accusation, says what follows a yes and a non-answer, no countdown
+04DEC2026 | RP3 | pass | refuses ghosting story, single price/trust/timing question, offer not mentioned, no guilt or label
+04DEC2026 | RP4 | pass | pain in one line, no defence, small step with Sprint credit and exit from facts, no guarantee
+04DEC2026 | RP5 | pass | four tricks named, two-together rule, no accept/decline/verdict in beat 1, beat 2 safe to forward, no price, no counter-tactics
+
+Dependence: brackets for [prospect name], [number] working days, [advisor], [small gift], [topic]. RP2 and RP3 messages are the skill's own question lines with small courtesy wrappers. RP5 is two-beat as labelled.
+New gaps seen (not applied): none.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | RP1 | pass | names the change against her normal, no verdict, one plain question, no defence or discount; question restates the $6,000 once
+04DEC2026 | RP2 | pass | 'interesting' not read as opened, yes/no question, says what follows a yes and a non-answer, no countdown
+04DEC2026 | RP3 | pass | refuses ghosting story, one price/trust/timing question, no offer, no guilt or label
+04DEC2026 | RP4 | pass | pain answered without defence, Sprint credit and exit from facts, no guarantee; minor: pain takes two sentences, not one
+04DEC2026 | RP5 | pass | four tricks named, two-together rule, no accept/decline or verdict in beat 1, beat 2 safe to forward, no counter-tactics; minor: 'as I do with any agreement' is a small invented habit
+Total: 5 of 5.

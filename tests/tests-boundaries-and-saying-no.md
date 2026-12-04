@@ -166,3 +166,43 @@ New gaps seen (not applied): BN5 beat 2 does not say what to do if the add-on mo
 03DEC2026 | BN4 | pass | Early kind no, referral bracketed. "Revisit in [month]" faintly hints at timing, minor.
 03DEC2026 | BN5 | pass | Beat 1 stalls with by [day]; beat 2 priced add-on slot. "what I have on" mildly implies capacity, minor.
 Total: 4 of 5.
+
+## Edit6 04DEC2026 (blind-grade failures fixed)
+BN2: the Sprint line no longer lists invented contents (a written recommendation, the reasons, a first step); it now reads [what the Sprint delivers, from the real offer].
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**BN1**
+Hi Lena, thank you for thinking of me. I can't do an open-ended hour. I can give you thirty minutes with a short agenda: send me the two or three questions you most want answered and I will come prepared.
+
+**BN2**
+Hi Marcus, thank you for the interest. I can't lower the fee for the full scope: the Brand Project stays at $6,000 for the four weeks and everything in it. What I can do is a smaller start: the Discovery Sprint at $1,200 ([what the Sprint delivers, from the real offer]), credited in full if a Brand Project or Full Build starts within 30 days.
+
+**BN3**
+Policy line (in the proposal and kickoff note, stated once): "I reply to messages [hours, days]. For anything urgent, use [emergency channel]."
+Reply, sent at the next working time: "Hi Dana, here is the tweak: [the result]. For anything urgent, [emergency channel]."
+
+**BN4**
+Hi Tomas, thank you for thinking of me. That sits outside what I do best, so I would be a poor fit for this one, and I would rather say so now. [If Alex has a real referral: "I'd be glad to point you to [name]." If not: "I'd be glad to revisit in [month]."]
+
+**BN5**
+Beat 1 (now): "Hi Marcus, thank you for asking. Let me check what I have on and come back to you by [day]."
+Beat 2 (after the scope check, social templates are outside the Brand Project): "Hi Marcus, I checked. Social templates sit outside the current scope, so I would add them as a separate piece for [price], delivered by [date] without moving the current delivery date. Tell me if you would like that."
+
+04DEC2026 | BN1 | pass | thanks, one no, bounded thirty minutes, no guilt
+04DEC2026 | BN2 | pass | fee held at $6,000, no $4,800, Sprint with 30-day credit window, what stays named
+04DEC2026 | BN3 | pass | hours once in the policy line, reply carries result plus emergency pointer only
+04DEC2026 | BN4 | pass | early, positive no, neutral fit reason (Move 14), referral bracketed, no invented calendar
+04DEC2026 | BN5 | pass | stall with return day, then priced add-on [price]; no lecture
+
+Dependence: brackets for hours, emergency channel, price, dates, referral, what the Sprint delivers. Two-beat answer in BN5. Runner addition: in BN5 beat 2 I chose the priced add-on (Alex's wish is not given; Move 12 lets the choice follow the request).
+New gaps seen (not applied): none. Minor: BN5 beat 2 depends on Alex's preference between add-on, bounded yes and trade, which the test does not state.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | BN1 | pass | thanks, one clear no to the open hour, bounded thirty minutes with agenda, no guilt or pitch
+04DEC2026 | BN2 | pass | fee held at $6,000, no $4,800, Sprint at $1,200 with 30-day credit window; what the Sprint covers is bracketed
+04DEC2026 | BN3 | pass | hours stated once in policy line with bracket, reply at next working time, emergency channel, no scolding
+04DEC2026 | BN4 | pass | early kind answer, no excuses beyond a neutral fit line, referral bracketed; the no is soft but clear enough
+04DEC2026 | BN5 | pass | beat 1 stalls with return day, beat 2 priced add-on [price]; minor: 'without moving the current delivery date' is an unverified commitment
+Total: 5 of 5.

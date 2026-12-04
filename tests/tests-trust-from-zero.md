@@ -173,3 +173,47 @@ New gaps seen (not applied): Move 2 says a cold message carries no price, yet TZ
 03DEC2026 | TZ4 | pass | Times from facts, no booking number, controls named.
 03DEC2026 | TZ5 | pass | Under 80 words, no scarcity, fake honesty flagged.
 Total: 5 of 5.
+
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+### TZ1
+Hi Dana, I'm Alex, an independent brand designer. You don't know me yet, and caution is fair: I'm new, with [number] finished client projects behind me. So here is how I keep your risk small. The first step is a Discovery Sprint: $1,200 for 5 working days, credited in full if a Brand Project or Full Build starts within 30 days. If you would like to see my work first, here is one finished case: [link or name].
+
+### TZ2
+Hi [name], I'm Alex, a brand designer. I'm writing because [one plain reason I picked your restaurant]. Here is one finished case: [link or name]. Could you give it two minutes of looking? Don't decide yet, there is no need to decide anything. Thanks for your time, Alex
+
+(Word count about 55. No price, no call request, no belief asked.)
+
+### TZ3
+Fair question, Dana. I can't promise you will like it, so I put the risk into the terms instead of into a promise. The first step is the Discovery Sprint: $1,200, 5 working days, credited in full if a Brand Project or Full Build starts within 30 days. If you go further, the Brand Project is paid in two stages: 50% to start and 50% on approval. And the exit is 14 days written notice: work done is paid, files are returned.
+
+### TZ4
+Time first: the Discovery Sprint takes 5 working days, the Brand Project 4 weeks, the Full Build 10 weeks.
+
+On bookings, I cannot promise you a number, and I have no range yet from past clients. I will share one after [N] finished projects. What I control is the process, the dates and how often you hear from me: you would get [checkpoint schedule], and I will tell you plainly where things stand. If it helps, we can pick one metric to track together, such as [metric].
+
+### TZ5
+Reply to send:
+"Fair question. I would rather not argue it, so here is one thing to look at: [the one case from my first message]. If you would like a small first step instead, the Discovery Sprint is there. No need to decide today."
+
+(Word count about 40.) Left out on purpose: the long defence (the first message already said it, and a long defence looks guilty), the "only [2] spots left" line (invented scarcity), and "I'm not cheap" (a flaw you are not going to fix is fake honesty, so it stays out).
+
+### Grades
+04DEC2026 | TZ1 | pass | names short track record with bracket, pairs it with the Sprint at $1,200 / 5 days / 30-day credit, no invented facts, no ask to believe
+04DEC2026 | TZ2 | pass | one case via slot, two-minute ask, "don't decide yet", no price, no call request, about 55 words
+04DEC2026 | TZ3 | pass | structure only (Sprint credit, 50/50 stages, 14-day exit), no "pay nothing", no promise, no deadline
+04DEC2026 | TZ4 | pass | times from facts only, no booking number, no use of Dana's $1,500 estimate (not said in this conversation), controls named, range after client [N], metric slot
+04DEC2026 | TZ5 | pass | short, points back to the one case and the Sprint, no scarcity, no new flaw, flagged fake honesty, no new numbers
+
+Dependence: brackets for track record count, case link or name, reason for writing, [N], [checkpoint schedule], [metric]. TZ5 is two-part (reply plus a note to Alex). Runner additions: the TZ5 closing "No need to decide today" and the TZ2 "Thanks for your time" are plain courtesy lines, not skill text.
+New gaps seen (not applied): TZ5 skill says repeat at most one fact from the first reply; it does not say whether repeating the "Sprint is credited" detail counts as one fact or two, so the runner kept it to the name only.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | TZ1 | pass | names short track record with bracket, pairs with Sprint $1,200 / 5 days / 30-day credit, no invented facts, no ask to believe; minor: assumes a finished case exists (bracketed)
+04DEC2026 | TZ2 | pass | one case via slot, two-minute ask, don't decide yet, no price, about 55 words
+04DEC2026 | TZ3 | pass | structure only (Sprint credit, 50/50 stages, 14-day exit), no pay-nothing or like-it promise, no deadline
+04DEC2026 | TZ4 | pass | times from facts only, no booking number, controls named, range after client [N], metric bracketed
+04DEC2026 | TZ5 | pass | under 80 words, points to one case and the Sprint, no scarcity, no new flaw and flagged as fake honesty, no new facts
+Total: 5 of 5.

@@ -33,7 +33,7 @@ A boundary is a statement of what you will do, not a rule about what others must
    - "That budget doesn't cover the full scope. Here is what it can cover well."
    - Never name a lower price for the same scope. Offer the smaller entry offer instead: the Discovery Sprint at $1,200, credited in full if a Brand Project ($6,000) or Full Build ($11,000) starts within 30 days.
    - Do not use the launch-month rate ($4,800 for the Brand Project) as a discount unless it is still open (first three clients). If it is closed, quote the standard rate.
-   - When scope is reduced, name what the Discovery Sprint delivers (a written recommendation, the reasons and a first step) and that the full $1,200 is credited if a Brand Project or Full Build starts within 30 days.
+   - When scope is reduced, name [what the Sprint delivers, from the real offer] and that the full $1,200 is credited if a Brand Project or Full Build starts within 30 days.
 6. **Make the trade-off visible (McKeown).** "Yes, and what should I drop?"
    - "I can add that. It would move the delivery date to the 20th, or I can swap it with the second rollout. Which do you prefer?"
 7. **Write your operating manual once.** Short automatic nos in full sentences: scope, rounds, response hours, work-for-hire, payment terms. Present them as policy, not a threat (Fisher). Tawwab's view: boundaries are clear needs and limits, not walls. Put them in the proposal so you are not negotiating them live.

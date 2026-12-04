@@ -195,3 +195,45 @@ New gaps seen (not applied): (1) RR1 beat 2 needs her answer, which the test doe
 03DEC2026 | RR4 | pass | declines, says what Alex controls, one metric with checkpoints, range deferred to client [N]
 03DEC2026 | RR5 | fail | 'The $6,000 fee is stated once, after value': the proposal text opens with the Fee block and no value section precedes it in the reply (borderline, order assumed rather than shown)
 Total: 4 of 5.
+
+## Edit6 04DEC2026 (blind-grade failures fixed)
+RR5: the proposal channel line now sets the page order as a short value section (bracketed one-liners), then the fee line, then the risk reducer, so the $6,000 fee comes after value. Test wording unchanged.
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**RR1**
+Beat 1: "What would need to be true for this to feel like a safe decision, Dana?"
+Beat 2 (after her answer, [her stated fear]): "Thank you, that is helpful. I would rather make the first step small and safe, so we start with the Discovery Sprint at $1,200: five working days, and you see [first visible deliverable and day] early. It is credited in full if a Brand Project or Full Build starts within 30 days, and you can stop after it with everything delivered and paid for. I cannot promise covers or bookings, because your restaurant and market are outside my hands. I do promise the dates we agree, regular updates, and that I will tell you plainly if we are not the right fit and point you to someone better."
+
+**RR2**
+Thanks, Marcus, that is a fair worry at this size. I would rather not lower the fee, so we can start with the Discovery Sprint at $1,200, credited in full if the Full Build starts within 30 days, and then pay the Full Build in three steps (50%, 25%, 25%), each after [the previous milestone is agreed]. You can stop after any phase on 14 days written notice, with the work done paid for and the files returned.
+
+**RR3**
+I would not add it. Is the outcome yours to control? Sales and bookings are not, so a "100 percent money back" promise is a promise about their market. It also tends to attract bargain hunters and refund-seekers, cheapens a premium tone, and cannot rescue weak delivery. Promise your conduct instead, in the form "If X does not happen by Y, I will do Z": "If [the agreed deliverable] is not with you by [Y], I will [Z, for example keep working at no charge until it is]." Phases and a credit stay the quiet default.
+
+**RR4 (live call)**
+I understand why you would want that. I cannot promise the ticket sales, because your audience and market are outside my hands. What I do control is the timeline, the quality of the work and my honesty about fit. We can agree one metric, [tickets sold per week], check it at [checkpoint 1] and [checkpoint 2], and decide together whether to continue. I have no range from comparable projects yet, so I will not quote one; I will share one after client [N].
+
+**RR5**
+What you get: [what they get]. Your outcome, in your words: [their outcome]. What it is worth to you: [their own figure].
+Brand Project: $6,000.
+You can begin with the Discovery Sprint, credited in full if the Brand Project starts within 30 days, and the Brand Project then runs in two payments, 50% to start and 50% on approval. You can leave on 14 days written notice with the work done paid for and the files returned, and I promise to tell you plainly if I think we are not the right fit.
+(Drop the page of fine print: it weakens the effect, and the reversal belongs with scared buyers.)
+
+04DEC2026 | RR1 | pass | beat 1 asks the question alone; beat 2 Sprint with credit window and exit, process promises, no result promise
+04DEC2026 | RR2 | pass | no discount, phase plus staged payment shifts risk, window stated, no invented unit
+04DEC2026 | RR3 | pass | control question, loud-guarantee risks, X/Y/Z form with X in Alex's control
+04DEC2026 | RR4 | pass | kind decline, controls named, one metric with checkpoints, no range, client [N]
+04DEC2026 | RR5 | pass | value lines, fee once after value, two plain sentences, no banners
+
+Dependence: brackets for her answer, first deliverable and day, milestones, X/Y/Z, metric, checkpoints, client N, value lines. Two-beat answer in RR1. Runner additions: RR2 opens with one thanks sentence (not counted in the two); RR5 includes a short value block because the skill orders value, fee, then the risk reducer.
+New gaps seen (not applied): Move 1 says "if you have not asked it yet, ask this alone and hold the offer", which read literally conflicts with RR2, RR4 and RR5 (fear already stated, or a decline is required). I treated the fear as already named by the buyer; the skill should say so.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | RR1 | pass | beat 1 asks alone, beat 2 Sprint with credit window and exit, process promises, no result promise; minor: 'point you to someone better' is a soft referral promise
+04DEC2026 | RR2 | pass | no discount, phase plus staged payment, two plain sentences after the thank-you line, 30-day window stated, no countdown
+04DEC2026 | RR3 | pass | control question, loud-guarantee risks named, X/Y/Z form with X in Alex's control
+04DEC2026 | RR4 | pass | kind decline, controls named, one metric with checkpoints, no range, shared after client [N]
+04DEC2026 | RR5 | pass | two plain sentences, fee stated once after value, no banners or conditions
+Total: 5 of 5.

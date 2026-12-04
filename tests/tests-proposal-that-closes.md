@@ -296,3 +296,76 @@ New gaps seen (not applied): the skill wants options named "by the problem they 
 03DEC2026 | P4 | pass | Useful note tied to her goal, step two deferred, short call.
 03DEC2026 | P5 | pass | No discount, exact prices, no launch rate, easy-yes question.
 Total: 4 of 5.
+
+## Edit6 04DEC2026 (blind-grade failures fixed)
+P2: part (e) no longer says "one line on what you are taking off their plate"; it is now a bracketed slot, [one line on what you take on, only from your real process; invent no service].
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**P1 (DM)**
+Hi Dana, thanks for reaching out. Happy to put it in writing. Can we take [20 to 30] minutes first so it is right? I am free [slot 1] or [slot 2].
+
+**P2 (proposal)**
+Juniper Kitchen: as warm online as in the room
+
+Your outcome: regulars recommend Juniper Kitchen, and a new Instagram follower books a table.
+
+Dana, you want Juniper Kitchen to feel as warm online as it does in person. You and Sam decide this together, so this page is written for both of you.
+
+What success looks like
+- Juniper Kitchen feels as warm online as in the room. Measure: you and Sam agree it does at the review point.
+- Regulars recommend you. Measure: [how recommendations are counted, agreed with you].
+- Followers book tables. Measure: [Instagram-sourced bookings per week, from your own booking records].
+
+What it is worth: in your own words, about 20 more covers a week is worth about $1,500 a month to Juniper Kitchen.
+
+Options
+- A, Discovery Sprint: [what the Sprint delivers]. 5 working days. $1,200, credited in full if B or C starts within 30 days.
+- B, Brand Project (recommended): A plus [what the Project adds]. 4 weeks. $6,000.
+- C, Full Build: B plus [what the Build adds]. 10 weeks. $11,000.
+B is what I would do in your seat. A is the lighter start; C goes furthest.
+
+Who does what: you and Sam give [feedback within agreed days] and decide together. I [one line from my real process].
+
+Timeline: A, 5 working days. B, 4 weeks, [4 to 6] if approvals run long. C, 10 weeks, [10 to 14]. Delays usually come from approvals and feedback rounds, more so when two people review.
+
+Three ways this could go wrong
+1. Feedback arrives late: we fix review dates at the start.
+2. You and Sam see it differently: one joint review, one named decision.
+3. Bookings are slow to move: we check the measures at [checkpoint]. Your market is outside my control, so I promise no booking numbers.
+
+Terms: Brand Project is 50% to start and 50% on approval. Exit with 14 days written notice; work done is paid, files returned.
+
+Next step: reply "go" and I will send the agreement. [real date or reason].
+
+For Sam, in 30 seconds. Why this: Juniper Kitchen is warm in person, and online should match. Why now: [real reason]. What it changes: what a new follower sees before booking a table.
+
+(Outside the proposal, for Alex.) The value is below about ten times the fee; strengthen the value conversation. Assumed, please confirm before sending: the timeline ranges [4 to 6] and [10 to 14] weeks, the deliverables behind each option, the measures and their data sources, the review dates, the checkpoint, and the real date or reason.
+
+**P3**
+Thanks, Priya. Rather than taking lines out, can I look at it by outcome? Which outcome would you drop: [the problem the strategy solves], [the problem the logo solves], [the problem the templates solve] or [the problem the guidelines solve]? The fee covers the outcome, not the parts. If we drop the guidelines and the logo refinement, the lighter option is [fee] and no longer covers [what guidelines give her] or [what the refinement round gives her]; the full scope keeps its fee. If [fee] is still above your number, the Discovery Sprint at $1,200 is the entry step, credited in full if a Brand Project or Full Build starts within 30 days.
+
+**P4**
+Message now: "Hi Priya, thinking about getting the autumn supper series fully booked by September, here is one idea from my side: [one short idea tied to that goal, from my own thinking]. No need to reply. If a short call would help to walk through the proposal, I can do [slot 1] or [slot 2]."
+Step two, not now: if there is still no answer after a further useful note, one calm close: "Have you decided to put this on hold? A simple yes or no is fine." If silence hides a constraint, offer a short call with no business on the agenda.
+
+**P5**
+Thanks, Tomas. I can't take 20 percent off the Full Build for the same scope, so that stays at $11,000. What I can do is change the scope: the Brand Project at $6,000 moves [what moves out of the Full Build] out, or we start with the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. What would need to be true for this to be an easy yes?
+
+04DEC2026 | P1 | pass | no prices, no Sprint, one short message, two bracketed slots
+04DEC2026 | P2 | pass | one page, their outcome first, measures, entry/recommended/fullest, $1,200/$6,000/$11,000 once each, no $4,800, value only her $1,500, ten-times line outside, ranges, premortem, Sam box, bracketed next step and assumptions list
+04DEC2026 | P3 | pass | outcome question, scope traded for fee, names what drops, calm tone
+04DEC2026 | P4 | pass | useful idea tied to her goal (bracketed), close deferred to step two, call offered
+04DEC2026 | P5 | pass | no same-scope discount, exact prices, no launch rate, easy-yes question
+
+Dependence: brackets for slots, deliverables behind each option, measures, ranges, real date or reason; the useful idea in P4 is a bracket because no real asset exists. Runner additions: P2 table replaced by a list (same criteria: contents, time, fee); I stated "A is the lighter start; C goes furthest" next to the recommendation.
+New gaps seen (not applied): none material. Note: P2 word count had to be trimmed to fit about 400; the skill's word budget leaves no room for the Move 6 reason line beyond the bracket.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | P1 | pass | no prices or Sprint, value call offered with two bracketed slots, one short warm message
+04DEC2026 | P2 | pass | about 376 words, her outcome first, measures, $1,200/$6,000/$11,000 once each with B recommended, no $4,800, only her $1,500 figure, ten-times line kept outside, ranges, premortem, Sam box, bracketed next step
+04DEC2026 | P3 | pass | outcome question, scope traded for fee, names what the lighter option drops via brackets; heavy with brackets but calm
+04DEC2026 | P4 | pass | useful idea tied to her goal (bracketed), calm close deferred to step two, short call offered, no pressure
+04DEC2026 | P5 | pass | no same-scope discount, $6,000 or $1,200 named, no launch rate, easy-yes question
+Total: 5 of 5.

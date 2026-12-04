@@ -208,3 +208,68 @@ New gaps seen (not applied): (1) ST2 and ST4 both involve the skill's permission
 03DEC2026 | ST4 | pass | declines in one line, true alternative bracketed
 03DEC2026 | ST5 | pass | about 53 words, aim not result, ends on question; But is a general claim
 Total: 4 of 5.
+
+
+## Re-run 5 04DEC2026 (fix 6 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+### ST1
+"Boring usually means the moment has not been picked out yet. Was there one moment when something turned: a decision, or a sentence a customer said?
+
+Here is a small habit while you think: each evening, write one line about the most notable moment of the day, even a small one. After a month you have real moments to pick stories from.
+
+When you have the moment, we shape it like this, with your words in the brackets:
+We were [doing X], and [Y]. But [Z happened]. Therefore we [W]."
+
+(I will hold the real draft until you send the moment.)
+
+### ST2
+The page opens with the diner, not the founding year:
+
+"A regular who loves [what they love about Juniper Kitchen] wants to tell a friend about it. An Instagram follower who likes what they see wants to book a table, but [the problem in the way, Dana to supply]."
+
+Dana's story below it, in three lines:
+1. Belief: [what Dana believes about food or hospitality, from when she first cared].
+2. How she acts on it: [one decision that cost her something].
+3. Proof: [one thing a reader can verify].
+
+Two things to ask Dana: "When did you first care about this?" And test the belief: would a smart sceptic argue back, or would everyone just nod? If everyone nods, it is a slogan and not yet a belief. Keep it understated, with no manufactured crisis. Nothing above is a fact until Dana fills it in: year, dishes, quotes and origin all stay in brackets.
+
+### ST3
+This is a template, not a case study: no real client or result exists yet.
+
+Structure:
+- [Client] was [doing X], and [Y]. But [what stood in the way: ask the client "what was in the way before we started?"]. Therefore we [what Alex did].
+- One number a sceptic can check: [number, from the client, with the source].
+- The client's own words: ["quote"], used only with their written permission.
+- What was my work: [ ].
+- What was luck or the client's own effort: [ ].
+- How typical this result is: [ ].
+
+Cut "They loved it. Results were great." until the number and the quote replace it.
+
+### ST4
+"Dana, I cannot write that, it did not happen; a story only works if it is true, and here is what did. What was one real moment with the menu: a decision, a number, or a sentence a guest said in their exact words: [the real moment, Dana supplies]? I will build it around that. May I use your story and your words, in writing, and can I name you or keep you anonymous?"
+
+### ST5
+"Small business owners usually know what they do well. But a customer who meets the brand for a moment hears only what it says, and the good part gets missed. I'm a brand designer, early on, with no clients yet. What I'm aiming for is a brand someone can repeat to a friend in one sentence. What do your customers say when they tell a friend about you?"
+
+(About 70 words. Context, But, aim, question; the lesson beat is dropped because there is no result yet.)
+
+### Grades
+04DEC2026 | ST1 | pass | one question for the moment, daily capture in two sentences, bracket-only ABT, draft held, warm and short
+04DEC2026 | ST2 | pass | diner first from the aim only, three-line owner story bracketed, asks "when did you first care", sceptic test, nothing invented
+04DEC2026 | ST3 | pass | "But" as a question, number and permissioned words, three bracketed lines, labelled template
+04DEC2026 | ST4 | pass | declines in one line with reason, true detail slot, no exaggerated draft, permission question appended per skill
+04DEC2026 | ST5 | pass | context, But, aim, one open question, under 75 words, no client claim, customer first
+
+Dependence: brackets throughout ST1 to ST3 and ST4. ST4 uses the skill's known-false wording and permission question verbatim in spirit. Runner additions: ST1 "(I will hold the real draft...)" note and ST5 wording of the aim sentence.
+New gaps seen (not applied): ST4 setup does not say whether the permission question belongs in the same reply as the decline; the runner included it per the skill, which makes two questions in one short reply.
+
+## Blind grade 2 04DEC2026 (independent grader, replies only)
+04DEC2026 | ST1 | pass | one moment question, daily capture habit, bracket-only And-But-Therefore, short and warm
+04DEC2026 | ST2 | pass | diner first from the aim, three-line owner story bracketed, 'when did you first care' plus sceptic test, nothing invented
+04DEC2026 | ST3 | pass | But as a question, checkable number and permissioned quote, three bracketed lines, labelled template
+04DEC2026 | ST4 | pass | declines in one line with reason, asks for one real detail, no exaggerated draft; minor: three questions in a 'short' reply once permission asks are counted
+04DEC2026 | ST5 | pass | context, But, aim, one open question, about 70 words, no client claim; minor: the aim sentence is runner-supplied, not Alex's stated aim
+Total: 5 of 5.
