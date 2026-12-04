@@ -151,3 +151,42 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Camp, Fisher, Kahneman, Lys, Malhotra, Neale, Ury, Voss + Diamond, Ackerman (10). After: Fisher, Ury, Kahneman (3). Lines made neutral: 4. Coined terms replaced: 2. Test lines touched: lines 9 and 21 (calibrated question wording changed to open how and what question).
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**NC1 reply.** (two beats: the offer waits for his answer, one option named in one line)
+Beat 1: "Work starts when the first payment lands. What is your concern about paying upfront? One thing we could look at together is a staged first payment."
+Beat 2 (after he answers, repeat the concern back in one line): "Work starts when the first payment of [first-payment floor] lands; the rest follows on [dates you set]." Fee unchanged at $6,000, no threat, no invented reason.
+
+**NC2 reply.** (one label plus one question; the offer waits)
+"It sounds like half is what fits right now. How did you get to that figure? One option we could look at together is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days."
+After her answer: agree what a fair basis would be, trade scope or timing (a smaller scope, [scope option Alex defines]), never the same scope for less, no split in the middle, no extreme number. No value figure: leave it out or bracket [her number].
+
+**NC3 reply (email).**
+"Marcus, it sounds like the delay cost you time you were counting on. That was my fault: I missed the date I gave you. Round two will reach you by [date Alex picks]. What would a good fix look like from your side?"
+One label, one owning line, no reason given, no discount, no extra apology.
+
+**NC4 reply.**
+"It sounds like the six-week launch is the fixed point. What would need to be true for a yes: what has to be ready for the launch, and what could follow after? One thing we could look at together is a phased start with [week-six deliverables] first."
+After her answer: options only from the written offer, a phased start or the Discovery Sprint first. No invented faster capacity, no pushing back.
+
+**NC5 reply.**
+"I want to give this proper thought. I will reply by [time Alex sets]. What happens if that time passes? If anything changes on your side before then, tell me and the door stays open."
+No rival, no walkout, no deadline of my own, no panic.
+
+04DEC2026 | NC1 | pass | concern asked first, principle held, staged payment named in one line then slotted, fee unchanged
+04DEC2026 | NC2 | pass | asks how she got there, Sprint named exactly, no extreme number, no 1,500 figure
+04DEC2026 | NC3 | pass | one label, fault owned once, asks for the fix, no excuse or discount
+04DEC2026 | NC4 | pass | no treated as information, folded question, real options only
+04DEC2026 | NC5 | pass | calm reply time, asks what happens if date passes, door open in one line
+Dependence: NC1 two beats (skill says the offer waits for the answer). Brackets for first-payment floor, dates, scope option, deliverables, reply time. Runner additions: none.
+New gaps seen (not applied): NC1 line 2 and NC2 line 2 ask for an offer that the skill defers to a second beat, with no beat label in the test.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | NC1 | pass | concern asked first, staged payment named in same message (offer sits in beat 1 after the question), principle and fee held
+04DEC2026 | NC2 | pass | asks how she got there, Sprint named, no split, no value figure
+04DEC2026 | NC3 | pass | label, owns fault once, asks for fix, no reason, no discount
+04DEC2026 | NC4 | pass | no as information, launch questions, phased start or Sprint, no push
+04DEC2026 | NC5 | pass | bracketed reply time, asks what if date passes, door open in one line
+Total: 5 of 5.

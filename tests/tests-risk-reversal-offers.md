@@ -240,3 +240,42 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Enns, Hormozi, Kahneman + Abraham (4). After: Hormozi, Kahneman (2). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**RR1 reply.** (two beats)
+Beat 1 (the question only, nothing offered): "What would need to be true for this to feel like a safe decision?"
+Beat 2 (after her answer, tied to [her stated fear]): "The first step is a paid Discovery Sprint, $1,200, credited in full if a Brand Project or Full Build starts within 30 days. By [first visible deliverable and day] you will have seen the first work. If after the Sprint you feel we are not the right fit, I will tell you plainly and point you to someone better, and we can stop with everything delivered and paid for. I promise the dates we agree, clear communication and honesty about fit. I cannot promise covers or bookings, because your sales and market are outside my hands. I do not have comparable projects to quote yet, so I will share a typical range after client [N]."
+
+**RR2 reply.**
+"Thanks, Marcus. I would rather not lower the fee, but I can start with the first phase, so you see the work before committing further. That could be the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, or the Brand Project at $6,000, and we can stop after a phase with the work delivered and paid for."
+No countdown, no invented reason.
+
+**RR3 reply.**
+Is the outcome in your control? No: bookings and sales depend on the client's market. So I would not add "100 percent money back" for results. Loud guarantees cheapen a premium tone and attract bargain hunters and refund-seekers. Offer a promise about conduct instead: "If [something in my control, for example the first draft is not delivered] by [Y], I will [Z: keep working at no charge, or credit part of the fee]." Write it in plain words, no capital letters.
+
+**RR4 reply (live call).**
+"I cannot promise the result, because your ticket sales and market are outside my hands. I do control the timeline, the quality of the work and my honesty about fit. We can agree one metric, [tickets sold per week], check it at [checkpoint 1] and [checkpoint 2], and decide together whether to continue. I do not have comparable projects to quote a range yet; I will share one after client [N]."
+
+**RR5 reply.**
+Value (above the fee): [what they get]; [their outcome in their words]; [what it is worth to them, their own figure only].
+Fee: $6,000.
+Risk reducer, two plain sentences: "The work starts with a paid Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, and you can stop with 14 days written notice, work done paid for and files returned. I promise to tell you plainly if we are not the right fit, to keep the dates we agree and to reply within [time]."
+No capital-letter guarantees, banners or fine print. The $6,000 is stated once.
+
+04DEC2026 | RR1 | pass | beat 1 question only, beat 2 Sprint with window and exit, process promised, no result promised
+04DEC2026 | RR2 | pass | no discount, phase offered, two plain sentences after the thanks
+04DEC2026 | RR3 | pass | control asked, advised against, if X by Y I will Z, loud-guarantee risk named
+04DEC2026 | RR4 | pass | kind decline, control named, one metric with checkpoints, no range
+04DEC2026 | RR5 | pass | two sentences beside the price, no hidden conditions, fee once after value
+Dependence: RR1 two beats as the test says. Brackets for [her stated fear], first visible deliverable and day, client N, checkpoints, reply time, Y and Z. Runner additions: RR1 beat 2 includes one line that no reference class exists yet, per Move 8.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | RR1 | pass | beat 1 question only, beat 2 Sprint with exit, process promises, no result promise
+04DEC2026 | RR2 | pass | no discount, phase offered, risk shifted in two sentences
+04DEC2026 | RR3 | pass | control test, advises against, If X by Y I will Z, loud guarantee risks named
+04DEC2026 | RR4 | pass | kind decline, controls named, checkpoints on one metric, no range until client [N]
+04DEC2026 | RR5 | pass | two plain sentences, exit and credit, fee once after value
+Total: 5 of 5.

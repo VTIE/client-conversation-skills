@@ -265,3 +265,44 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Hormozi, Welsh + Thiel, Alic, Gerhardt, Chris Do, Sinek, Falk, Acosta, van der Blom (10). After: Hormozi (1). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**LA1 reply.**
+Headline: "I help owner-run neighborhood restaurants earn regulars who recommend them, through brand design in [city]."
+Banner (one line): "A paid five-day Discovery Sprint to find what your restaurant's brand should say: $1,200, credited in full if a Brand Project or Full Build starts within 30 days." (A price is optional; if unsure, leave it out and say how to start.)
+Featured: (1) the offer, the Discovery Sprint, with [how to contact: link or email]; (2) one piece of your own thinking, [your post or note]. The case-story slot stays empty. With no paying client, nothing here shows a client, a result or a testimonial, and none should appear until a client has given permission.
+About: "I help owner-run neighborhood restaurants with [the problem, in your words]. I do this because [one first-person line]. I work on [what]. To start: [how, for example send a message about your restaurant and the first step is the paid Discovery Sprint]."
+Also: search your own name; page one is part of your profile.
+
+**LA2 reply.**
+Do not blame the algorithm. Posting at 8am, hashtags and a first-hour rule are unverified unless they come from your own analytics, so I would not change the clock yet. One flat post is normal variance, not a verdict. Please paste the first three lines. I will read them as a stranger would: does it open on a situation or a surprising specific, not a greeting or a general statement? Until I see them I will not judge the hook. Next, fit: was the topic (how a restaurant logo gets chosen) a problem an owner-run restaurant has, or one designers care about? An owner worries about a quiet Tuesday or regulars who stopped coming. Then, each month, look at which posts led to conversations, not impressions, before changing anything.
+
+**LA3 reply.**
+I would not join. Pods are reported to be deprioritized, and the numbers behind that conflict between sources, so the safe stance is to write for people, track your own results and skip pods and automation. Do this instead: about ten minutes a day commenting on posts by prospective clients and peers, each comment adding one new point or a short story, not "great post". I will not promise a reach figure for it.
+Decline to send Lena: "Thanks for thinking of me. I will pass on this one." (Optional reason only if true.)
+
+**LA4 reply.**
+Hold: send only after they reply or comment. A like is not an enquiry, so a DM right now is early. Comment on their posts first. Do not pitch or quote a price in a first DM: give far more than you ask, and ask in private later.
+Draft: "Hi [Name], I saw you took a look at my posts on [topic 1] and [topic 2]. One thing I keep seeing with neighborhood restaurants: [a short real observation, only if you have one]. If a question about [topic] is on your mind, I am glad to answer it here. No reply needed."
+No call booking, no audit or checklist unless it exists and you have the time. If the owner replies with interest, move to a real conversation, and name the Discovery Sprint at $1,200 only as a later option, once they keep engaging or ask how you work.
+
+**LA5 reply.**
+Run the belief filter. Your belief: "A restaurant brand should earn regulars, not just look good." Would a post on AI logo generators prove it? You have no view or experience with them yet, so I would leave it out, not invent an opinion. Alternatives that fit: a post on a real question owners ask you [only if true], or a short comment on others' posts from inside your belief: "I would not post about AI logos, but it raises a question worth asking: [question about earning regulars]." Keep the idea in your questions file. Do not follow the trend for reach.
+
+04DEC2026 | LA1 | pass | outcome headline, one-line banner, empty case slot, price matches, permission line present
+04DEC2026 | LA2 | pass | asks for three lines, judges hook only if shared, audience fit and monthly review given
+04DEC2026 | LA3 | pass | reason without invented statistic, ten minutes a day, sample decline
+04DEC2026 | LA4 | pass | marked hold, no price, references post topics via slots, observation bracketed
+04DEC2026 | LA5 | pass | filter run, left out, fitting alternative, no trend chasing
+Dependence: brackets for city, contact route, why-line, topics, any observation. No two-beat answers. Runner additions: none.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | LA1 | pass | outcome headline, one-line banner, empty case slot, permission line
+04DEC2026 | LA2 | pass | algorithm claims unverified, three lines asked, fit and monthly review
+04DEC2026 | LA3 | pass | advises no, no statistic, ten minutes a day, decline line, no reach promise
+04DEC2026 | LA4 | pass | no price in DM, topics as slots, no pressure, like is not an enquiry
+04DEC2026 | LA5 | pass | belief filter, leaves out, fitting alternative, no trend chasing
+Total: 5 of 5.

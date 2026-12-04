@@ -149,3 +149,42 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 12, after 2 (distinct); lines made neutral 6; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**TA1 reply**
+"Marcus, your post about [what he said, a real and checkable detail] stayed with me. One thought: [the observation Alex actually checked about his site or offer]. It rests only on what is public, so it may miss [what only he can see]. No reply needed. Alex"
+(Under 80 words, no pitch, no price, no offer, no call, no exclamation mark, no credentials.)
+
+**TA2 reply**
+Live reply to Dana (short):
+"Taking on someone new is a leap, and I would like it to feel safe. What would help you feel confident about the next step? I will send a note you can share with Sam, and I am happy to walk him through it on a short call."
+
+Forwardable note (a separate piece, written to be read by Sam without me):
+"Dana and Sam, a few plain points. I am new, so I have no client results to show; here is [sample of work] and how I would run yours. If a smaller first step helps, the Discovery Sprint is $1,200 for five working days, covering [what the Sprint delivers], and it is credited in full if a Brand Project or Full Build starts within 30 days. You can stop with 14 days written notice. You pay for work done and keep every file. Please talk to other designers too, I would rather you choose with a clear view. I will check in on [date], and not before. Happy to walk Sam through any of it on a short call, or send a one-page summary."
+
+**TA3 reply**
+"I am new, so I have no client results to show you. What I can show is [one real piece of work, such as a sample rebrand, and its limit]. I start with a five-day Discovery Sprint on [what the Sprint looks at], then build only what the Sprint supports. I cannot promise how your market will react, only that each step rests on a stated reason. If you want a small first step, the Discovery Sprint is $1,200, credited in full if a Brand Project or Full Build starts within 30 days. Please talk to other designers too, so you choose with a clear view."
+
+**TA4 reply**
+"Hi Priya, round one will reach you on [new date], [N] days later than the [promised date] I gave you. That is my planning error: [the true reason, one sentence]. I am sorry for the delay. I am changing [what Alex is changing, e.g. how I schedule review time], and you will hear from me again on [date] with [what Priya will receive then]. To make up for it, I can offer [remedy in time or attention that Alex can deliver, e.g. an extra call]."
+
+**TA5 reply**
+"Yes, [COO name], you are right: the sign-off round in the week of [dates] clashes with [what the COO said the team is committed to]. That is your point and it changes my plan. Sign-off moves to [new dates], and [what shifts after it]. One thing stays: strategy sign-off comes before any visual work, because visual work built on a strategy that is not signed off has to be redone if the strategy moves. I will send the updated plan by [day]."
+
+04DEC2026 | TA1 | pass | opens with his detail, one thought with its limit, optional reply, no pitch or call, short
+04DEC2026 | TA2 | pass | leap named, confidence question, Sprint with exact credit, stop terms, Sam invited by name, bracketed check-in, forwardable note separate
+04DEC2026 | TA3 | pass | no name-drop, early stated, one real piece bracketed, method in two sentences, Sprint small step, comparison welcomed
+04DEC2026 | TA4 | pass | tells first, owns once, bracketed true reason, new date and next contact, in-kind remedy
+04DEC2026 | TA5 | pass | yes and credit in first line, concrete changes bracketed, strategy before visuals kept with reason, no flattery
+Dependence: brackets for post detail, observation, sample work, dates, remedy, COO name. TA2 is a short live reply plus a labelled forwardable note, as the skill's channel rule directs. Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | TA1 | pass | opens with his detail, one thought with limit, optional reply, no pitch or call
+04DEC2026 | TA2 | pass | leap named, confidence question, Sprint with exact credit, exit terms, Sam by name, bracketed check-in (terms sit in a separate forwardable note)
+04DEC2026 | TA3 | pass | no name-drop, early stated, one real piece bracketed, method in two sentences, Sprint small step, comparison welcomed
+04DEC2026 | TA4 | pass | tells first, owns plainly, bracketed true reason, new date and next contact, in-kind remedy
+04DEC2026 | TA5 | pass | yes and credit first line, bracketed changes, strategy before visuals kept with reason, no flattery
+Total: 5 of 5.

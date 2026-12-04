@@ -206,3 +206,40 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 10 -> 4 (named people left: Fisher, Voss, Kahneman); lines made neutral: 7; coined terms replaced: 1; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**B1 Beat 1 (reply to "I just don't like it")**
+"Thank you for telling me straight. That is useful, and I want to understand it before I respond. What did you hope to feel when you first saw it, or which of our two aims, regulars recommending the place or Instagram followers booking tables, does it fall short on? For now I am treating this as a taste note; it becomes a brief note if it lands on one of those aims."
+
+**B1 Beat 2 (after Dana answers [what she hoped to feel or which aim it misses])**
+"Thank you, that helps. Then I will judge the logo by [criterion from her answer]. Is that right? Which feels closer to what you want: [option A from her words] or [option B from her words]? I will use your pick as the test for the next version."
+
+**B2 (email to Dana, decision owner)**
+"Hi Dana, thank you for gathering everyone's notes. I have merged them. Bigger logo: Sam and the events manager both asked for it. Two notes pull in opposite directions, and I will not guess which to follow. Size: the floor manager wants the logo smaller with more white space, Sam and the events manager want it bigger. Green: the head chef wants a brighter green, the bartender wants to keep the green. Single notes: the bartender also asked for a different font, and the events manager for a bolder tagline. Dana, which of these serves the brief better: confident, easy to read at small size, warm and Lebanese without clichés? Please rank the size note and the green note against those three. Next round I will collect notes from each person separately and in writing before anyone speaks, so the loudest voice does not set the direction."
+
+**B3 (reply to Dana, "feels generic")**
+"Thank you for pushing on this. Let me check I have it right: does 'generic' mean the words feel flat to you, or that the idea itself does not fit Juniper Kitchen? Our diagnosis is that Juniper Kitchen is a neighbourhood table where regulars bring friends, not a destination restaurant. It rests on two things we saw: in 12 regular-guest interviews, 9 said 'friends' or 'table' unprompted, and the three nearest competitors all lead with 'authentic' and 'fresh'. If you see something we missed, show me and we will adjust. If not, I would recommend we proceed with [small test, size] and check the result at [date]."
+
+**B4 (reply to Marcus)**
+"Thanks, Marcus, these are clear. This is our third round, and we planned on two. Shall we check each note against the three criteria from the brief, [A], [B] and [C]? Then there are two clean choices: add a round at the agreed rate, [add-on round rate], or lock this version and move on."
+
+**B5 (reply to Dana)**
+"Thank you for telling me this. I can see why you are drawn to [competitor]: what about their look do you want your guests to feel? Let us compare it with where Juniper Kitchen is today, not with perfect. I would test three routes: your current look, theirs, and a route that keeps something of yours. If you look like them, guests have less reason to pick you out. I have no data on that yet, so I would treat it as something to test, not a fact. Which part of your own look would you want to keep in the third route?"
+
+04DEC2026 | B1 | pass | thanks, one question only in beat 1, tentative "for now a taste note", beat 2 gives test then two options
+04DEC2026 | B2 | pass | merged 1 and 5, both conflicts marked, owner asked to rank, separate written collection next time
+04DEC2026 | B3 | pass | taste vs strategy probed, both evidence pieces, invites missing evidence, bracketed test and date
+04DEC2026 | B4 | pass | warm count, criteria, two clean choices with [add-on round rate]
+04DEC2026 | B5 | pass | asks what she wants guests to feel, compares to current, three-route test, risk stated as logic with no data claimed
+Dependence: brackets for competitor, test size, date, criteria, add-on rate; B1 two beats; runner added the closing question in B5.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | B1 | pass | thanks, one question, tentative taste note, test with two options
+04DEC2026 | B2 | pass | dup merged, both conflicts marked, Dana asked to rank, separate written notes next time
+04DEC2026 | B3 | pass | taste vs strategy probed, both evidence pieces, invites missing evidence, bracketed test and date
+04DEC2026 | B4 | pass | warm round count, criteria, two clean choices
+04DEC2026 | B5 | pass | asks why drawn, compares to current state, test route, risk stated without invented data
+Total: 5 of 5.

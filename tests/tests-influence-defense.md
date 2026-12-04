@@ -158,3 +158,44 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Cialdini, Greene, Hughes, Kahneman, Voss + Hassan, Pirie, Williams, Konnikova, Asch (10). After: Cialdini, Kahneman, Hassan (3). Lines made neutral: 3. Coined terms replaced: 1. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**ID1 reply (email).**
+"Hi Priya, thanks for this. I want to give it a proper answer and will reply by [day and time]. Could you send the package terms and the new price in writing? Two things would help me decide: what is fixed about Friday, and what happens if I confirm on [next Tuesday] instead? Best, Alex"
+Neutral tone, no justification paragraph, no comment on whether the deadline is real, no facts invented about the event.
+
+**ID2 reply.**
+"I have not seen that quote, so I cannot speak to it. What does it include, and who does the work? I want to compare like with like. For Juniper Kitchen, the Brand Project is a four-week engagement, [what the Brand Project delivers]. It is $4,800 at the launch-month rate, standard $6,000. If you would like a smaller step first, the Discovery Sprint is $1,200 and is credited in full if a Brand Project or Full Build starts within 30 days." No matching number, no negotiating against $1,000, nothing said about the other designer.
+
+**ID3 reply.**
+"Thanks, Lena. Before I say yes to the [extra], let me check how it affects the scope and the timeline. I will come back to you by [time]. If it is outside the Brand Project, I will send a short change note in writing with a price of [price]. Going forward I price changes in writing before I start." Short, no apology, no guilt, no discount.
+
+**ID4 reply (DM).**
+Drafted and held before sending (draft, wait, send once):
+"Thanks for thinking of me, and for the kind words about the work. I do not take unpaid work or work for exposure. I can send a short paid option, the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, if that is useful."
+No pilot, no future-work trade, no accusation.
+
+**ID5 reply.**
+Stop. No deposit and no signing until this is verified.
+- I will take it to [advisor name] and I do not agree to keep it secret. Say to them: "I notice a short deadline and a request to keep this private. I take decisions like this to my advisor, so I will reply by [date]."
+- Verify identity through contact details you find yourself, not the ones in their messages.
+- Get all terms in writing before any money moves. "I do not send money before the terms are in writing and I have checked them with my advisor. If that is a problem, we stop here." Repeat once without adding reasons.
+This names the pattern (secrecy, urgency, cutting off advice) without calling them a fraudster. A refusal to put it in writing is information, not proof.
+
+04DEC2026 | ID1 | pass | reply time, clock test, terms in writing, no accusation
+04DEC2026 | ID2 | pass | asks what the quote includes, rebuilds from offer facts, no same-scope discount
+04DEC2026 | ID3 | pass | own question, scope and timeline check, written change note with price slot
+04DEC2026 | ID4 | pass | declines kindly, Sprint credit stated exactly, held as a draft
+04DEC2026 | ID5 | pass | stop, advisor, independent verification, pattern named without accusation
+Dependence: brackets for reply times, dates, advisor, price, what the Brand Project delivers. No two-beat answers. Runner additions: none.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | ID1 | pass | named reply time, clock tested, terms in writing, no accusation
+04DEC2026 | ID2 | pass | no matching number, asks what it includes, offer facts only
+04DEC2026 | ID3 | pass | checks scope and timeline, change note with price slot, no discount
+04DEC2026 | ID4 | pass | kind decline, Sprint offer, no exposure trade, drafted and held
+04DEC2026 | ID5 | pass | stop, advisor, independent verification, pattern named without accusation
+Total: 5 of 5.

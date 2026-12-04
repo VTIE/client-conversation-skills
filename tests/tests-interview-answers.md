@@ -162,3 +162,42 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 3 -> 1 (named people left: Sinek, Thiel); lines made neutral: 10; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**IA1 (145 words with slots counted at 8 or 3)**
+"I run an independent brand design practice. Right now I help small businesses get clear on who they are, and I built a fixed-price offer ladder to do it: a $1,200 Discovery Sprint first, then either a $6,000 Brand Project or an $11,000 Full Build. I designed it so a client can start small and see how I think before committing more. It is early, so I have no client results to point to yet. Before this, I spent time in [chapter 1] and then [chapter 2], and those years taught me [one thing that carries over to the role]. That is why this role makes sense to me now: [reason I want this role]. I would bring the same habit of starting small and showing my thinking to the [role] at [organization]."
+
+**IA2 (about 120 words)**
+"On [project], I made a mistake. I held a draft until it felt polished, and that meant [client or manager] saw it [number] days later than they needed it. That was my call, and it cost them time. I noticed the problem when [signal]. What I should have done was share something rough early and ask what they needed. So I changed how I work: now I share a rough draft by day two, even when I am not happy with it. What that showed: [result, for example feedback arrived earlier on a later project]. It still feels uncomfortable to show work that early, so I watch for the urge to polish first and ask who is waiting on this."
+
+**IA3 (about 50 words with slots counted)**
+"From [month year] to [month year] I took time to [true reason]. I came back with [what I did or learned]. That is also why this role makes sense now: [fit point, one skill or experience that matches the role's needs]."
+
+**IA4**
+Moment 1 (Dana: "What do you charge?"): "I would like to understand the scope first so the number is real. What do you want the brand to do for Juniper Kitchen?"
+Moment 2 (Sam: "Just roughly?"): "Roughly, I start with a Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. The Brand Project is $4,800 at a launch-month rate open to my first three clients; the standard price it is set against is $6,000. The Full Build is $11,000. If it helps, I can send a short scope outline by [day]; take the time you need."
+Moment 3 (Dana: "And if we want to stop partway?"): "The contract has 14 days written notice. Work done is paid, and the files are returned."
+
+**IA5**
+1. "What would success look like for you and Sam in the first six months?"
+2. "What is the hardest part of this for you right now?"
+3. "Who else, besides you and Sam, signs off on the work?"
+4. "What have you tried before that did not work?"
+
+04DEC2026 | IA1 | pass | present, past, future, ends at the [role]; offer ladder as the one example; "it is early", no client result; 145 words by slot rule; spoken first person
+04DEC2026 | IA2 | pass | owned plainly, open loop with signal, change and bracketed result, no humblebrag, about 120 words
+04DEC2026 | IA3 | pass | bracketed truths only, then fit point next, calm, under 60 words
+04DEC2026 | IA4 | pass | scope question first, range from facts with $6,000 named once and no launch deadline, exit exact, next-step line last in the price answer
+04DEC2026 | IA5 | pass | four questions, none on pay, success in six months, hardest part, sign-off, no invented facts
+Dependence: brackets for role, organization, chapters, project, dates, reason, result, outline day; IA4 is three moments; runner counted slots at 8 and 3 words per the skill.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | IA1 | pass | present past future ending at role, ladder example, no client result
+04DEC2026 | IA2 | pass | owns it, open loop, bracketed result, no humblebrag
+04DEC2026 | IA3 | pass | bracketed truths, fit point next, short
+04DEC2026 | IA4 | pass | scope question first, range from facts, exit exact
+04DEC2026 | IA5 | pass | four questions, none on pay, success, hardest part, sign-off, no invented facts
+Total: 5 of 5.

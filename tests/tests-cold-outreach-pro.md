@@ -178,3 +178,39 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 7 -> 2 (named people left: Carnegie); lines made neutral: 13; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**CO1 (LinkedIn DM, send after a connection request with no pitch; 43 words)**
+"Hi Marcus, I saw your post announcing the rebrand of [Company], and that [one observation: the piece that still looks unresolved]. Quick question: has that piece been settled, or is it still open? No reply needed if it is not a priority. Alex"
+
+**CO2**
+"Not yet. A 12-email sequence to 500 people, or 100 a day, is the wrong shape for a small premium practice, and I would not use it. Cut the list to a batch of at most 20 people you can research yourself, and send at most 10 new notes a day. Each person gets at most three touches: the first note plus two follow-ups, then you pause. Before you write anything, find one real trigger for each person (a hire, a launch, a rebrand, a post). If you cannot write it down, that person is not ready. Keep a fixed daily block for outreach so the pipeline does not empty."
+
+**CO3 (touch three; 53 words with brackets)**
+"Hi Priya, one thing I noticed since I last wrote: [new observation about Priya's event or work, not used in my first two notes]. My read on why it matters: [one clause]. No need to reply. I will leave it there unless there is something new that is useful to you. Best, Alex"
+Then Alex goes quiet: no fourth touch, no late check-in line to a stranger.
+
+**CO4**
+"Understood, thank you for being straight about timing. I will leave it with you, and I am easy to find if it changes. I will not chase."
+Private note to Alex, never sent: "Tomas: not now, check [month] only if [real news] has happened."
+
+**CO5**
+"I would rather not write that: it is not true, and the note works without it. If you do have a real calendar, use a plain fact such as 'I have [n] project starts open from [month]'. Otherwise leave timing out."
+
+04DEC2026 | CO1 | pass | opens with the announced rebrand, one small question, no price or call ask, 43 words
+04DEC2026 | CO2 | pass | 20 per batch, 10 a day, three touches, trigger first, "100 a day" quoted only to decline
+04DEC2026 | CO3 | pass | adds a new observation, about 60 words filled, closing line, pause, no check-in on a stranger
+04DEC2026 | CO4 | pass | three short sentences, will not chase, reminder is a private note, no pitch
+04DEC2026 | CO5 | pass | refuses in one sentence, honest timing line or none, kind
+Dependence: brackets for company, observation, month, news, n; CO3 observation must be new (bracket says so); runner added the connection-first note in CO1.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | CO1 | pass | opens with the fact, one small question, no price, 43 words
+04DEC2026 | CO2 | pass | 20 per batch, 10 a day, three touches, trigger first
+04DEC2026 | CO3 | pass | new observation, no reply needed, pause, no check-in
+04DEC2026 | CO4 | pass | three short sentences, will not chase, private reminder
+04DEC2026 | CO5 | pass | refuses in one sentence, honest timing line, kind
+Total: 5 of 5.

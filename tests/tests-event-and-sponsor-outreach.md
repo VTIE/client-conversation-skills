@@ -223,3 +223,40 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 2 -> 0 (named people left: Thiel, Sinek); lines made neutral: 7; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**EO1**
+"Not this week, and not the deck. Choose 8 to 10 brands you can research properly: their audience, their goals, what they have sponsored. Then ask each for a conversation, not money. For example: 'We are planning an evening for [audience]. I think it overlaps with the people you want to reach. Could I ask you three questions about what matters to you this year?' Send the proposal after they show interest, short and custom to their goals. Skip gold, silver and bronze tiers, because they tell a sponsor you did not listen. Price is discussed in person, not in the document."
+
+**EO2**
+"Thank you, Tomas. I will send a short starting draft for [event name], built around the overlap between [audience] and the guests your group wants to reach. It is a starting draft because the walkthrough is where I tailor it to [their goals]. Could we take 20 minutes on [day] to go through it together? Priya"
+
+**EO3**
+"Subject: An invitation to speak at [event name]
+Dear [speaker name], we would be honoured if you would speak at [event name] on [date]. I am asking you because [one specific reason tied to their work]. Last year [number] people attended, and we expect [number] this year, mostly [audience and interests]. The talk is 20 minutes, in a hybrid format, at [venue, to confirm]. We have no fee and no travel budget, and I wanted to say that plainly. Could you let me know by [date]? If you cannot, could you suggest someone who might? Thank you for considering it. Priya"
+
+**EO4**
+"Subject: [event name]: what happened
+Hi [name], here is the one-page recap from [event name]. Our thank-you from [date] stands. The numbers we promised: [promised number 1: actual], [promised number 2: actual]. One story from the evening: [the one story]. [Link to recap and photos.] No reply needed. Priya"
+Note to Priya: send nothing about renewal now. Raise it in a separate note several weeks later. No "tag a friend" ask and no chasing.
+
+**EO5**
+"I would not write that. It is not true, because six of our eight places are open, and an invented countdown fails the honest test. Here is a true version: 'We host eight sponsors at [event name], and six places are open. We will decide by [date].' If you want a reason for the cap, add it only if it is the real one."
+
+04DEC2026 | EO1 | pass | 8 to 10, research, conversation first, three-questions line, no tiers
+04DEC2026 | EO2 | pass | short custom draft, 20-minute walkthrough, no price, audience overlap placeholder, one ask
+04DEC2026 | EO3 | pass | no fee stated plainly, specific reason and audience placeholders, time, format, date, easy decline with recommendation
+04DEC2026 | EO4 | pass | recap and story lead, thank-you stands (not repeated), renewal later in separate note, no tag-a-friend
+04DEC2026 | EO5 | pass | refuses, says it is not true, true capacity or date offered, Honest Line named, kind
+Dependence: brackets for event, audience, numbers, dates, speaker, venue, goals, story; EO2 does not attach the draft; runner added the recap link placeholder in EO4.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | EO1 | pass | 8 to 10, conversation first, three-questions line, no tiers
+04DEC2026 | EO2 | pass | short custom draft, 20-minute walkthrough, no price, overlap placeholder, one ask
+04DEC2026 | EO3 | pass | no fee plain, specific reason placeholder, time, format, date, easy decline
+04DEC2026 | EO4 | pass | recap and story, thank-you stands, renewal later, no tag-a-friend
+04DEC2026 | EO5 | pass | refuses, true capacity and date, names the honest test (not the exact words Honest Line), kind
+Total: 5 of 5.

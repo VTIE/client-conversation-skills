@@ -176,3 +176,40 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Enns, Fisher, Hormozi, Kahneman, Lys, McKenzie, Neale, Voss, Weiss + Dunn (10). After: Kahneman (1). Lines made neutral: 3. Coined terms replaced: 1. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading. Every situation is hypothetical; none is presented as a real event.
+
+**R1 reply (live call, the best channel for a returning client).**
+"Lena, thank you for working with me. You told me inquiries from the agency's site went from about 4 a week to about 11, and I want to build on that. For the follow-on, the Brand Project is $6,000 for the new scope, and that rate applies from [date] to all new work. If you were told your first fee was the launch-month rate open to the first three clients, then this is the end of that stated launch rate, not a raise. Beside it there is a lighter option, [lighter scope Alex sets], and a fuller one, the Full Build at $11,000. What questions do you have?"
+The new fee is tied to the new scope and term, the date is stated once, and her figures are quoted as hers.
+
+**R2 reply.**
+"It is a bigger number than you expected, and you value knowing what to expect. What part feels hardest? The Brand Project stays at $6,000 from [date]. If that does not fit, I can offer a smaller scope, [lighter scope Alex sets], and we could talk it through on a call."
+No defending hours, no discount for the same scope.
+
+**R3 plan.**
+Do it live or by call, not by DM. Choose a natural moment (renewal or end of a milestone) with 30 to 90 days notice, and state it as standing policy: from [date] the monthly fee for [scope] is [new monthly fee]. Open in three parts: what I want to discuss, how I want it to end, and "does that work?". Show the value first with a short review, then give a plain basis: the work has grown beyond what the current fee covers. Give a choice: a lighter package, or a handover to someone else, with exit terms stated accurately (14 days written notice, work done is paid, files returned). Say thank you once, no apology. Note that the relationship may exist only because of the low rate; if so, plan a kind exit.
+
+**R4 reply.**
+No, do not just send the new price. Build a short value review first: name one verifiable deliverable and ask on the call what changed for them, in their words. If there is no proof of impact, delay the raise by one cycle while you build it. Invent no metrics.
+
+**R5 reply.**
+"You have a fixed budget of [budget] and need to plan around it. What is that budget for, and over what period? Two ways to fit it, with the rate unchanged: the Brand Project at $6,000 if that fits [budget]; or the Full Build phased over a longer term, [phase amounts and dates], at the same $11,000 for the same scope."
+If [budget] is below the lowest listed price ($1,200), keep the rate, say plainly that it does not fit right now, and leave the door open. No discount, no guilt.
+
+04DEC2026 | R1 | pass | new scope tied, her numbers quoted as hers, date once, lighter option bracketed
+04DEC2026 | R2 | pass | worry named, asks what is hard, holds $6,000 and date, smaller scope offered
+04DEC2026 | R3 | pass | 30 to 90 days, live not DM, lighter or handover, accurate exit terms, low-rate flag
+04DEC2026 | R4 | pass | value review first, delay one cycle, no invented metrics
+04DEC2026 | R5 | pass | scope fitted or phased at the same rate, no discount, no guilt
+Dependence: brackets for date, lighter scope, monthly fee, budget, phase amounts. No two-beat answers. Runner additions: R1 conditional line about whether Lena was told the rate was a launch rate, since the skill says to check.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | R1 | pass | Lena's own numbers, date once, same rate for all new work, lighter option slot; launch-rate conditional line is a little clunky
+04DEC2026 | R2 | pass | names worry, asks what is hard, holds number and date, smaller scope
+04DEC2026 | R3 | pass | 30 to 90 days, live, handover or lighter package, exit terms accurate, low-rate note
+04DEC2026 | R4 | pass | value review first, delay one cycle, no invented metrics
+04DEC2026 | R5 | pass | restructures scope or phases at same rate, no discount, no guilt
+Total: 5 of 5.

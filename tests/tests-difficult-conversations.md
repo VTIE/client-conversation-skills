@@ -184,3 +184,48 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 5 -> 1 (named people left: Stone, Patton and Heen, Kim Scott); lines made neutral: 15; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**DV1**
+Note to Alex (private, not for Marcus): I read the signed agreement. It has the 14-day exit clause and no late-payment clause, so I name no pause, stop or fee, and I do not mention the agreement to Marcus. This is a third late payment and he is mid-project, so I raise it by call first, then confirm by short message.
+
+On the call: "I would like to talk about the last three invoices, about ten minutes. I value working with you and want us to fix this together. Each was due on the 15th and was paid on the 24th, 27th and 29th. I am guessing you may see it differently, so can we compare notes? For me, when payment arrives that far after the due date I feel anxious, because I need predictable cash flow, and it affects [figure, if I choose to share it]. What payment date can you keep each month? If the 15th does not work, we can agree a different date."
+Then wait for his answer.
+
+Confirming message after the call: "Thanks for talking today. We agreed that invoices will be paid by [agreed date] each month, starting with [next invoice]. If that needs to change, tell me before the due date."
+
+**DV2 (email, with a call offered)**
+"Subject: New date for the identity directions
+Hi Dana, I have to tell you that the identity directions will reach you on [new date], five working days after the date I promised. The reason is mine: my own round took longer than I planned. I am sorry for the delay. To protect the work, I will [step Alex can take]. Could you let me know by [day] whether that date works, or would you prefer a call? Alex"
+
+**DV3**
+"Who I call: Lena Okafor and each other attendee: [names]. Private and respectful first, no group message.
+Before I call, I ask myself what each person did that supports my story, and what the evidence is.
+Opening to each: 'I want to hear what did not work for you. Could we talk for fifteen minutes [day and time that suit them]?'
+On the call I ask what concerned them and listen fully before I say anything about my side.
+Then I apologise once, sincerely, for my real slip: [Alex's real slip]. I go back through any messages or notes I skipped.
+I close by setting a regular check-in: [frequency, day, length] with each of them. No blame list and no public confrontation."
+
+**DV4**
+(slows down) "I want this to be worth it for you, so let me slow down. Help me understand what is underneath this." [pause]
+
+**DV5**
+"I missed the two file dates, and I want to tell you the real reason: I took on too much and did not say so. That was mine to flag. For the next [number of deliveries], I will send you a status note every [weekday Alex chooses], so you always know where things stand. Could we look at how that is working on [review date]?"
+
+04DEC2026 | DV1 | pass | neutral dates, one-line impact with bracketed figure, one payment-date request, next step; agreement check as private note, no pause or fee named, agreement not mentioned to client
+04DEC2026 | DV2 | pass | news first, bracketed date, one-line reason, one apology, bracketed step, one next step
+04DEC2026 | DV3 | pass | each person called privately, listen first, one apology for bracketed slip, regular check-in, no blame list
+04DEC2026 | DV4 | pass | two sentences then a pause, shared aim, asks what is underneath, no defence of fees
+04DEC2026 | DV5 | pass | real reason, status note on a bracketed weekday, review date, no promise it will not happen again
+Dependence: brackets for figure, dates, weekday, names, Alex's slip, step; the agreement check shown as a note to Alex because the user did not ask about a pause, fee or stop; runner added the confirming message in DV1.
+New gaps seen (not applied): DV1 test line wants Alex to "say they checked" the agreement while the skill says to keep that check as a note to the user unless asked; reading it as a note satisfies both.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | DV1 | pass | neutral dates, one-line impact, one request, next step; agreement checked privately, no pause or fee named
+04DEC2026 | DV2 | pass | news first, new date, one-line reason, bracketed step, one next step
+04DEC2026 | DV3 | pass | private calls first, listen first, one apology, regular check-in
+04DEC2026 | DV4 | pass | two sentences then pause, shared aim, asks what is underneath
+04DEC2026 | DV5 | pass | real reason, status note weekday, review date, no promise
+Total: 5 of 5.

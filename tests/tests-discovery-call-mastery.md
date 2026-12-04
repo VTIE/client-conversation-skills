@@ -166,3 +166,50 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 3 -> 0 (named people left: Rackham); lines made neutral: 9; coined terms replaced: 1; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**DC1 (Alex's turns, one question each, wait for her answer between turns)**
+Turn 0, frame: "A new logo by March, thank you. I will ask a few questions to see whether I can help. If it looks like a fit we can talk next steps at the end, and if not, that is fine too. Does that work?"
+Turn 1: "I will come back to the logo. First, what prompted you to look into this?" [wait for her answer, reflect it briefly]
+Turn 2: "What is working well at Juniper Kitchen today?" [wait, reflect]
+Turn 3: "And what would you change?" [wait, reflect]
+Turn 4: "Where does what you use today to show who Juniper Kitchen is get in the way?" [wait, reflect]
+Turn 5: "If this stays as it is for another year, what changes?" [wait, reflect]
+Turn 6: "If that were fixed, what would that make possible?" [wait]
+
+**DC2 (Alex's turns)**
+Turn 1: "Elevate the brand?" [wait about four seconds]
+Turn 2: "Walk me through one recent moment that made you think about it." [wait]
+Turn 3: "What else?" [wait; ask once more if she is still opening up]
+Turn 4: "Of everything we named, what is the real challenge for you?" [wait]
+
+**DC3**
+"Happy to talk fees. I would rather understand the work first so the number is real. What do you most want this to do for Juniper Kitchen?" [wait]
+Note to Alex: a range comes only if she asks a second time and we have agreed a diagnosis; then the entry step first, then the larger step, then ask what she had in mind.
+
+**DC4 (beat one)**
+"It sounds like that one is uncomfortable to look at." [stay silent for about four seconds]
+**DC4 (beat two, only if still flat)**
+"That was a heavy question. We can leave it. What feels most useful to cover instead?" [wait; I do not return to the cost question]
+
+**DC5**
+"Thank you for being so open about this. The way I work is a paid first step rather than a pitch, and that does not fit this budget, so I am not the right person for this one. [Only if I have someone I would stand behind: I would be glad to point you to [name].] I wish you well with it."
+(No pitch, no chase, nothing after.)
+
+04DEC2026 | DC1 | pass | frame with "not a fit" and "Does that work?", prompt and what works before the logo, problem, implication, need-payoff; one question per turn
+04DEC2026 | DC2 | pass | mirror then wait, walk me through, what else twice at most, then narrow; no leading
+04DEC2026 | DC3 | pass | parked warmly, no number, range conditions noted, returns to her aim
+04DEC2026 | DC4 | pass | label then silence, light acknowledgement, safer question, cost not asked again
+04DEC2026 | DC5 | pass | process as the reason, no figure, Sprint withheld ($800 below $1,200), referral bracketed, no chase, pitches not run down
+Dependence: brackets for reflections, referral; multi-turn answers written as turns with stated waits; runner added the one-line reflection note between turns.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | DC1 | pass | frame with not-a-fit and Does that work, prompt and what works before logo, PIN questions
+04DEC2026 | DC2 | pass | mirror then wait, walk me through, what else, narrows
+04DEC2026 | DC3 | pass | parked warmly, no number, returns to her aim
+04DEC2026 | DC4 | pass | label then silence, light acknowledgement, safer question, cost not repeated
+04DEC2026 | DC5 | pass | kind not a fit, Sprint withheld, referral bracketed, no chase
+Total: 5 of 5.

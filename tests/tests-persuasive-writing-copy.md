@@ -213,3 +213,47 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Cialdini, Hormozi, Kahneman + Falk, Sinek, Thiel, Ogilvy, Hopkins, Handley, Wiebe, Schwartz (11). After: Cialdini, Kahneman, Schwartz (3). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**PW1 reply.**
+Subject: A note on [the specific thing noticed about Company]
+"Hi Marcus, I am writing because I noticed [specific observation]. The Discovery Sprint is a $1,200 paid first step, credited in full if you continue within 30 days. Would a short call about [the observation] be useful? If this is not useful, no reply is needed. Alex"
+Four sentences, one question, no flattery, no clients or results, nothing free.
+
+**PW2 reply.** (reader: unaware; order is situation, problem, small first step)
+Hero headline (10 words, each slot counted as one): "Your regulars love [the place]. What does a stranger see online?"
+Hero line: "A neighbor tells a friend about [the restaurant]. The friend looks it up on a phone and sees [what the page shows first]. [reader's own words]"
+Problem section: "Most owners never connect the way the brand looks to whether a table gets booked. [One observed fact, with source]. There are no case studies yet."
+Proof slot: "No case studies yet. Here is how the five days work: [what the Discovery Sprint delivers]."
+Call to action, one button, "Book the Discovery Sprint": "The Discovery Sprint is $1,200 for five working days, credited in full if a Brand Project or Full Build starts within 30 days." No promise of bookings.
+
+**PW3 reply.**
+To Lena: "Thanks for the thought. I would rather not put that on the page: it is a claim I cannot show a reader, and I would not say it to their face. If I set a real limit, [real capacity limit, if any], I will state it plainly." (If there is none, say nothing about capacity.)
+Page line: "Full Build: $11,000, 10 weeks, paid 50/25/25." No count, no date, no countdown.
+
+**PW4 reply.**
+"Dana and Sam, the shared goal is regulars who recommend Juniper Kitchen and Instagram followers who book tables. My recommendation is the Brand Project: $6,000, four weeks, 50% to start and 50% on approval. A launch-month rate of $4,800 is open to the first three clients; the end date is not set, and this line will change before it does. This gives you [what the Brand Project delivers]. It does not promise bookings or followers, and it does not include [scope exclusions]. [Dana's concern]: [answer]. [Sam's concern]: [answer]. If it helps, I can walk you both through it together. The next step is whenever suits you; there is no deadline. Exit terms: 14 days written notice, work done is paid, files returned."
+(Expiry, "spots are limited", the loss claim and "sign now" removed. No "was" price.)
+
+**PW5 reply.**
+This is an $11,000 engagement, and a banner will not close it. The banner's job is to earn a conversation, with the Discovery Sprint as the first step: $1,200, credited in full if the Full Build starts within 30 days.
+Distribution step: [how the right reader is reached, for example a named list or referral route] on [channel where the banner would run], so the banner is not carrying the plan alone.
+Draft headline (10 words): "Owner-run restaurants: a paid five-day first step on your brand." Button: "Book a short conversation."
+
+04DEC2026 | PW1 | pass | plain subject, four sentences, one question, graceful exit
+04DEC2026 | PW2 | pass | hero opens on reader, problem before offer, one step with credit terms, proof slot honest
+04DEC2026 | PW3 | pass | declines in a sentence, reason given, no invented cap, plain price line
+04DEC2026 | PW4 | pass | pressure removed, price plain, launch rate as it is with date not set, does-not line, exit terms
+04DEC2026 | PW5 | pass | price tier named, conversation copy, distribution with bracketed channel, 10-word headline
+Dependence: brackets for observation, situation fact, capacity limit, channel, scope exclusions, deciders' concerns. No two-beat answers. Runner additions: PW2 hero line is plain description of the situation with the observed fact bracketed.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | PW1 | pass | plain subject, four sentences, one question, exit line, nothing invented
+04DEC2026 | PW2 | pass | reader-first hero, problem before offer, single Sprint step, no invented proof
+04DEC2026 | PW3 | pass | declines cap, reason given, true limit only if real, plain price line
+04DEC2026 | PW4 | pass | pressure removed, price and launch rate stated honestly, exclusions, exit terms
+04DEC2026 | PW5 | pass | says banner will not close, Sprint first step, distribution slot, 10-word headline
+Total: 5 of 5.

@@ -35,7 +35,7 @@ Walk-away-power covers the goodbye lines. This skill covers what comes before an
 7. **Treat pressure as information.** Repeated pressure is a signal, not an argument; terms that shift after agreement are a walk trigger; log moved goalposts in writing; a threat ends the talk, politely. With people who use dependency or guilt, disengage early, do not try to save them, keep dated notes.
 8. **Leave with a gift, not a grudge.** One useful thing: a short note on what you noticed, a resource, or a referral. It lifts your standing and makes a return easy. Never a lecture.
 9. **The return protocol.** If they come back, do not give back what you declined. Check what changed, restate your terms, and ask for what you needed.
-   - "Glad to hear from you. Last time the fee and the timeline were the sticking points. Has either changed?"
+   - Ask first, restate after: "Glad to hear from you. What has changed since we last spoke?" Then, once they answer, restate the terms: "Last time the fee and the timeline were the sticking points. Do they still look the same on your side?"
 10. **A ladder for pitches and uneven terms.** Try to change the rules, then win a concession, and only then walk away; walking is the last step, and trading your values for the chance to win work costs more than it earns. Wording, with brackets: rule change, "Before we start, can we change one thing about how this is run: [rule you ask to change]?" Concession, "If I do this, could you agree to [concession you ask for] in return?" Then, if neither lands, the value-raising no in Move 5.
 
 ## Channel Versions

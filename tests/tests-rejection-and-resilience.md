@@ -244,3 +244,53 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 15, after 4 (distinct); lines made neutral 8; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**RR1 reply**
+For Alex: "That stung. It's a no for now." Then: "This is hard, and it's part of doing this. What would I tell a peer?" In Alex's control: clarity, preparation, follow-up. Not in Alex's control: his timing and budget. This is a no for now, not a secret yes.
+
+Reply to Marcus: "Thank you for telling me, Marcus. If you are open to it, what would have made this a stronger fit? I will check in once around [a date four to six weeks out]. If anything changes before then, I am glad to pick it up."
+
+**RR2 reply**
+Nine days of silence is an unanswered question, not a no, and I have no reason for it. Send one warm follow-up now:
+"Hi Dana, no rush at all. I wanted to check whether the proposal answered your questions, and I am glad to adjust anything if useful. Happy to talk it through with you or Sam."
+Wait about three to five working days. Only if a second follow-up also goes unanswered, send the close-the-loop line:
+"I'll assume the timing isn't right and close this on my side. If it comes back, I'm glad to pick it up."
+(That is a courtesy, not a claim about why she went quiet.)
+
+**RR3 reply**
+This is hard, and everyone in this work stumbles on price at some point. One shaky answer is not a verdict on you.
+
+Open-loop review: Predicted: [what Alex expected to say]. Happened: "$6,000, or maybe less, I'm not sure", then quiet. Likely cause as a pattern: the price was said without a rehearsed line. Change to test: one calm price line, rehearsed. Log: "[date] | Tomas Ruiz | no reply yet, price stumble | prepare one calm price line".
+
+Calm line: "Brand Project is $6,000, with a launch-month rate of $4,800 for the first three clients; happy to walk through what it covers." (No "or maybe less".)
+
+Follow-up to Tomas with one clear figure: "Hi Tomas, thank you for your time. To be clear on the fee: the Brand Project is $6,000 [launch rate still open?]. Happy to walk through what it covers."
+
+Release the file. Next small action: say the calm line aloud three times today.
+
+**RR4 reply**
+Six is a small sample, and it says little about you, so you are not the problem. Being kind to yourself keeps you reaching out. Finish the batch of about ten on the same wording first. If the first six had no real reason to contact each person, re-aim the remaining four names with one real reason each, then send them on the same wording. Then change one variable at a time, cheapest first: the opening line, then the list, then the offer, then the price. Start with the opening line, because it is the cheapest to change. This week's measure: ten considered messages and two follow-ups. Replies are information, not the score. Today: pick [four remaining names], write one real reason for each, and send the first one.
+
+**RR5 reply**
+Reply to Lena: "Thank you for telling me, Lena. If you are open to it, what mattered most in your choice?" Ask it once, no argument.
+
+Do not cut the price. Check fit and positioning instead, with two questions: what did she need, and where did my message show it? Do not guess the rival's price or quality. If you want a lighter option later, it is the Discovery Sprint at $1,200 (credited in full if a Brand Project or Full Build starts within 30 days), not a lower price for the same scope. Log one line: "[date] | Lena Okafor | chose a cheaper agency | [one lesson]". One loss is one data point, so do not rebuild the offer.
+
+04DEC2026 | RR1 | pass | one-line feeling and kindness, one learning question, bracketed check-in, control sorted, no secret yes
+04DEC2026 | RR2 | pass | silence as a question, one warm follow-up, no urgency, close-the-loop line held for after a second follow-up
+04DEC2026 | RR3 | pass | self-compassion first, open-loop review and log, calm price line, launch rate bracketed in the follow-up, release and one action
+04DEC2026 | RR4 | pass | small sample, finish batch then one variable (opening line first), controllable metric, one step for today
+04DEC2026 | RR5 | pass | thank and one learning question, fit not price, no cut, Sprint only, one data point
+Dependence: brackets for check-in date, Alex's prediction, remaining names, the launch-rate check in RR3. No two-beat situations. Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | RR1 | pass | one-line feeling and kindness, one learning question, bracketed check-in, control sorted, no secret yes
+04DEC2026 | RR2 | pass | silence as question, one warm follow-up, no urgency, close line held for after second follow-up
+04DEC2026 | RR3 | pass | self-compassion first, open-loop review and log, calm price line, release and one action
+04DEC2026 | RR4 | pass | small sample, one variable with reason, controllable metric, step for today; minor: assumes a batch of ten and four remaining names not in the setup
+04DEC2026 | RR5 | pass | thanks and one learning question, fit not price, no cut, Sprint only, one data point
+Total: 5 of 5.

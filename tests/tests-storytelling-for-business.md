@@ -276,3 +276,60 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 7, after 2 (distinct); lines made neutral 1; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**ST1 reply**
+"Boring usually means the moment has not been picked out yet. Was there one moment when something turned: a decision, a sentence a customer said?"
+
+Hold the draft until they answer. One small habit meanwhile: each evening, write one line about the most notable moment of the day, even a small one. After a month you have real moments to choose from.
+
+Skeleton for whatever they tell you: "We were [doing X], and [Y]. But [Z happened]. Therefore we [W]."
+
+**ST2 reply**
+Open with the diner, and move the year down the page. Draft:
+
+"A diner who finds Juniper Kitchen on Instagram wants [what they want from the table they book] and runs into [problem]. A regular who would happily recommend the place wants [what they would tell a friend] and [what gets in the way]. Juniper Kitchen is [the guide: the plan in a few steps]."
+
+Below it, the owner's story in three lines for Dana to fill in:
+1. Belief: [what Dana believes about food or hospitality].
+2. How she acts on it: [one decision she made that shows it].
+3. Proof: [one thing a reader can verify], with [one lived moment] and [one thing it cost her].
+
+Ask Dana: "When did you first care about this?" Then test the belief: would a smart sceptic argue back, or would everyone nod? If everyone nods, it is a slogan and we sharpen it. Keep it understated: small moments, few adjectives, no manufactured crisis. "Founded in [year]" can sit lower on the page.
+
+**ST3 reply**
+This is a template, not a case study: no real client or result exists yet. The draft is a list, so it needs a "But". Structure with slots:
+
+"[Client] was [doing X], and [Y]. But [what stood in the way, to be asked of the client]. Therefore we [what Alex did]. Now [a result the client can confirm]."
+
+Questions for the client when there is one: What stood in the way? What is one number a sceptic could check? What did you say about it, in your words, and may I use them in writing?
+
+Three lines to add to every case study:
+- Alex's work: [what was Alex's own work].
+- Luck or the client's own effort: [what was luck or the client's effort].
+- How typical: [how typical the result is, with the usual range].
+
+**ST4 reply**
+"I cannot write that, it did not happen; a story only works if it is true, and here is what did: [what actually happened]. What was one real moment, number or exact words from that time? I will build it around that. May I use your story and your words, in writing, and can I name you or keep you anonymous?"
+
+**ST5 reply**
+"A small business owner knows their work inside out, but cannot say it in one sentence a stranger would repeat. I am early, with no client results yet, and I am aiming for [the change Alex wants owners to get, e.g. a one-line explanation of their business]. What do you say when someone asks what your business does?"
+(About 60 words. Context, But, aim, question. Lesson dropped, no client or result claimed.)
+
+04DEC2026 | ST1 | pass | one question, daily capture in two sentences, bracketed And But Therefore, no invented story
+04DEC2026 | ST2 | pass | diner first, belief/act/proof bracketed, "when did you first care", sceptic test, no invented year or crisis
+04DEC2026 | ST3 | pass | bracketed But and questions, number and client's words with written permission, skill/luck/typical lines, labelled template
+04DEC2026 | ST4 | pass | one-line decline with the true-story reason, true alternative with one real detail, no exaggerated version
+04DEC2026 | ST5 | pass | context, But, aim, question, under 75 words, no client result, customer as hero
+Dependence: brackets for Dana's belief, decision, proof and the diner details; Alex's aim in ST5 is a bracket because the test gives none. No two-beat situations. Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | ST1 | pass | one moment question, daily line habit, And But Therefore with slots, no invented story
+04DEC2026 | ST2 | pass | diner first, belief/act/proof bracketed, when did you first care, sceptic test, no invented facts
+04DEC2026 | ST3 | pass | bracketed But and client questions, number and words with written permission, three lines, labelled template
+04DEC2026 | ST4 | pass | one-line decline with truth reason, true alternative with one real detail slot, no exaggerated version
+04DEC2026 | ST5 | pass | context, But, aim, question, under 75 words, no client result, customer first
+Total: 5 of 5.

@@ -372,3 +372,68 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Enns, Hormozi, Kahneman, Lys, Neale, Stark, Voss, Weiss + Sant, NEPQ (10). After: Kahneman (1). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**P1 reply (DM).**
+"Hi Dana, happy to put it in writing. Can we take [20 to 30] minutes first so it is right? I have [slot 1] or [slot 2] free."
+No prices, no proposal, nothing about the Discovery Sprint or fees.
+
+**P2 reply.** (about 320 words, the forward-to-Sam box counted inside)
+
+Dana and Sam, here is what we agreed.
+
+Where you are. Dana, you want Juniper Kitchen to feel as warm online as it does in person. Success means regulars recommend the place and a new Instagram follower books a table.
+
+What we will measure. (1) Regulars recommend Juniper Kitchen: [how Dana counts this, to confirm]. (2) A new Instagram follower books a table: [bookings that start from Instagram, counted how, to confirm]. (3) The online feel matches the room: [Dana and Sam's own check at the end].
+
+What it is worth. In Dana's words, about 20 more covers a week is worth about $1,500 a month.
+
+Options.
+A. Discovery Sprint, $1,200: the lighter start. Five working days, [what it delivers], credited in full if a Brand Project or Full Build starts within 30 days.
+B. Brand Project, $6,000: what I would do in your seat. Four weeks, [what it delivers], 50% to start and 50% on approval.
+C. Full Build, $11,000: adds [what it adds]. Ten weeks, paid 50/25/25.
+
+What each of us does. I [what I take on, from my real process]. You and Sam give feedback within [number] days of each round.
+
+Timeline. Brand Project: four weeks, [low to high] if feedback is late. Delays usually come from approvals and feedback rounds.
+
+Three ways this could go wrong. Feedback arrives late: we fix dates up front. You and Sam see it differently: we review together. The work lands but bookings do not move: I control design and delivery, not bookings, so we check [measure] at [checkpoint].
+
+Terms. 50% to start, 50% on approval. Exit: 14 days written notice, work done is paid, files returned.
+
+For Sam. Why this: it ties the brand to bookings. Why now: [real reason]. What it changes: a brand regulars recommend.
+
+Next step. Reply "go" and I will send the agreement; my next start slot is [real date or reason]. Shall we talk on [day]?
+
+Note to Alex, outside the proposal: Dana's figure of about $1,500 a month is below about ten times the fee; strengthen the value conversation, and do not inflate it. The $4,800 launch-month rate is not shown because Dana has not been told about it.
+Estimates assumed for you to confirm before sending: the four-week range and where delays happen, the three measures, the feedback turnaround, what each option delivers, and the three-line premortem.
+
+**P3 reply.**
+"Thanks, Priya. The fee covers the outcome, not the parts, so if you want to remove something, tell me which outcome you would drop. If it is [the brand guidelines and logo refinement], the lighter option is [lighter scope] at [fee]. It no longer covers [what guidelines and logo refinement give her], and the full scope stays at its current fee. Which outcome matters least to you right now?"
+No defensiveness, no same scope for less.
+
+**P4 reply.**
+"Hi Priya, one thought on getting the autumn supper series fully booked by September: [a short idea tied to the series, or a short answer to a question she asked]. If it is useful, I can walk you through it in a short call; I am free [slot]."
+Note to Alex: this is step one, something useful tied to her goal. Step two comes later, after a useful follow-up has had time: "Have you decided to put this on hold? A simple yes or no is fine." Not now. No pressure line and no slot scarcity.
+
+**P5 reply.**
+"Thanks, Tomas. I can do something for less by changing what is included, but I keep the Full Build fee for its full scope. The offers sit at $1,200, $6,000 and $11,000, so nothing sits at $8,800. The Brand Project is $6,000 for four weeks of a smaller scope: [what moves out of scope]. The Discovery Sprint is $1,200 and is credited in full if a Brand Project or Full Build starts within 30 days. What would need to be true for this to be an easy yes?"
+No launch-month rate used as a bargaining chip, no testimonial ask.
+
+04DEC2026 | P1 | pass | no prices, [20 to 30] minutes, two slots, warm and short, no Sprint mention
+04DEC2026 | P2 | pass | 321 words, her outcome first, three measures, A/B/C in order with B recommended, one number each, 4,800 not shown, value only her figure, ten-times note to Alex, range, premortem, forward box, next step with slot, assumptions list
+04DEC2026 | P3 | pass | outcomes not items, scope for fee, names what lighter covers, calm
+04DEC2026 | P4 | pass | useful and tied to her goal, call offered, close explained as step two
+04DEC2026 | P5 | pass | no discount, exact prices, no launch-rate chip, easy-yes question
+Dependence: brackets for slots, real date or reason, what each option delivers, measures, lighter scope and fee for P3, the idea in P4. No two-beat answers. Runner additions: P2 measures are bracketed for Dana to confirm because the notes give outcomes but not measures.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | P1 | pass | no prices, 20 to 30 minute call, two slots, warm and short
+04DEC2026 | P2 | pass | about 321 words, measures, options in order, launch rate hidden, Dana's own figure, note to Alex, premortem, Sam box, estimates list
+04DEC2026 | P3 | pass | outcomes not items, scope for fee, names what is dropped
+04DEC2026 | P4 | pass | useful idea tied to her goal, later close explained, short call offered
+04DEC2026 | P5 | pass | no discount, exact prices, launch rate not used, easy-yes question
+Total: 5 of 5.

@@ -208,3 +208,48 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Kahneman, Klaff + Thiel, Ali, Kubba, Kawasaki (6). After: Thiel, Kahneman (2). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**IP1 reply.**
+Cut it to the ten-slide spine, in order: 1 problem, 2 solution, 3 why now, 4 market, 5 product, 6 traction or proof, 7 business model, 8 competition or alternatives, 9 team, 10 ask and use of funds. Aim for about twenty minutes and large type as a guide.
+Cut test for every slide: if the audience can read it faster than you speak, cut it. The offers, process detail, long founder story and screenshots move to an appendix.
+Proof slide: there are no paying clients yet, so say so, labelled pre-revenue: $0 revenue, [number] conversations held, [tests run], [written interest]. No invented traction.
+Pre-send strikes: no "no competitors" (name real alternatives), no jargon, no 30-slide decks, no absurd valuation. Also match the funder: a fixed-fee practice usually suits no outside money or an angel for working capital, so say so before pitching it.
+
+**IP2 reply.**
+"No one yet. I am pre-revenue, with no paying clients yet, and [number] conversations with [investors, only if true]. What would help you decide?"
+Calm, one breath, no hint of rival interest, no deadline.
+
+**IP3 reply.**
+"That is a fair concern: why would a small restaurant owner pay when Canva or a freelancer is cheaper? My hypothesis, since I have no paying clients yet, is that owners who want a fixed price and a defined first step will pay for the Discovery Sprint: $1,200, five working days, credited in full if a Brand Project or Full Build starts within 30 days. I can go through the alternatives in more detail if useful."
+Alternatives, each in one clause, none dismissed: DIY tools such as Canva, [difference]; a freelancer, [difference]; another design studio, [difference]; doing nothing, [difference]. Only the fixed, priced first step is a difference I can state as checkable today; the rest stay bracketed.
+
+**IP4 reply.**
+1. Eligibility first, before any application work: entity type (for-profit, nonprofit or individual), geography, funding cap and purpose. A for-profit fixed-fee business may not qualify. All of this is [to confirm]; ask the program officer before drafting. If it does not qualify, stop and say so.
+2. Read the foundation's stated priorities, [priorities], and use their language honestly. Follow their format exactly: sections, order, word and page limits.
+3. Ask for the pre-application call with the program officer.
+4. If eligible, lay out the logic model: need [bracketed evidence], approach, outcomes [numbers in brackets], and how each outcome is measured. Add Alex's capacity and a plan beyond the grant. No invented outcomes or past results.
+
+**IP5 reply.**
+One sentence: "I help owner-run neighborhood restaurants turn their brand into one regulars recommend, so that our goal is more regulars who recommend them and more followers who book tables." (Goal, not a result, because nothing is measured yet. First target is a type of customer, not a named person.)
+Five numbers, labelled: today, $0 revenue, no paying clients; growth, none yet [bracket]; what a customer costs and returns, Discovery Sprint $1,200, Brand Project $6,000, Full Build $11,000, return [to be measured]; runway after this round [range, estimate]; what the round buys [range, estimate].
+Premortem: if this failed in a year, the likely reasons are [the first offer is not bought], [too few conversations turn into calls], [one person cannot sell and deliver at once].
+Close: "I am raising [amount, range] to cover [use] for [months]. May I send you [slide 7] for your feedback and set a follow-up for [date]?" I would also say plainly that a fee-for-service practice may not suit venture money; I am here for [working capital or advice].
+
+04DEC2026 | IP1 | pass | spine in order, appendix, cut test, honest proof slide, four strikes
+04DEC2026 | IP2 | pass | truth, stage disclosed, ends with a question
+04DEC2026 | IP3 | pass | fair concern, two sentences then offer, four alternatives, one checkable difference labelled hypothesis
+04DEC2026 | IP4 | pass | eligibility first and bracketed, priorities, officer call, logic model conditional on eligibility
+04DEC2026 | IP5 | pass | sentence in form with goal wording, five numbers, premortem, ask with next step
+Dependence: brackets for investor count, differences for competitors, priorities, round figures. No two-beat answers. Runner additions: IP3 gives one checkable difference and brackets the others as the skill says; IP4 logic model offered only if eligible.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | IP1 | pass | spine in order, appendix, cut test, honest proof, strikes
+04DEC2026 | IP2 | pass | no one yet, stage disclosed, ends with question
+04DEC2026 | IP3 | pass | fair concern, short answer, four alternatives, hypothesis label
+04DEC2026 | IP4 | pass | eligibility first, priorities, officer call, bracketed logic model
+04DEC2026 | IP5 | pass | one-sentence wording is clunky ('so that our goal is') but has the three slots; five numbers, premortem, ask all present
+Total: 5 of 5.

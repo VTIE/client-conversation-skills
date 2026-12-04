@@ -173,3 +173,46 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 9, after 3 (distinct); lines made neutral 8; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**SR1 reply**
+"I am sure we can find something fair if we are a good fit. Could you share the range for the role? On my current pay, I would rather focus on what this role is worth and what I can do in it. Could you tell me more about the scope and level?"
+
+**SR2 reply**
+On the call: "Thank you, I am excited about this role. So the base is $90,000. I would like a day to review the whole package." Then pause, and accept nothing yet.
+
+In writing (email):
+"Thank you again for the offer. Based on [named salary survey or posted range] and the scope of [the role], I am looking for $100,000 to $110,000. I am excited about [specific thing about the role] and open to discussing the full package. Could we talk [day]?"
+The floor ($98,000) and target ($108,000) stay private. No other offer, no deadline, no threat.
+
+**SR3 reply**
+"It sounds like budget is frozen this year, and I appreciate you telling me plainly. Since base cannot move, could we look at a title that matches the work, a review date, a bonus, or a written plan with goals and a dated path to the next raise? What would next year's compensation look like? I will send you a short written summary of what we discussed by [my day], and could we set our next talk for [date]?"
+
+**SR4 reply**
+1. Meeting request first (no surprises): "I would like 20 minutes this week or next to talk about my role and where I can add the most value. I will bring a short summary of results and what I plan next; is [day] or [day] better?"
+2. Written case, one to two pages: [result 1], [result 2], [result 3]; market data from [named survey], [$ low] to [$ high]; what I will do next; the requested figure [$ figure].
+3. In the meeting, ask first: "What does extraordinary look like in this role, and what would it take to be successful here?" Then, if I know their constraint, name it warmly; if not, ask "What would make this easy for you to take forward?"
+4. State the figure with its evidence, no ultimatum: "Based on [named survey] and these results, I am looking for [$ figure]. Could we also write down the success terms so my next review rests on evidence?"
+
+**SR5 reply** (two beats)
+Beat 1, whole reply: "Happy to scope it. What result do you want, and what would it be worth to you?"
+
+Beat 2, after her answer (her answer is [her stated result]; no value figure assumed): "Thank you, that helps. For [her stated result] I would start with the smallest step, the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. The project fee for [her stated result] is the Brand Project at $6,000, four weeks, 50% to start and 50% on approval. Which of those fits where you are?" (No hourly figure, no hours estimate, no launch-month rate in this first fee answer, no discount, Full Build not named because her result as given is not that large.)
+
+04DEC2026 | SR1 | pass | no number, no past pay, flips to the range, four sentences or fewer
+04DEC2026 | SR2 | pass | thanks, repeats $90,000, asks a day; written counter $100,000 to $110,000 with named source, floor and target private
+04DEC2026 | SR3 | pass | labels the freeze, names title, review date, bonus, written plan, asks next year question, written summary on own day, date slot
+04DEC2026 | SR4 | pass | meeting request, written case, success question, bracketed figure with evidence, no ultimatum
+04DEC2026 | SR5 | pass | beat 1 is only the question; beat 2 Sprint then Brand Project, credit stated correctly, offer numbers only
+Dependence: brackets for survey source, dates, results and figures; SR5 is two beats and beat 2 relies on a bracket for Dana's answer, since the test gives none and her $1,500 estimate is not usable here. Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | SR1 | pass | no number or past pay, flips to range, four sentences
+04DEC2026 | SR2 | pass | thanks, repeats $90,000, asks a day; written counter with named source, floor and target private
+04DEC2026 | SR3 | pass | labels freeze, title/review date/bonus/plan, info question, written summary and date slot
+04DEC2026 | SR4 | pass | meeting request, written case, success question, bracketed figure with evidence, no ultimatum
+04DEC2026 | SR5 | pass | beat 1 question only; beat 2 Sprint and Brand Project from offer numbers, credit stated correctly
+Total: 5 of 5.

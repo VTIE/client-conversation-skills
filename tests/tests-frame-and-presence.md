@@ -155,3 +155,38 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 7 -> 2 (named people left: Johnstone); lines made neutral: 12; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**FP1**
+"Here is how I usually work: a short conversation, then a paid Discovery Sprint, then a proposal if it is a fit. It is fine if we both decide it is not right. I do not do speculative concepts. The Discovery Sprint is $1,200 and is credited in full if a Brand Project or Full Build starts within 30 days, so the work is right from the start. Would that suit you, or is it not the right fit?"
+
+**FP2**
+[pause] "The range is $6,000 to $11,000, depending on scope, with a $1,200 Discovery Sprint as a smaller first step. What do you want the number to cover?" [stop]
+
+**FP3**
+"Comparing is sensible, and I am glad you are doing it. I will not match a price, and I cannot speak to their figure or their work. What differs here: the Discovery Sprint comes first and is credited in full if the Brand Project starts within 30 days, and the exit is plain: 14 days written notice, work done is paid, files returned. [One further real difference, if any.] If the other studio is the better fit, that is fine. If it helps, I can send the Sprint details in writing so you can compare them side by side."
+
+**FP4**
+[pause, slow] "You are right. I asked you twice, and that was my miss. I can hear this has been frustrating. I will merge both sets of notes into one list and send it by [time]. Would you like a short break, or shall we come back to this tomorrow?"
+
+**FP5**
+First, confirm the pattern, because this is a rule of thumb, not proof: compare the three instances (dates and what was said: [dates]) and watch one more meeting. Do not escalate, do not try to win the person over, do not shine brighter, no tactics. Keep the work clean and say it plainly: "Here is what is finished and what is next."
+If the pattern holds, plan a quiet exit through the contract, in plain words, not as a threat: "I am giving 14 days written notice. Work done to [date] is paid, and all files are returned. Here is what is finished and what is next."
+
+04DEC2026 | FP1 | pass | process named, speculative concepts declined once, Sprint $1,200 with credit, closing question accepts a no, no apology or portfolio
+04DEC2026 | FP2 | pass | visible pause, range from sample numbers only, asks what it should cover, then stops
+04DEC2026 | FP3 | pass | agrees warmly, no matching or guess, two differences from facts, fine if other is better, soft next step
+04DEC2026 | FP4 | pass | short slow sentences, one valid point agreed once, tension labelled once, break or tomorrow plus concrete next step
+04DEC2026 | FP5 | pass | confirm pattern first (rule of thumb), no escalation, clean handover line, quiet exit with contract terms only
+Dependence: brackets for time, dates, other difference; FP2 uses [pause] and [stop] markers; FP5 is an advice answer; runner added the "send the Sprint details in writing" step in FP3.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | FP1 | pass | process named, declines once, Sprint with credit, closing question accepts a no
+04DEC2026 | FP2 | pass | pause, range from sample numbers, asks what it covers, stops
+04DEC2026 | FP3 | pass | agrees warmly, no matching, two facts-based differences, fine if other fits
+04DEC2026 | FP4 | pass | short sentences, valid point once, tension labelled, break or tomorrow plus next step
+04DEC2026 | FP5 | pass | confirm pattern first, no escalation, clean line, quiet exit on contract terms
+Total: 5 of 5.

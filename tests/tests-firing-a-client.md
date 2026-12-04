@@ -166,3 +166,43 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 6 -> 1 (named people left: Kishimi and Koga); lines made neutral: 11; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**FC1**
+Do not fire yet. The first four weeks were smooth, so try one honest repair, owned by you, before deciding.
+1. Diagnose: six weekend "urgent" messages in four weeks and feedback usually three days late. Part of it is your own tiredness, so note that too.
+2. One repair conversation, with specifics: "I want this to work for both of us. The current pattern is not sustainable for me: late feedback and weekend asks. Here is what would make it work: feedback within [N] days of each delivery, and weekend asks sent to [channel] and answered on [next working day]. On my side, I will [shared part, for example send each round by [day]], and access to [files and accounts] stays [as agreed]. Is that possible?"
+3. Write criteria with numbers now: safety and respect; fair payment; fit with my focus; capacity cost. For example, feedback more than [N] days late, or more than [N] weekend asks a month. If a criterion fails twice after the repair, that is your answer.
+4. Keep dated notes from today (date, what happened, what was asked), so your read rests on a pattern, not a feeling.
+
+**FC2 (email)**
+"Subject: Our arrangement
+Hi Lena, thank you for the work we have done together. I will finish our arrangement through [date] and will not renew. I am narrowing my practice to brand identity projects, and weekly social posting sits outside that, so I would rather say so now than let it drift. Before [date] I will send you the files and a short summary. If useful, I can suggest [people I would stand behind], and I will tell them what they would be taking on before I pass on your name. Thank you again. Alex"
+
+**FC3 (email; Alex first tells the illustrator privately: "I am ending my work with Priya on [date]. Your part of this project finishes on [date]; I will confirm anything due for work done.")**
+"Subject: Ending our project
+Hi Priya, I am ending our work together. This email is my written notice under our agreement: 14 days, so my last day is [date]. The way we have been working together is not one I can keep up, and I would rather end it cleanly than let it wear on everyone. Work done to [date] is paid for, and the files come back to you. The arithmetic: work done to [date] is [share]% of the Brand Project fee, [amount]. You have paid the 50% to start, [amount]. The final invoice is the difference, [balance], by [date]; if the work done is less than what you paid, I will credit or refund [amount]. I will send all files and a short summary of where we are before [date]. Thank you for the good parts of this. Alex"
+
+**FC4**
+"Thank you, Marcus, and thank you for the offer. I will not change my decision for a fee. What has changed on the late feedback and the weekend demands? My decision stands unless that underlying problem is solved. Otherwise my last day is [date], and I will make the next weeks as smooth as I can."
+
+**FC5**
+"Thank you, Tomas, and I can hear that this is hard to read. My decision stands, and the handover is on [date]. I will make the next weeks as smooth as I can."
+
+04DEC2026 | FC1 | pass | no firing yet, one repair with specifics and shared parts, numbered criteria, twice-failed rule, dated notes
+04DEC2026 | FC2 | pass | natural end, fit reason, bracketed date, files and summary, referrals as "people I would stand behind" with disclosure
+04DEC2026 | FC3 | pass | notice period (14 days written) named, handover and final invoice date, arithmetic against 50% with bracketed share, no blame beyond respect limit
+04DEC2026 | FC4 | pass | thanks, holds, no new reasons, asks what changed once, never for a fee
+04DEC2026 | FC5 | pass | acknowledges feeling, one thanks, decision once, date kept, no reasons
+Dependence: brackets for dates, N, share, amounts, channel, referrals; FC1 is an advice answer with script; FC3 includes a private note to the illustrator (Move 6); runner chose notice period (b) because sharp words carried on after the boundary talk.
+New gaps seen (not applied): FC3 does not say whether to state the repeated behaviour in the email; I kept to the respect limit only.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | FC1 | pass | no firing yet, one repair, shared parts, criteria, dated notes
+04DEC2026 | FC2 | pass | natural end, fit reason, date, handover, referrals as people I would stand behind
+04DEC2026 | FC3 | pass | 14-day notice named, handover, final invoice date, arithmetic with brackets
+04DEC2026 | FC4 | pass | thanks, holds, no new reasons, asks what changed, never for a fee
+04DEC2026 | FC5 | pass | feeling acknowledged, thanks once, decision once, date kept
+Total: 5 of 5.

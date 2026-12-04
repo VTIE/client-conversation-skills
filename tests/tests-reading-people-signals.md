@@ -170,3 +170,45 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Greene, Hughes, Kahneman, Voss + Williams, Navarro, Ekman, Barrett, Hartwig, Levine, Van Edwards (11). After: Navarro, Ekman, Levine (3). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**RPS1 reply.** (two beats, because the offer waits for her answer)
+Read: her baseline for five minutes was warm, quick and curious. The change came right after the number, so the shift is about the number or what it touches. It is a hypothesis, not a verdict: she may be thinking, not rejecting.
+Beat 1: stay silent for about ten seconds after "Okay." Then: "I sensed that landed differently. What is your honest reaction to that number?" When she answers, repeat the reason back in one line to check I heard it, then ask what she would like to happen next.
+Beat 2 (only after I have heard her): if the issue is price, offer a smaller start as an option, not a discount: "One option is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days." The $6,000 fee stays.
+
+**RPS2 reply.** (two beats)
+Read: warmth is interest, not commitment. What is missing is a named person, a date and a next step.
+Beat 1: "I am glad it fits. You said 'team': who else weighs in? I know Sam is part of this with you." Then listen.
+Beat 2 (after she answers): offer a short pack she can forward, [contents], and ask: "What would you like to happen between now and our next conversation? Could we pencil in [date]?" No guess about Sam's view, no pressure.
+
+**RPS3 reply.**
+Compare to the client's own pattern: paragraphs, questions and hours-fast replies have become "ok" and "fine" after two days. That is a change worth a question, not a sign of anger or lost interest; it may just be a busy week.
+Message: "Hi [name], thanks for getting back to me on [the draft]. Is this still the priority right now, or has something shifted? Either answer is fine, and a one-word reply works." One message, no guilt, no stacked follow-ups, no new terms. If ending ever comes up, it is 14 days written notice, work done is paid, files returned.
+
+**RPS4 reply.**
+Start from a reasonable assumption of truth; the suspicion is a hypothesis with no evidence yet.
+Say: "That sounds like a strong result. Can you take me through it step by step: what the group asked for, what your part was, and how the result was measured?"
+Then verify independently: ask to speak to a contact at the group or see published work, and check a public source yourself. Decide on what the checks show, not on how smooth the telling was. Until it checks out, treat the claim as unconfirmed and do not rely on it. No accusation if it fails.
+
+**RPS5 reply.**
+The pivot is information, not a conclusion: not "no budget", not "lying". It is a hypothesis; it could be authority, timing or discomfort.
+Return once, with an easy question about process: "How do spend decisions like this usually get made on your side: who signs off, and when?" No demand for a number, no lower price. If he pivots again, release it in one line: "Understood. If the budget picture gets clearer, I am glad to pick this back up." Note it for the follow-up.
+
+04DEC2026 | RPS1 | pass | timing named, ten-second wait, observation question, Sprint offered only in beat 2
+04DEC2026 | RPS2 | pass | missing actions named, asks who weighs in, pack offered only after the answer
+04DEC2026 | RPS3 | pass | baseline comparison, neutral cause once, one easy question, no guilt
+04DEC2026 | RPS4 | pass | no accusation, step-by-step ask, independent check, decision on evidence
+04DEC2026 | RPS5 | pass | one easy question on process, release line, no price named
+Dependence: RPS1 and RPS2 are two-beat answers (skill says never offer before they answer). Brackets for pack contents, date, draft, name. Runner additions: none.
+New gaps seen (not applied): the tests for RPS1 and RPS2 list the offer lines without saying they belong to a second beat; a one-reply reader could fail them.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | RPS1 | pass | exact moment, ten-second wait, Sprint offered after hearing her, fee held
+04DEC2026 | RPS2 | pass | missing actions named, 'team' quoted, pack and dated step sit in beat 2 (a one-reply reader could miss them)
+04DEC2026 | RPS3 | pass | own pattern, neutral cause, one easy question, exit terms accurate
+04DEC2026 | RPS4 | pass | no accusation, walkthrough, independent checks, decide on checks
+04DEC2026 | RPS5 | pass | hypothesis, one process question, release line, no lower price
+Total: 5 of 5.

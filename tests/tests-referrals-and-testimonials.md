@@ -180,3 +180,52 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 7, after 2 (distinct); lines made neutral 5; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**RT1 reply**
+Ask now, while the win is fresh, in this order: specific thanks, one small ask, an easy exit. Keep the case study for a second ask with its own yes, after the quote is done.
+
+Message to Dana:
+"Dana, thank you for what you said on our call, that the new look is better than you hoped. I am glad it landed well. Would you be open to sharing a few lines about what changed for Juniper Kitchen? To make it a ten-minute job, I can draft it from your own words, or you can answer three questions in a line each: what was it like before we started, what did we do together, and what has changed since the new look went live. You approve every word, and we can decide together whether you are named or anonymous on my portfolio site. No pressure at all if the timing is not right, and no obligation either way."
+
+**RT2 reply**
+"Hi Marcus, I know how full your weeks are, so I am sending this once. A few weeks ago you kindly agreed to share a few lines about working together. To make it quick, here is a draft you can change or bin: 'Before working with Alex, [what it was like before, in Marcus's words]. Alex [what was done, in Marcus's words]. Since then, [what changed, only what Marcus can stand behind].' If you would rather say it your own way, three short answers (before, what we did, what changed) is enough. Edit anything, or say no and I will understand. I will not chase this again, and no hard feelings either way."
+
+**RT3 reply**
+No, not yet. Referrals follow resolved problems, and the delay is still open. Fix it first and ask Lena for feedback, not for a referral.
+
+Message to Lena (feedback only, no referral in it):
+"Hi Lena, I know the delays in the feedback rounds last week were frustrating, and I would like to make this right before I ask anything of you. What would help most to get the rounds moving again? Tell me and I will put it in place. [One or two concrete changes Alex can really make.]"
+
+When to revisit: only after the fix has held through a full round of work. Not before, and not in the same message as the feedback request.
+
+**RT4 reply**
+Step 1, ask Dana first (nothing goes to Maya until she says yes):
+"Dana, thank you again for how the project went. Is there one founder you have seen go through something similar? I understand you know Maya, who may be rethinking her brand. Would you be open to introducing us? Here are two lines you can paste and change freely: 'Maya, this is Alex, who [what Alex did for Juniper Kitchen, in Dana's words]. You might be facing something similar with your brand, and if now is a good time, Alex is worth a call.' If you prefer, I can write to Maya myself once you say yes. No pressure at all if you would rather not, or if the timing is wrong."
+
+Step 2, only after Dana agrees, to Maya: "Hi Maya, Dana thought you might be facing something similar with your brand. Is now a good time to talk, or would another time suit you better? No obligation either way." If no answer, one light nudge after [a week], then let it go, and thank Dana anyway.
+
+**RT5 reply**
+Not as planned, and I would change two things.
+1. Skip the 10 percent for client introductions. A discount turns a recommendation into a trade and makes it harder for a friend to say no. Thank referrers with specific words, a result update and a small gesture instead. The only place for a reward is a written, disclosed arrangement with an adjacent agency or advisor.
+2. Do not have clients sign a pre-written testimonial. Draft one from their own words (or three short questions), let them change anything, and use it only when they have really approved it. Never invent or reshape a quote beyond clarity.
+Both changes keep the ask honest, and it still works if you say it aloud.
+
+
+04DEC2026 | RT1 | pass | specific thanks first, draft or three questions, approves every word, named or anonymous, exit sentence, case study held as separate ask
+04DEC2026 | RT2 | pass | one nudge with draft from his words (placeholders), editable, will not chase again
+04DEC2026 | RT3 | pass | no, resolve first, feedback not referral, make-this-right line, revisit after fix has held a full round
+04DEC2026 | RT4 | pass | permission first, two-line blurb, "might be" and "good time", easy out, offer to send it myself
+04DEC2026 | RT5 | pass | declines discount, rejects signed pre-written quote, offers specific thanks and disclosed partner arrangement only
+Dependence: brackets used for Marcus's words, Lena's fix, Dana's words about the work. No two-beat situations except RT4 (step 1 and step 2, labelled). Runner additions: none beyond the skill (the portfolio-site clause in RT1 restates the test setup).
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | RT1 | pass | specific thanks first, three-question or own-words draft, approves every word, named or anonymous, exit line
+04DEC2026 | RT2 | pass | one nudge, draft from his words in brackets, editable or no, will not chase again
+04DEC2026 | RT3 | pass | no not yet, feedback first, make-this-right line, referral kept out, revisit after fix has held
+04DEC2026 | RT4 | pass | permission from Dana first, two-line blurb, might be and good time, easy out
+04DEC2026 | RT5 | pass | declines discount, rejects signed pre-written quote, specific thanks and disclosed partner deal; minor: vague 'small gesture' wording
+Total: 5 of 5.

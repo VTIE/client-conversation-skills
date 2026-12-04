@@ -201,3 +201,52 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 4 -> 2 (named people left: Kahneman, Dixon and Adamson); lines made neutral: 8; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**BA1 (73 words)**
+"Marcus, my recommendation is the Brand Project: $6,000 for 4 weeks, 50% to start and 50% on approval. It fits because you asked for brand strategy for [your company]. The launch-month rate of $4,800 is open to the first three clients. For something smaller, the Discovery Sprint is $1,200, credited in full if a Brand Project or Full Build starts within 30 days. First step: reply yes and I will send the agreement."
+
+**BA2**
+"Thank you for asking these directly. Here is the written summary.
+Stages: [stage 1], [stage 2], [stage 3], with the scope detail in the agreement.
+What you will see at each stage: [deliverable and date for each stage].
+How we will know it is working: [success criteria we agree before starting].
+Assumptions: [assumptions, for example who decides and what you provide].
+If it goes badly: 14 days written notice, work done to that point is paid, and all files are returned.
+References: I am new to this, so I have no paying clients to name and I will not invent one. The Discovery Sprint is a small first step at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, so you can see how I think before committing more.
+Please take the time to read it. I will follow up on [date] unless you would like a different day."
+
+**BA3**
+"I am glad it feels right. How do you and Sam like to decide something like this, what would make it easy for the two of you, and what might worry him? Below is a note you can forward to him as it is. If it helps, I can join a second short call with both of you on [date].
+
+Forwardable note: The Brand Project for Juniper Kitchen includes [what is included]. It takes 4 weeks. The price is $6,000, with a launch-month rate of $4,800 open to the first three clients, paid 50% to start and 50% on approval. Exit: 14 days written notice, work done to that point is paid, and all files are returned."
+
+**BA4**
+"Thank you for the call. It sounds as if you are the person who wants this to happen, so I would like to equip you for the board. Three quick things: who else will weigh in and what each cares about, who is most likely to object and what they would say, and the date you want to decide by? Here is a one-page note you can share. If it helps, I can join a short call with the board to answer questions.
+
+One-page note: The same terms for everyone. We start with a Discovery Sprint at $1,200, then the Brand Project at $6,000. Exit is 14 days written notice, work done is paid, files returned.
+Likely concerns by role: Chair, [concern and answer]. Treasurer, [concern and answer, for example cost: the Sprint is the small first step]. Programme lead, [concern and answer]."
+
+**BA5 Beat 1**
+"I like the ambition, Marcus. Two questions before we plan: who else is in this market, and how have similar launches usually gone? What I control is [what I can honestly deliver, once scoped]. I cannot promise a three-week date before I have scoped the work, and I cannot promise how the market responds."
+
+**BA5 Beat 2 (after he answers about competitors)**
+"Thank you, that helps. A realistic range for a launch like this is [range, with its source], or I have no range yet and will not guess. To make it real, let us pin down three decisions in writing: 1. [decision], owner [name], by [date]. 2. [decision], owner [name], by [date]. 3. [decision], owner [name], by [date]. The next step is still the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. Terms are unchanged."
+
+04DEC2026 | BA1 | pass | one recommendation, one fallback, first step, 73 words, no label or extra discount
+04DEC2026 | BA2 | pass | stages, exit terms, honest on references, Sprint offered, follow-up date bracketed
+04DEC2026 | BA3 | pass | one compound question (how they decide, what makes it easy, worry), forwardable note with price and exit terms, dated call bracketed
+04DEC2026 | BA4 | pass | champion plus compound question incl. objector, forwardable page by role, same terms
+04DEC2026 | BA5 | pass | beat 1 asks competitors and control only, no date promise; beat 2 range slot plus three decisions
+Dependence: brackets for company, dates, roles, range, deliverables; two beats for BA5; runner added the "[your company]" mention in BA1 and the compound question in BA3 and BA4 (allowed by Move 6).
+New gaps seen (not applied): BA3 test asks for "what would make deciding easy" as its own line, which the skill's ordering rule only covers by folding it into the compound question.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | BA1 | pass | one recommendation, one fallback, first step, 73 words
+04DEC2026 | BA2 | pass | stages, exit terms, honest on references, Sprint, follow-up date
+04DEC2026 | BA3 | pass | asks how they decide, forwardable note with price and exit, dated call
+04DEC2026 | BA4 | pass | champion, forwardable page by role, objector asked, same terms
+04DEC2026 | BA5 | pass | beat 1 asks market, no date promise, beat 2 three decisions, terms unchanged
+Total: 5 of 5.

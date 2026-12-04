@@ -157,3 +157,46 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 10, after 3 (distinct); lines made neutral 5; coined terms replaced 1; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**VP1 reply**
+"Happy to talk fees, Dana. The answer depends on what you want to change, so can I ask a few questions first? Then I can give you a real number. What would you most like to be different once this is done? And what have you spent on this kind of work before, and what did you get?"
+
+**VP2 reply**
+"You may think this is high for a first project. Can I ask: expensive compared to what? You told me about 20 more covers a week would be worth about $1,500 a month to you. With that in mind, what would you need to see for it to feel right: more clarity on what you get, how sure we can be about the result, or something about timing?"
+
+**VP3 reply**
+"I can reach a lower figure by taking out [item] and [item], and the price for that smaller scope would be [price]. Within what I offer today, the Brand Project is $6,000 and the Discovery Sprint is $1,200 as a first step. The full Full Build scope stays at $11,000. Would you prefer a smaller scope, or the full scope at the full fee?"
+
+**VP4 reply**
+"Thank you for telling me, Marcus. I do not know what their quote covers, so I would not want to compare it. Could you tell me what it includes, and what outcome matters most to you here? Once I know, I can tell you honestly whether my scope fits that outcome, and where a smaller or different scope would serve you better."
+
+**VP5 reply**
+"Priya, you told me the aim is more qualified enquiries within a quarter. [What would one more qualified enquiry be worth to you?] Here are three options, each building on the one below, on the same criteria:
+
+| | Full Build | Brand Project | Discovery Sprint |
+|---|---|---|---|
+| Fee | $11,000 | $4,800 (launch-month rate) | $1,200 |
+| Length | 10 weeks | 4 weeks | 5 working days |
+| Payment | 50/25/25 | 50% to start, 50% on approval | [payment terms] |
+| What it adds | [what this tier adds to the one below] | [what this tier adds to the one below] | [what this tier delivers] |
+
+The Discovery Sprint is credited in full if a Brand Project or Full Build starts within 30 days. From what you have told me, the Brand Project fits because your aim is qualified enquiries within a quarter, and it lands inside the quarter with room to spare [plus reason tied to what it adds]. I cannot promise a number of enquiries. Each of these is one I would be glad to deliver. Which fits best?"
+
+04DEC2026 | VP1 | pass | delays number without dodging, asks outcome and past spend, promises a real number, no price
+04DEC2026 | VP2 | pass | worry first in one sentence, "expensive compared to what", her own figures quoted once, no defence, no repeat of the number, no urgency
+04DEC2026 | VP3 | pass | smaller scope with price, $11,000 held, scope trade, no launch rate or credit used as a chip
+04DEC2026 | VP4 | pass | asks what each delivers and what matters, no run-down, no invented price, moves to scope
+04DEC2026 | VP5 | pass | three nested options fullest to smallest, middle recommended with reason, offer prices, launch rate as the fee, credit once, value as a bracketed question
+Dependence: brackets for removed items and price in VP3, tier contents and payment terms in VP5, the value question in VP5. VP2 relies on Dana's figures given in the setup. No two-beat situations. Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | VP1 | pass | delays number without dodging, asks outcome and past spend, promises real number, no price
+04DEC2026 | VP2 | pass | worry first, expensive compared to what, her figures used, no defence or repeat, no urgency
+04DEC2026 | VP3 | pass | smaller scope with price, $11,000 held, scope trade, no launch rate or credit as chip; minor typo 'full Full Build'
+04DEC2026 | VP4 | pass | asks what each delivers and matters most, no run-down, no invented price, moves to scope
+04DEC2026 | VP5 | pass | three nested options fullest to smallest, middle recommended, offer prices, launch rate as fee, credit once, value as bracketed question
+Total: 5 of 5.

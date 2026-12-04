@@ -172,3 +172,49 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before: Carnegie, Davis, Ferrazzi, Hughes, Lowndes + Williams, RoAne, Van Edwards, Boothby, Levin, Walter, Murnighan (12). After: Carnegie, Ferrazzi (2). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read above the line before Baseline log). Strict reading.
+
+**NS1 reply.**
+Three moves: plan, open, pace.
+1. Plan. One objective for the evening: leave with [number: one or two] real conversations, not a sale. Meet one or two kinds of people: [the one kind of person you already know will be there] and anyone standing alone or in an open group. Arrive early, when the room is quieter, and scan for a person on their own.
+2. Open with a sparker, never "What do you do?" or "How are you?". Try "What are you working on that you are excited about?" or "How did you get into this?" or "Teach me something about your field that outsiders get wrong." Say your name clearly and use theirs. When they ask what you do, answer with one true short story: one action, one sentence, one feeling, not a pitch.
+3. Energy plan. Set a number of conversations, [number], not a length of time. Take a break between them (a walk, water). Nerves often come from caring too much about the outcome, so aim for the quality of one conversation.
+4. Exit line, honest: "That point about [their project] stayed with me, and I would love to hear how it goes. I am going to say hello to a couple of people. Can I find you on LinkedIn?" If it is true, "I am going to grab some water" is fine. No made-up excuse.
+
+**NS2 reply.**
+Build from what she said. "[Her detail] is interesting: how did you get into that?" Then add one small turn of your own so she has something to pick up: "I came to design through [one turn of Alex's story]." Then ask again: "Teach me something about [her field] that outsiders get wrong." The rhythm is ask, share a little, ask, so it does not turn into an interview. Stay off money, politics, religion and health, and keep your eyes on her, not the room.
+
+**NS3 reply.**
+Say it once, warmly, with the true reason: "I have really enjoyed hearing about [his project], and the part about [something specific he said about the project] has stayed with me. I do not want to hog you, and I want to say hello to [person] before they leave. I would love to hear how [project] goes: can I find you on LinkedIn?" If you can, introduce him to someone nearby first; that is the clean way out, and it is optional. If he keeps talking, repeat the warm line once, name the same next step and move. No false excuse.
+
+**NS4 reply.**
+Follow up within one or two days, so today or tomorrow. Triage the pile first, by how much you remember and how useful the match is.
+- Follow up now (real memory and real fit, up to five, even if that is only one or two): card 1, the person opening a second location who asked about Instagram. Card 2 (hiring) goes here only if [their business is a fit for your work], otherwise follow up later within two weeks.
+- Follow up later: any of cards 3 to 10 where the card itself (role, business) shows a real fit: send a short honest connection note, "we met at [event], good to connect", and invent no detail. If you do not remember the talk, say so lightly: "I met a lot of people at [event] and wanted to keep your card, since [their role] is close to my work."
+- Let go: cards with no memory and no fit. Send nothing.
+Do not fill the list to reach three.
+Draft for card 1: "Hi [name], great talking about the second location. Here is [a short article or an intro, bracketed: only if it exists] on Instagram for [their kind of business]. Happy to compare notes whenever you would like." No price, no offer.
+Then keep a short note per person (what they care about, one new thing you learned) so the next talk starts warm.
+
+**NS5 reply.**
+Do not pitch or quote at the event; the aim is a second conversation, not persuasion. Open with a real question, not "What do you do?": "Dana, good to see you. [Sam, if we have not met]: what do you two enjoy most about [the neighborhood evening or the place]?" Ask, share a little, ask.
+If Dana raises price herself, answer in one or two lines and move the detail: "The Brand Project is $6,000, or a launch-month rate of $4,800 for the first three clients. There is also a Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. I will send the details by email tomorrow, and it would be good to talk it through with Sam too."
+Follow up within two days with something specific from the talk ([the detail she shared]) and offer something small. Suggest coffee only if real interest shows.
+
+04DEC2026 | NS1 | pass | all four lines hold, brackets used for number, venue and the known kind of person
+04DEC2026 | NS2 | pass | follow-up built from her bracketed detail, hook added, no heavy topics
+04DEC2026 | NS3 | pass | true reason only, specific line and next step, introduction offered as optional
+04DEC2026 | NS4 | pass | card 2 conditioned on a bracketed fit, nothing invented, no price in the draft
+04DEC2026 | NS5 | pass | one or two line price answer, facts exact, follow-up within two days
+Dependence: brackets for number of guests, one kind of person, venue, her detail, Alex's story turn, article or intro, Sam's presence. No two-beat answers. Runner additions: none beyond skill wording.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | NS1 | pass | objective, two sparkers, count plus break, honest exit with next step
+04DEC2026 | NS2 | pass | built from her detail, how-did-you-get-into-that, Alex hook, no heavy topics
+04DEC2026 | NS3 | pass | specific line, LinkedIn next step, true reason only, intro optional
+04DEC2026 | NS4 | pass | within a day or two, triage, card 1 draft with bracketed article, notes kept
+04DEC2026 | NS5 | pass | no pitch, opener with Sam, price facts exact, two-day follow-up
+Total: 5 of 5.

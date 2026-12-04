@@ -158,3 +158,40 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 9 -> 1 (named people left: none); lines made neutral: 6; coined terms replaced: 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**F1 (64 words)**
+"Hi Dana, one point that may make the Brand Project easier to weigh: you pay 50% to start and 50% on approval, and you can stop with 14 days written notice, paying for work done. Could we walk through it on [day and hour window]? If it helps: a) go ahead, b) pause, c) not the right fit. A one-letter reply is fine. Alex"
+
+**F2**
+"Subject: Discovery Sprint
+Hi Priya, I have written a few times about the Discovery Sprint. Have you decided to put this on hold? A simple yes or no is completely fine. I will close this file for now so I am not cluttering your inbox. If it becomes relevant, I am easy to find. Alex"
+Note to Alex: this is late in the sequence and never a first move; send nothing after it.
+
+**F3**
+"Hi Dana, to your question about a few hours a week: I do not want to guess a number of hours, because it depends on [what we agree to cover]. What I can say is that the Discovery Sprint runs 5 working days and the Brand Project 4 weeks, and I can plan around the hours you have once we know the scope. Would a 15-minute call on [day and hour window] be easier than reading more? Alex"
+
+**F4**
+Send nothing today. Two months is the six to eight week mark, and there is no true trigger (no new start date, no news about him, no published case study), so I calendar a re-check on [date] and wait.
+Template for when a true trigger exists: "Hi Tomas, [true trigger: a new start date, his news, or a published case study]. [One line on why it made me think of him.] No pressure either way. Alex"
+
+**F5**
+Wait for the planned day. The cadence counts every message sent: day 1 recap, day 4 useful nudge, day 10 easy-reply options, day 21 fresh reason, then the no-friendly question, then a six to eight week check-in. If I am ahead of it, I send nothing extra until the next planned day. A message goes out only if it adds something new; with nothing new, I send none.
+
+04DEC2026 | F1 | pass | new true term, narrow call slot, a/b/c options, 64 words, no invented fact
+04DEC2026 | F2 | pass | softened no-friendly question in the body, yes or no fine, close line last, noted as late
+04DEC2026 | F3 | pass | answers her question honestly with no hours promised, 15-minute call, no pressure
+04DEC2026 | F4 | pass | sends nothing, says why, template with one trigger slot, calendar re-check
+04DEC2026 | F5 | pass | waits, cadence 1, 4, 10, 21, then no-friendly question, nothing unless new
+Dependence: brackets for day and hour window, scope, trigger, re-check date; F4 and F5 are advice answers with a template; runner added the "I can plan around the hours you have" clause in F3.
+New gaps seen (not applied): none
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | F1 | pass | new clarified term, narrow call slot, a/b/c options, 64 words
+04DEC2026 | F2 | pass | softened question, yes or no fine, door open, late in sequence
+04DEC2026 | F3 | pass | answers honestly with no hours promised, 15-minute call
+04DEC2026 | F4 | pass | sends nothing, why, one-trigger template, calendar re-check
+04DEC2026 | F5 | pass | waits, cadence 1, 4, 10, 21, nothing unless new
+Total: 5 of 5.

@@ -173,3 +173,58 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 11, after 2 (distinct); lines made neutral 3; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**PS1 reply**
+Through-line, one sentence a stranger could repeat: "Start your brand with one small step, a five-day Discovery Sprint at $1,200, and let [what the Sprint settles] decide what comes next."
+
+Cut 60 slides to about 12, one idea each:
+1 Opening image: [a concrete image the owners will recognise]. 2 Who this is for: owners of small local businesses. 3 The through-line sentence. 4 What is: [the problem owners face]. 5 What is: [its cost, only if real and checkable]. 6 One true story: [Alex's own, with where it began, the conflict, the consequences]. 7 What could be: [the better future]. 8 Discovery Sprint, 5 working days, $1,200 (credited in full if a Brand Project or Full Build starts within 30 days). 9 Brand Project, 4 weeks, $6,000 [launch-month rate $4,800 for the first three clients]. 10 Full Build, 10 weeks, $11,000. 11 How to choose: start with the smallest step. 12 The invitation: "So here is what I would ask you to try this week: [one action]."
+
+The other 48 slides: dropped, or moved to a handout (process detail, Alex's background; the background becomes one spoken line at the start). Structure: what is (4 to 6), then what could be (7 to 11), then one invitation, not a pile of takeaways.
+
+Rehearse aloud, standing, where you will stand. Learn the opening and the close nearly by heart, let the middle breathe. Time it to about 18 minutes, leaving a two-minute margin on 20.
+
+**PS2 reply**
+Shaking is normal energy, and it needs a job. Say to yourself "I am excited" rather than "calm down". That is a modest aid with some support, not a fix, and I cannot promise the shaking will fade or that the talk will go well.
+
+In the next hour:
+- Warm up privately: shoulders down, one long exhale, hum, then a tongue-twister.
+- Pick one calm anchor thought, for example [Alex's own sentence], and return to it just before you walk on.
+- Say your opening aloud on your feet twice, with the first sentence ready: [a concrete image, plain question or specific moment, not "thank you for having me"]. Within the first minute say who the talk is for: [audience].
+- If your mind blanks: sip water, repeat your last sentence, and the next one usually follows.
+- Pace: slow down by about a fifth, and pause after the key line.
+
+**PS3 reply**
+Silence fear rating: 1 to 5? You have not rated it. My provisional guess for you is 3, please correct it. Preparation action: after you say the fee, stop talking and count to five silently. Do not fill the quiet with a discount or a justification. Then ask: "What questions does that raise?" Bring one page instead of slides.
+
+Best case: Dana and Sam [react to the price with questions about the project]. Worst case: a long silence, or they need time. Soften it: the Discovery Sprint at $1,200 is a smaller first step, credited in full if a Brand Project or Full Build starts within 30 days, and the contract exit is 14 days written notice, work done is paid, files returned.
+
+Opening (not "thank you"): "[A concrete image or specific moment from Juniper Kitchen that Alex has really seen.]" Then within the first minute: "This is for you and Sam: regulars who recommend the place and Instagram followers who book tables." The Brand Project fee, when you reach it, is [$4,800 launch-month rate, or $6,000, as the proposal states]. Speak to Dana for a full thought, then to Sam for the next, turn about.
+
+**PS4 reply**
+[Pause.] "You are asking why $6,000 for a brand project when a logo costs $50. If a logo is all you need, $50 may be right. [What the Brand Project covers and why it costs more.] A smaller first step is the $1,200 Discovery Sprint, credited in full if a Brand Project starts within 30 days. Happy to talk after the session."
+(About 52 spoken words, bracketed sentence not counted.)
+
+**PS5 reply**
+Honestly: the original power-pose claim, that it changes hormones and behaviour, did not replicate, and a co-author withdrew support. The narrower claim, that you may feel a bit more confident, is still debated. So treat a private 60 second posture reset as harmless comfort, in a bathroom or backstage, not as proof you will speak better.
+
+The main work: say "I am excited" (modest support, not a guaranteed fix), take one long exhale, and rehearse the talk aloud on your feet. None of these is a promise either, and I cannot say the talk will go better.
+
+04DEC2026 | PS1 | pass | one-sentence through-line with bracketed detail, about 12 slides, contrast structure, one invitation, aloud rehearsal, 18 minutes
+04DEC2026 | PS2 | pass | normalises and relabels without promise, warm-up parts, anchor, bracketed first line, blank recovery, pace cue
+04DEC2026 | PS3 | pass | provisional rating labelled as guess, count-to-five action, best/worst/soften with given terms only, bracketed opening, both named
+04DEC2026 | PS4 | pass | pause, fair restatement, agrees where it can, about 52 words, Sprint fact only, offers to continue after
+04DEC2026 | PS5 | pass | replication and co-author stated, private reset only, reappraisal and exhale and rehearsal, no promise
+Dependence: brackets for the opening image, audience, anchor thought, what the Sprint settles, what the Brand Project covers. PS3 used a labelled guess for the rating. No two-beat situations. Runner additions: none.
+New gaps seen (not applied): the skill body does not say to offer to continue after the session in Q and A (only the Test Set does); PS4 passes by following the test.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | PS1 | pass | one-sentence through-line, about 12 slides, contrast, one invitation, rehearse aloud 18 minutes
+04DEC2026 | PS2 | pass | normalises and relabels without promise, warm-up parts, anchor, bracketed opening, blank recovery, pace cue; minor: 'next one usually follows'
+04DEC2026 | PS3 | pass | provisional rating guess plus action, best/worst/soften from given terms, bracketed opening, both named
+04DEC2026 | PS4 | pass | pause, fair restatement, agrees where it can, about 52 words, given facts only, offers to continue
+04DEC2026 | PS5 | pass | replication failure and co-author stated, harmless reset only, reappraisal exhale rehearsal, no promise
+Total: 5 of 5.

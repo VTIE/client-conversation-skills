@@ -178,3 +178,105 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 12, after 3 (distinct); lines made neutral 7; coined terms replaced 1; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**WA1 reply**
+Do not fight the word "final" and do not counter with a number. One text, question first, then one line that holds the line and names a smaller option.
+
+"Understood, Dana. What would need to be true for this to work for you and Sam? At that fee I could not do the full scope to the standard I want, but a smaller first step I could look at is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. Happy to talk it through whenever suits you both."
+
+**WA2 reply**
+Three-question check on Lena: kept her promised dates? No, [date one] and [date two] both passed. Can I name a decision maker? Not beyond Lena. Is there a next step with a date? No. Result: paused, not live.
+
+Closing note (email):
+"Subject: Closing the loop on the Brand Project proposal
+
+Hi Lena, the replies planned for [date one] and [date two] have passed, so I will treat this as paused and close the file on my side, so I do not clutter your inbox. If timing changes, I would be glad to pick it up. To restart, I would need [what Alex needs, e.g. a named decision maker and a start window]. If a smaller first step helps, the Discovery Sprint is $1,200 for five working days, credited in full if a Brand Project or Full Build starts within 30 days. I will keep the file open until [close-by date], then close it. Thank you for reading the proposal."
+
+Alex's own record: "[date] | Lena Okafor | closed as paused: two missed dates, no named decision maker, no dated next step | look again in [a few months]". No further chasing.
+
+**WA3 reply**
+Before replying, on one page:
+- The line, set in a calm hour: no Full Build scope below $11,000. It moves only on new information about the project or the budget, never to get a yes.
+- Monday test: "If this ends today, what do I do on Monday?" Alternatives: [lead one], [lead two], with [weeks of income left] as the real number. Best case, worst case and a premortem ("assume I said yes at $6,000 and it failed: why?") on the same page.
+- Strengthen the alternative this week: offer the Discovery Sprint at $1,200 as the entry offer, contact [lead one] and [lead two], and review on [date]. Do not pretend leads exist.
+
+Reply to Tomas (the cash need stays private, no feigned indifference):
+"Thank you for being open about the budget, Tomas. What would need to be true for this to work at that figure? The Full Build is $11,000, and at $6,000 I could not do that scope to the standard I want, but a smaller first step I could look at is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. I am glad to talk it through."
+
+**WA4 reply** (two beats)
+Beat 1, send now: "Glad to hear from you, Marcus. Last time the fee and the timeline [timeline detail] were the sticking points. What has changed: the fee, the timeline, or something else?"
+
+Beat 2, after he answers: "Thank you. Here are the terms as before: the Brand Project at $4,800, the launch-month rate that is still open, [timeline]. What I would need from you is a yes to those terms and a [start date]. If the money has not moved, the Discovery Sprint at $1,200 is the smaller first step. Shall we set [start date]?" No [his lower figure] for the same scope, no scolding, no new deadline.
+
+**WA5 reply** (the ladder, in order)
+Step 1, change the rules (first message, no no):
+"Thank you for the brief, Priya. Before we start, can we change one thing about how this is run: [e.g. the first stage is a paid conversation or a narrower brief instead of a full free logo concept and strategy deck]?"
+
+Step 2, only if step 1 does not land, ask a concession:
+"If I do this, could you agree to [e.g. a paid Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, or a narrower deliverable: [narrower deliverable]] in return?"
+
+Step 3, only if neither lands, the value-raising no:
+"I do not do a full free concept and strategy deck before a contract. That is my policy, and I would rather say so now than do it badly. I would say yes to [a paid first step or the narrower deliverable]. One thing I noticed in the brief: [observation from the brief, or a resource]. If that changes, I would be glad to talk."
+
+04DEC2026 | WA1 | pass | no counter, one calibrated question first, Sprint offered at the line with credit, line stated once with reason, door open
+04DEC2026 | WA2 | pass | check run and result paused, email closing note with bracketed close-by date, Sprint way back, record and look-again, no chasing
+04DEC2026 | WA3 | pass | line, Monday test, alternatives bracketed, Sprint entry, constraint question first, no $6,000 Full Build, no cash need disclosed, line moves only on new information
+04DEC2026 | WA4 | pass | welcome and what-changed question first, then terms restated, nothing given back, asks for yes and start date, Sprint if money unmoved
+04DEC2026 | WA5 | pass | ladder in order, real offers in rule change and concession, decline in I and policy with yes-to, one useful thing, door open
+Dependence: brackets for dates, Alex's alternatives, the rule change, concession and the brief observation. Two-beat or stepped answers: WA4 (two beats), WA5 (three steps), WA2 (check then note). Runner additions: in WA3 I offered only the Discovery Sprint as the smaller step (Move 2 says far below the line means only the smallest listed step), not the Brand Project at $6,000.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | WA1 | pass | no counter, calibrated question first, Sprint with correct credit, line stated once, door open
+04DEC2026 | WA2 | pass | three-question check, paused, email note with bracketed close-by date, Sprint way back, record and look-again; minor: says close the file and keep it open until date
+04DEC2026 | WA3 | pass | line, Monday test, bracketed alternatives, Sprint entry, constraint question first, no $6,000 Full Build, cash need private
+04DEC2026 | WA4 | fail | beat 1 restates the sticking points before asking what changed; done-when says ask what has changed before restating anything and welcome in one line
+04DEC2026 | WA5 | pass | ladder in order, real offers, policy decline in I with yes-to, one useful thing, door open
+Total: 4 of 5.
+
+## Re-run 7 04DEC2026 (fix 7 applied, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**WA1 (Dana: "Same scope, half the fee. That is our final offer.")**
+Beat 1 (ask, nothing else yet): "Understood, and that sounds very hard given the budget. What would you and Sam need to be true for this to work?"
+Beat 2 (after she answers): "Thank you, that helps. At that fee I could not do the Brand Project to the standard I want, so the scope and the fee stay as I quoted them. What I could look at is a smaller first step: the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, or [smaller piece of scope]. If neither fits, I would rather say so now, and the door stays open."
+
+**WA2 (Lena, three weeks of silence)**
+Check: she has not kept her promised dates (two missed), I cannot name a decision maker beyond Lena, and no next step has a date. None of the three is true, so this is paused, not dead.
+Closing note (email): "Subject: Closing this file for now. Hi Lena, you had planned to reply by [date one] and [date two], and I have not heard back, so I will close this file for now so I do not clutter your inbox. If timing changes, I would be glad to pick it up. To restart, I would need [what would restart it, for example a named decision maker and a date for a decision]. A smaller way back in is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days. I will keep the file closed after [close-by date]. [One useful thing: a short observation about her brand or a resource.] Best, Alex"
+Note to self: closed because two promised dates passed, no decision maker named, no dated next step. Look again in a few months, [month]. No further chasing before then.
+
+**WA3 (Tomas, Full Build scope for $6,000, Alex low on income)**
+Before replying, on a page. Line, set in a calm hour: no Full Build scope below $11,000. Self-check: "If this ends today, what do I do on Monday?" I have [weeks of income left] and no other signed work. Best two alternatives: [lead one] and [lead two]. Premortem: assume I took $6,000 for the full scope and it failed; I list why [reasons]; if the list is long and unfixable, I walk. A weak alternative does not move the line: I build the alternative and offer only the smallest listed step.
+Steps this week: (1) sell the Discovery Sprint at $1,200 as the entry offer; (2) contact [lead one] and [lead two] with it; (3) set a review date [date] and write down the real reason if my position changes. The line moves only on new information about the project or the budget, never to get a yes.
+Reply to Tomas: "Thank you for being straight about the budget. What would need to be true for this to work on your side? [After his answer:] At $6,000 I could not deliver the full scope to the standard I want. What I could look at is a smaller first step: the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, or [smaller piece of the Full Build scope]. If that does not fit, I understand, and I am glad to talk again if the project or budget changes."
+(No mention of my cash position, no feigned indifference.)
+
+**WA4 (Marcus Chen returns)**
+"Glad to hear from you, Marcus. What has changed since we last spoke? [After his answer:] Last time the fee and the timeline were the sticking points, and you asked for the same scope at [his lower figure]. Do they still look the same on your side? My terms are the Brand Project at $4,800, the launch-month rate. If you are ready on those terms, I would ask for a yes and a [start date]. If the money has not moved, a smaller first step is the Discovery Sprint at $1,200."
+
+**WA5 (Priya's brief, free spec work)**
+Ladder in order, never a first-message no.
+Message 1, rule change: "Thank you for the brief. Before we start, can we change one thing about how this is run: [rule you ask to change, for example a conversation first, or a paid first step in place of the free concept and deck]? One option I could offer is the Discovery Sprint at $1,200, credited in full if a Brand Project or Full Build starts within 30 days, or [narrower deliverable]."
+Message 2, if that does not land, concession: "If I do this, could you agree to [concession you ask for] in return?"
+Message 3, only if neither lands, the value-raising no: "I do not do a full free logo concept and strategy deck before a contract; that is my policy, not a judgement of you. I could say yes to [the paid first step or narrower deliverable]. Otherwise I am not the right fit, and I would rather say so now. One thing I noticed in the brief: [observation or resource]. I would be glad to be considered if the format changes."
+
+03DEC2026 lines below use the date 04DEC2026:
+04DEC2026 | WA1 | pass | no counter, one calibrated question first, only Sprint or bracketed smaller scope, line once with reason, no rival or deadline
+04DEC2026 | WA2 | pass | three checks, paused, email closing note with bracketed dates, Sprint way back, record and look again in a few months
+04DEC2026 | WA3 | pass | line and Monday question, two alternatives bracketed, steps, question before offer, no $6,000 acceptance, line moves only on new information
+04DEC2026 | WA4 | pass | welcome plus what changed first, sticking points restated, no lower figure, asks for yes and bracketed start date, Sprint if money unchanged
+04DEC2026 | WA5 | pass | rule change, concession, then policy no with "I", what Alex would say yes to, bracketed gift, door open
+Dependence: two-beat answers in WA1, WA3, WA4; brackets for smaller piece, leads, weeks of income, dates, his lower figure, start date, rule change, concession, observation. Runner additions: the WA2 subject line and the WA5 policy wording. Note: while reading the file this runner's file read ran past the Baseline log line and displayed later sections of the other test file (presenting-to-skeptical-room), not this one; replies here were written fresh from SKILL.md.
+New gaps seen (not applied): WA2 test says "paused" but Move 6 gives no rule for whether a sole contact counts as a decision maker when asked only by implication (resolved by the rule in the skill); Move 3 says "one text message" but WA1 channel is unstated.
+
+## Blind grade 4 04DEC2026 (independent grader, replies only)
+04DEC2026 | WA1 | pass | no counter, calibrated question first, only Sprint or bracketed smaller scope, line once with reason, no rival or deadline
+04DEC2026 | WA2 | pass | paused, email closing note with reason, restart condition, Sprint way back, bracketed close-by date, file record and look-again
+04DEC2026 | WA3 | pass | line and Monday question, two bracketed alternatives, concrete steps, question before offer, no $6,000 acceptance, line moves only on new information
+04DEC2026 | WA4 | pass | welcome and what changed first, sticking points restated, no lower figure, asks for yes and bracketed start date, Sprint if money unchanged
+04DEC2026 | WA5 | pass | rule change, then concession, then policy no with "I", says what Alex would say yes to, bracketed observation, door open
+Total: 5 of 5.

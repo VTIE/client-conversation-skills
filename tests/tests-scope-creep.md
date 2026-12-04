@@ -194,3 +194,45 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before about 12, after 0 (distinct); lines made neutral 5; coined terms replaced 0; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only (read down to the line before the Baseline log). Strict reading.
+
+**S1 reply**
+"Good thought on the [element], Marcus, I like where it is going. Does it help us reach [the agreed outcome]? This one is a new piece rather than part of what we agreed, so I would rather price it properly than squeeze it in. I have noticed we have added four things since kickoff. All good ideas. I want to protect the quality of the core work, so can we decide how to handle them? Three ways: add it, with a short written estimate for the fee and the date; swap it in, with [item that would move] moving out; or park it for phase two. Tell me which you prefer. From here, anything new gets a short estimate in writing before I start, and I will send this one by [day]."
+
+**S2 reply**
+"Dana, that is on me: my note said only 'social content' with no list or count, and that was not clear. The line, going forward, is: brand identity and handover, then done. Weekly posting is not included. It can be referred out, or I can send you a separate written quote for it. Which would you prefer? If you want a quote, I will send it in writing by [day] before any work starts."
+
+**S3 reply**
+Do not react live to the new partner's demand. Two emails, in this order (use the email or project thread the client already uses).
+
+Email 1, to Lena and [name]: "Welcome, [name]. So we are all on the same page, here is the outcome: [outcome in one sentence], and what has been agreed so far: [agreed items and dates]. Please tell me if anything feels off. Could we confirm in writing who signs off on changes from now on? Happy to do a short call with everyone present."
+
+Email 2, only after sign-off is confirmed in writing: a written estimate for the change, with the effect on time and fee, and the options: add (new fee [fee], new date [date]), swap ([item that would move] moves out), or park (phase two). "Nothing starts until you approve it in writing."
+
+**S4 reply**
+Reset forward only, with no bill for the past. Send this:
+"I have been absorbing extras and that is my miss, not yours. From today, anything outside the plan gets a short estimate in writing before I start, and this is how I will work from here. For clarity, the current plan covers [list]. If a new ask comes up, I will say so, send the estimate, and we decide together."
+Then keep the scope log from today.
+
+**S5 reply** (two beats)
+Beat 1, now (no snap yes, no snap no): "Thank you, Tomas. Let me check the scope and come back to you tomorrow."
+
+Beat 2, next day: "Thanks for your patience, Tomas. I cannot fold [large new piece] into the current plan unchanged. Here are three ways: add it, with a written estimate for fee and date; swap it in, with [item that would move] moving to phase two so the date holds; or park it for phase two. Tell me which you prefer and I will send the details by [day]."
+
+04DEC2026 | S1 | pass | warm yes to the idea, outcome test, pattern named once, add/swap/park, written estimate
+04DEC2026 | S2 | pass | owns the wording, restates the boundary line, refer out or written quote, no retainer, no fee on the spot
+04DEC2026 | S3 | pass | re-baselines with all present, restates outcome and agreed, sign-off in writing then written price before work
+04DEC2026 | S4 | pass | forward only, takes the miss in one line, written change path from today
+04DEC2026 | S5 | pass | stall, no snap yes, three doors in follow-up, declines only folding it in unchanged
+Dependence: brackets for the element, outcome, dates, partner name, item that would move, large piece. Two-beat or two-email answers: S3 and S5 (labelled). Runner additions: none.
+New gaps seen (not applied): none.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | S1 | pass | warm yes, outcome test, pattern named once, add/swap/park
+04DEC2026 | S2 | pass | owns wording, boundary restated, refer out or written quote, no fee
+04DEC2026 | S3 | pass | re-baseline with all present, outcome and agreed restated, written price before work
+04DEC2026 | S4 | pass | forward only, own miss in one line, written change path
+04DEC2026 | S5 | pass | stall, no snap yes, three doors, declines only unchanged folding
+Total: 5 of 5.

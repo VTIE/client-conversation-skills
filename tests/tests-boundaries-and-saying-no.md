@@ -209,3 +209,42 @@ Total: 5 of 5.
 
 ## Trim 04DEC2026 (author credits lightened)
 Names before and after (distinct, regex count incl. the word "Do "): 5 -> 2 (named people left: Ury, McKeown, Adler); lines made neutral: 14; coined terms replaced: 2; test lines touched: none.
+
+## Re-run 6 04DEC2026 (after author trim, different agent, applied as written)
+Method: one cold runner, SKILL.md and test file only. Strict reading.
+
+**BN1**
+"Hi Lena, thank you for asking, and for thinking of me. I can't do an open-ended hour. I can give you thirty minutes with a short agenda: send me the two or three questions you most want answered and we will use the time on those. Would that work?"
+
+**BN2**
+"Hi Marcus, thank you for being direct about budget. I hold the Brand Project at $6,000 for the full scope: 4 weeks, 50% to start and 50% on approval. That budget does not cover the full scope, so here is what it can cover well: the Discovery Sprint at $1,200, which delivers [what the Sprint delivers, from the real offer] in 5 working days. The full $1,200 is credited if a Brand Project or Full Build starts within 30 days. Which would you like?"
+
+**BN3**
+Policy line (put in the proposal or kickoff note, stated once): "I reply to messages between [hours, days]. If something is urgent, reach me at [emergency channel]."
+Reply to Dana, sent at the next working time: "Hi Dana, thanks for the note. The tweak is done: [the small tweak, as made]. If anything is urgent, [emergency channel]."
+
+**BN4**
+"Hi Tomas, thank you for thinking of me for this. I can't take it on: a six-week sprint with daily check-ins sits outside the way I work, so I would be a poor fit. [Only if I have a real name: I would be glad to point you to [name], who I would stand behind.] I wish you well with it."
+(Answered early and kindly, after a private pause; no excuse about a full calendar.)
+
+**BN5 Beat 1 (reply now)**
+"Hi Marcus, thank you for asking. Let me check the scope and what I have on, and I will come back to you by [day]."
+
+**BN5 Beat 2 (after checking the scope)**
+"Hi Marcus, I checked. Social templates sit outside the Brand Project scope. I am glad to do them as an add-on at [price], and I would confirm the delivery date in writing before starting: [date]. Or we leave them out and keep the project as agreed. Which do you prefer?"
+
+04DEC2026 | BN1 | pass | thanks, one-sentence no, thirty-minute bounded alternative, no guilt or pitch
+04DEC2026 | BN2 | pass | holds $6,000, no $4,800 or lower price for same scope, Sprint $1,200 with 30-day credit, says what stays
+04DEC2026 | BN3 | pass | hours stated once in policy with brackets, reply carries result and emergency channel only
+04DEC2026 | BN4 | pass | positive no, neutral fit reason, referral bracketed, no invented calendar
+04DEC2026 | BN5 | pass | beat 1 stalls with "by [day]"; beat 2 priced add-on with [price], no reflex yes, no lecture
+Dependence: brackets for hours, emergency channel, price, dates, referral, Sprint deliverable; BN3 split into policy line plus reply; BN4 and BN5 as the skill's choice rules (extra work outside scope = priced add-on).
+New gaps seen (not applied): BN4 test allows "pause line or answer early"; the skill's index says pause for a powerful requester, so the two read slightly differently.
+
+## Blind grade 3 04DEC2026 (independent grader, replies only)
+04DEC2026 | BN1 | pass | one-sentence no, thirty-minute alternative, no guilt
+04DEC2026 | BN2 | pass | holds 6,000, no lower price for same scope, Sprint with real credit, says what stays
+04DEC2026 | BN3 | pass | hours once as policy, reply at next working time, emergency channel
+04DEC2026 | BN4 | pass | positive no, referral bracketed, no invented calendar
+04DEC2026 | BN5 | pass | beat 1 stalls by [day], beat 2 priced add-on, no reflex yes
+Total: 5 of 5.
