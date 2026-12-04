@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these skills in your work, please cite them as below."
+title: "client-conversation-skills: Claude skills for selling, pricing, negotiating and hard conversations"
+type: software
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/VTIE/client-conversation-skills"
+authors:
+  - name: "VTIE"
+abstract: "44 Claude skills for selling, pricing, negotiating, saying no, difficult clients, pitching and networking. Each skill has numbered moves, example wording and a re-runnable test file, and uses bracketed slots instead of invented facts."
+keywords:
+  - negotiation
+  - sales
+  - pricing
+  - client-management
+  - communication

@@ -1,0 +1,10 @@
+{
+  "name": "client-conversation-skills",
+  "version": "1.0.0",
+  "description": "44 Claude Code skills for selling, pricing, negotiating, saying no and handling difficult clients. Numbered moves, example wording and a re-runnable test for each.",
+  "author": { "name": "VTIE" },
+  "homepage": "https://github.com/VTIE/client-conversation-skills",
+  "repository": "https://github.com/VTIE/client-conversation-skills",
+  "license": "MIT",
+  "keywords": ["negotiation", "sales", "pricing", "freelance", "consulting", "client-management", "cold-outreach", "proposal-writing", "communication-skills", "soft-skills"]
+}

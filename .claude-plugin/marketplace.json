@@ -1,0 +1,14 @@
+{
+  "name": "client-conversation-skills",
+  "owner": { "name": "VTIE" },
+  "plugins": [
+    {
+      "name": "client-conversation-skills",
+      "source": "./",
+      "description": "44 Claude Code skills for selling, pricing, negotiating, saying no and handling difficult clients. Numbered moves, example wording and a re-runnable test for each."
+    }
+  ],
+  "metadata": {
+    "description": "Claude Code skills for client conversations: pricing, proposals, negotiation, boundaries and hard talks, each with a re-runnable test file."
+  }
+}
