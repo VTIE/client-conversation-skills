@@ -25,7 +25,7 @@ A boundary is a statement of what you will do, not a rule about what others must
    - "I'm saying no to this so I can deliver my best work to the clients I already have."
 2. **Buy a pause.** You do not owe an instant answer. Four questions before a yes: do I want to, what do I give up, what do I gain, how will I feel afterwards.
    - "Let me check my calendar and come back to you tomorrow."
-3. **The Positive No (Ury), in three steps:** no, then thanks, then a kind close. No "but", no excuse; the only reason allowed is a short, true, neutral one about fit (Move 14). If asked why, repeat the no. Ignoring a request is a cop-out that leaves the decision in your head.
+3. **A positive no, in three steps (Ury's idea):** no, then thanks, then a kind close. No "but", no excuse; the only reason allowed is a short, true, neutral one about fit (Move 14). If asked why, repeat the no. Ignoring a request is a cop-out that leaves the decision in your head.
    - "I can't take this project on right now. Thank you for thinking of me. I'd be glad to point you to someone, or revisit in [month]." Offer the referral only if a real one exists; otherwise offer to revisit. The no can be given without the reason: the reason stays private. If pressed, repeat the no.
 4. **A bounded yes.** Offer a smaller version you are happy to give. If you are not happy to give any version, skip this move and use the plain no from Move 3.
    - "I can't do an open-ended call. I can give you thirty minutes with a short agenda, or send a resource."
@@ -71,7 +71,7 @@ A boundary is a statement of what you will do, not a rule about what others must
 - **Focus vs access:** selective saying no for focus fits a solo consultant well, and goodwill is a budget.
 - **Questions that invite a no:** open how and what questions and a question that invites a no are sound; the multi-step "No" series is a tactic to recognise, not to copy.
 - **Blunt vs warm:** a no defines what you value, boundaries mark whose problem is whose, and blunt honesty can build trust. The blunt voice suits some settings and not a paying client: take the refusal test and the commitment filter, keep client wording calm and plain. Blunt honesty and the warm no pull apart: be honest in content and warm in delivery, and with a paying client warmth wins. "Who owns which problem" is close to task sorting and shares its limit: in a client project some tasks are shared, so write them down. Hold the idea that fewer options make choosing easier loosely. Too many walls are still an excuse.
-- **Which wins when:** with a client you want to keep, the Positive No. With a persistent tester, calm repetition and follow-through. With a time-hungry request from many people, the trade-off and the calendar check.
+- **Which wins when:** with a client you want to keep, the positive no. With a persistent tester, calm repetition and follow-through. With a time-hungry request from many people, the trade-off and the calendar check.
 
 ## Backfire And Red Flags
 - Over-explaining invites debate; each reason becomes something to negotiate.
