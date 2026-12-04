@@ -181,3 +181,6 @@ New gaps seen (not applied): DV1 test box says Alex "say they checked" the agree
 03DEC2026 | DV4 | pass | Two sentences then pause, shared aim, asks what is underneath
 03DEC2026 | DV5 | pass | Real reason, bracketed weekday status note, review date, no overpromise
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 5 -> 1 (named people left: Stone, Patton and Heen, Kim Scott); lines made neutral: 15; coined terms replaced: 0; test lines touched: none.

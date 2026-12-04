@@ -163,3 +163,6 @@ New gaps seen (not applied): (1) Move 11 says "when a number is allowed" without
 03DEC2026 | DC4 | pass | label then stop, safer question, no repeat
 03DEC2026 | DC5 | pass | kind, no Sprint, bracketed referral
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 3 -> 0 (named people left: Rackham); lines made neutral: 9; coined terms replaced: 1; test lines touched: none.

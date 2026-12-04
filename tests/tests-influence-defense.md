@@ -155,3 +155,6 @@ New gaps seen (not applied): ID2 does not say whether to mention the standard $6
 03DEC2026 | ID4 | pass | Kind decline, paid Sprint accurate, drafted and held
 03DEC2026 | ID5 | pass | Stop, advisor, no secrecy, independent verification, written terms, pattern named without accusing
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Cialdini, Greene, Hughes, Kahneman, Voss + Hassan, Pirie, Williams, Konnikova, Asch (10). After: Cialdini, Kahneman, Hassan (3). Lines made neutral: 3. Coined terms replaced: 1. Test lines touched: none.

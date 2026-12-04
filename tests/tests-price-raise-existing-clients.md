@@ -173,3 +173,6 @@ New gaps seen (not applied): (1) R1: the test never says whether Lena was told t
 03DEC2026 | R4 | pass | pushes back, value review, delay a cycle, no invented metrics
 03DEC2026 | R5 | pass | scope or phasing to budget, same rate, no discount or guilt
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Enns, Fisher, Hormozi, Kahneman, Lys, McKenzie, Neale, Voss, Weiss + Dunn (10). After: Kahneman (1). Lines made neutral: 3. Coined terms replaced: 1. Test lines touched: none.

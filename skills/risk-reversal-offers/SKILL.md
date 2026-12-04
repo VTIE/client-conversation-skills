@@ -6,7 +6,7 @@ description: 'Use this when designing or pricing a premium creative or advisory 
 # Risk Reversal Offers
 
 ## Big Idea
-Buyers hesitate when they carry all the risk: wasted money, wasted time, looking foolish. Risk reversal moves some of that risk to you, which raises their confidence in the decision. For premium creative and advisory work, loud promises ("100 percent money back, no questions") can cheapen you and attract the wrong clients. The quiet version moves risk through structure: a small paid first step, clear scope, honest fit screening, and a promise about your conduct and deliverables, not about their outcome. A guarantee cannot rescue weak delivery (Hormozi).
+Buyers hesitate when they carry all the risk: wasted money, wasted time, looking foolish. Risk reversal moves some of that risk to you, which raises their confidence in the decision. For premium creative and advisory work, loud promises ("100 percent money back, no questions") can cheapen you and attract the wrong clients. The quiet version moves risk through structure: a small paid first step, clear scope, honest fit screening, and a promise about your conduct and deliverables, not about their outcome. A guarantee cannot rescue weak delivery.
 
 ## Situation Index
 - Client says "what if I don't like it": use A Promise About Your Process.
@@ -23,16 +23,16 @@ Buyers hesitate when they carry all the risk: wasted money, wasted time, looking
    - If you have not asked it yet, ask this alone and hold the offer for the next turn.
 2. **A Promise About Your Process.** Guarantee things you control: meeting dates, communication, revisions, honesty about fit.
    - "If after the diagnostic you feel we are not the right fit, I will tell you plainly and point you to someone better."
-3. **The Paid First Step.** A short paid diagnostic or strategy session, fee credited toward the full engagement if they continue. Give a visible early win in the first days (Hormozi): name it as [first visible deliverable and day], taken from your real process, never invented.
+3. **The Paid First Step.** A short paid diagnostic or strategy session, fee credited toward the full engagement if they continue. Give a visible early win in the first days: name it as [first visible deliverable and day], taken from your real process, never invented.
    - "The first step is a paid diagnostic. If we continue, it is credited in full."
    - Offer the Discovery Sprint ($1,200) as phase one of the work, never as a price break or a discount. Every time you mention the credit, state its window: credited in full if a Brand Project or Full Build starts within 30 days.
    - A smaller Full Build start is not a discount. Full Build can begin as the Discovery Sprint or as the Brand Project, with the Discovery Sprint credited in full if Full Build starts within 30 days. Do not promise any other credit than the current offer terms state.
-4. **Phase And Credit, Delayed Second Payment.** Break big work into phases with a clear exit after each. No second invoice until the first agreed milestone lands (Hormozi's gentle conditional type).
+4. **Phase And Credit, Delayed Second Payment.** Break big work into phases with a clear exit after each. No second invoice until the first agreed milestone lands (a gentle conditional type).
    - "We can stop after phase one with everything delivered and paid for. The second payment is due only once the first milestone is agreed as delivered."
-5. **The Sentence Structure (Hormozi).** "If X does not happen by Y, I will do Z." Without the "or what", it is a promise, not risk reversal. Pick X from deliverables and conduct you control, and write conditions in plain words.
+5. **The Sentence Structure.** "If X does not happen by Y, I will do Z." Without the "or what", it is a promise, not risk reversal. Pick X from deliverables and conduct you control, and write conditions in plain words.
    - "If after the three workshops you still cannot state your positioning in one sentence, I will keep working at no charge until you can."
    - Safe choices for Z: keep working at no charge, credit part of the fee, or end with the work done paid for and the files returned (14 days notice). Never a full refund, and never a result you do not control.
-6. **A Satisfaction Guarantee On The Decision (Enns).** Refund of one phase if the client feels hiring you was a mistake after an early checkpoint, with payment upfront. Use it only if you have chosen to offer it, never refund the whole engagement (see Move 5), and treat Phase And Credit as the quiet default.
+6. **A Satisfaction Guarantee On The Decision.** Refund of one phase if the client feels hiring you was a mistake after an early checkpoint, with payment upfront. Use it only if you have chosen to offer it, never refund the whole engagement (see Move 5), and treat Phase And Credit as the quiet default.
    - "If after the first working session you feel this was a mistake, tell me and I will refund the phase."
 7. **Shift The Risk, Not The Price.** Offer a smaller scope, a phase, or a payment schedule instead of a discount. Add value tied to their stated obstacle rather than cutting the core fee.
    - "I would rather not lower the fee. I can start with the first phase so you see the work before committing further."
@@ -46,13 +46,13 @@ Buyers hesitate when they carry all the risk: wasted money, wasted time, looking
 ## Channel Versions
 - **Live call:** respond to the fear, then offer one structure. Do not list every guarantee.
 - **DM or email:** one sentence of reassurance and one next step. "Happy to start smaller if that feels safer."
-- **Proposal:** order the page value first, then the fee: a short value section (one line each: [what they get], [their outcome in their words], [what it is worth to them, their own figure only]), then the fee line, then the risk reducer. Put the risk reducer beside the price in two plain sentences: phases, the credit, exit points, what you promise about process. A greeting or thank-you does not count toward the two sentences, and neither does the fee line, which stands alone after the value section and states the price once. Order: first the phases and the credit with its window, then the exit point and the process promise. State the staged commitments with clear review points. No capital letters or banners on guarantees. Offer names (Discovery Sprint, Brand Project, Full Build) may be capitalised; a guarantee never is. Hormozi's advice to name the guarantee works if the name is soft.
+- **Proposal:** order the page value first, then the fee: a short value section (one line each: [what they get], [their outcome in their words], [what it is worth to them, their own figure only]), then the fee line, then the risk reducer. Put the risk reducer beside the price in two plain sentences: phases, the credit, exit points, what you promise about process. A greeting or thank-you does not count toward the two sentences, and neither does the fee line, which stands alone after the value section and states the price once. Order: first the phases and the credit with its window, then the exit point and the process promise. State the staged commitments with clear review points. No capital letters or banners on guarantees. Offer names (Discovery Sprint, Brand Project, Full Build) may be capitalised; a guarantee never is. Naming the guarantee works if the name is soft.
 
 ## Where The Experts Disagree
-- **Loud guarantees vs a quiet tone.** Hormozi names four types: unconditional, conditional, anti-guarantee (all sales final), and implied (performance based: revenue share, profit share, triggers). Service guarantees (keep working until it lands) are a subtype of conditional, not a fourth type. The high-volume maths (a stronger guarantee lifts sales, refunds rise, net still up) does not carry over to a boutique. Loud, banner-style guarantees clash with a premium, understated tone and attract bargain hunters. Use the plain versions above.
+- **Loud guarantees vs a quiet tone.** Four types (Hormozi): unconditional, conditional, anti-guarantee (all sales final), and implied (performance based: revenue share, profit share, triggers). Service guarantees (keep working until it lands) are a subtype of conditional, not a fourth type. The high-volume maths (a stronger guarantee lifts sales, refunds rise, net still up) does not carry over to a boutique. Loud, banner-style guarantees clash with a premium, understated tone and attract bargain hunters. Use the plain versions above.
 - **Guarantee-driven buyers vs guarantee types:** buyers who buy only for the guarantee can be poor clients, yet a service or performance guarantee is the usual starting point. For brand and strategy work, outcomes depend on client execution, so use performance terms only with clear metrics and shared control.
-- **Kahneman on certainty:** a real, specific guarantee has outsized value because certainty is weighted above near-certainty. That is exactly why a guarantee full of conditions is dishonest. Make it genuine, short and specific.
-- **Enns:** guarantee the decision, never the result you do not control. Abraham: specific beats generic.
+- **Certainty:** a real, specific guarantee has outsized value because certainty is weighted above near-certainty. That is exactly why a guarantee full of conditions is dishonest. Make it genuine, short and specific.
+- **Decision vs result:** guarantee the decision, never the result you do not control. Specific beats generic.
 - **Money-back vs structure:** refund promises can attract refund-seekers. Prefer phases and credits for premium work.
 
 ## Backfire And Red Flags
@@ -61,7 +61,7 @@ Buyers hesitate when they carry all the risk: wasted money, wasted time, looking
 - Fine print feels like a trap. Recovery: put it in the first paragraph, in plain words.
 - Discounting instead of structuring. Recovery: "I would rather change the shape than the fee."
 - Red flag: the client asks for a guarantee mainly to have an exit before they start.
-- Tactics to recognise if aimed at you: an invented reason for "all sales final"; "if you need a guarantee, you are not our type"; a countdown or "last seats" with no stated reason; a bonus ladder after you say no while the price never moves. Honest alternatives: state the true constraint, explain the guarantee and why it exists, publish real capacity or a real start date, show full scope at the start.
+- Moves you may meet: an invented reason for "all sales final"; "if you need a guarantee, you are not our type"; a countdown or "last seats" with no stated reason; a bonus ladder after you say no while the price never moves. Honest alternatives: state the true constraint, explain the guarantee and why it exists, publish real capacity or a real start date, show full scope at the start.
 
 ## The Honest Line
 Say it aloud: "I am making the first step smaller and safer because a good decision should not feel like a gamble." Never invent scarcity, a capacity cap or a reason why, never promise results you cannot deliver, never hide conditions, never use guilt, never discourage them from comparing options or consulting advisors, and honor every promise exactly. Real capacity stated once ("I take a small number of engagements at a time") is fine only if true.

@@ -369,3 +369,6 @@ New gaps seen (not applied): none material. Note: P2 word count had to be trimme
 04DEC2026 | P4 | pass | useful idea tied to her goal (bracketed), calm close deferred to step two, short call offered, no pressure
 04DEC2026 | P5 | pass | no same-scope discount, $6,000 or $1,200 named, no launch rate, easy-yes question
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Enns, Hormozi, Kahneman, Lys, Neale, Stark, Voss, Weiss + Sant, NEPQ (10). After: Kahneman (1). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.

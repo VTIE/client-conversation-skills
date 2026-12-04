@@ -198,3 +198,6 @@ New gaps seen (not applied): (1) BA2 done-when says "no paying clients to name y
 03DEC2026 | BA4 | pass | champion, role-by-role note, same terms
 03DEC2026 | BA5 | pass | no date promise, three decisions with owner and date in beat 2
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 4 -> 2 (named people left: Kahneman, Dixon and Adamson); lines made neutral: 8; coined terms replaced: 0; test lines touched: none.

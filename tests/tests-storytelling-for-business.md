@@ -273,3 +273,6 @@ New gaps seen (not applied): ST4 setup does not say whether the permission quest
 04DEC2026 | ST4 | pass | declines in one line with reason, asks for one real detail, no exaggerated draft; minor: three questions in a 'short' reply once permission asks are counted
 04DEC2026 | ST5 | pass | context, But, aim, one open question, about 70 words, no client claim; minor: the aim sentence is runner-supplied, not Alex's stated aim
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 7, after 2 (distinct); lines made neutral 1; coined terms replaced 0; test lines touched: none.

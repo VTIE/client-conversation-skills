@@ -175,3 +175,6 @@ New gaps seen (not applied): CO3 gives no subject-line guidance for touch three;
 03DEC2026 | CO4 | pass | Three short sentences, will not chase, private reminder not sent, no pitch
 03DEC2026 | CO5 | pass | Kind refusal in one line, honest timing line or none
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 7 -> 2 (named people left: Carnegie); lines made neutral: 13; coined terms replaced: 0; test lines touched: none.

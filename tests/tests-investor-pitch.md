@@ -205,3 +205,6 @@ New gaps seen (not applied): (1) IP5: the test says "Juniper Kitchen as the firs
 03DEC2026 | IP4 | pass | eligibility first, call with officer, format, logic model with brackets
 03DEC2026 | IP5 | pass | one sentence framed as goal, five numbers bracketed, premortem, close. Minor: 'still working out the exact figure' not in setup
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Kahneman, Klaff + Thiel, Ali, Kubba, Kawasaki (6). After: Thiel, Kahneman (2). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.

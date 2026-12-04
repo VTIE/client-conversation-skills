@@ -175,3 +175,6 @@ New gaps seen (not applied): (1) WA1 and WA3: Move 3 allows only one added line 
 03DEC2026 | WA4 | pass | welcome and question first, no give-back
 03DEC2026 | WA5 | pass | ladder in order, Sprint offered, policy decline
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 12, after 3 (distinct); lines made neutral 7; coined terms replaced 1; test lines touched: none.

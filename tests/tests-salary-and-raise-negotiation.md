@@ -170,3 +170,6 @@ New gaps seen (not applied): the SR4 meeting-request sample in Move 6 names role
 03DEC2026 | SR4 | pass | Meeting request, written case, success question, figure with evidence.
 03DEC2026 | SR5 | pass | No figure, outcome question, fixed fees with correct credit.
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 9, after 3 (distinct); lines made neutral 8; coined terms replaced 0; test lines touched: none.

@@ -21,38 +21,38 @@ Trust grows when four things line up: they believe what you say, you do what you
 - A client or their expert makes a good point: use Credit And Defer Honestly.
 
 ## The Moves
-1. **Run the trust check (Maister, Green, Galford).** Rate honestly: credibility, reliability, intimacy, self-orientation. If self-orientation is high, fix that first. Use it as a quiet check on yourself when it is unclear what is thin; do not recite it to the client. A simpler cross-check from Davis: competence, humility, cooperation.
+1. **Run the trust check (Maister, Green, Galford).** Rate honestly: credibility, reliability, intimacy, self-orientation. If self-orientation is high, fix that first. Use it as a quiet check on yourself when it is unclear what is thin; do not recite it to the client. A simpler cross-check: competence, humility, cooperation.
 2. **Check Your Self-Orientation.** Replace "what do I want from this call" with "what would help them most today."
    - "I want to make sure what I suggest is right for you, even if it is not me."
-3. **Show The Evidence, Then Step Back.** Real proof: a specific result, a named client (with permission), a clear method. Every number must be real and traceable, and name the limit of each claim. Name-dropping or a group label does not create authority (Davis), and a claim that does not fit what you stand for should be cut (Sinek).
+3. **Show The Evidence, Then Step Back.** Real proof: a specific result, a named client (with permission), a clear method. Every number must be real and traceable, and name the limit of each claim. Name-dropping or a group label does not create authority, and a claim that does not fit what you stand for should be cut.
    - "I worked with a founder in a similar spot. Here is what we found, and here is what we could not control."
    - No clients yet: say so, then offer a sample, your method or a small paid first step. "I am new, so I have no client results to show. Here is a sample of my work and how I would run yours, or we can start with one small paid step."
    - To state a method, use two plain sentences: what you do, in order, and why that order should work. Then name what it cannot promise, so they can judge the reasoning and not just trust you. "I start with a five-day Discovery Sprint on what is true about your brand, then build only what the sprint supports. I cannot promise how your market will react, only that each step rests on a stated reason."
-4. **Take A Position.** Experts have a view. Offer one, with reasons, and mark what you do not know. Sophisticated clients respond to reasoning more than to a title (Hughes on Milgram).
+4. **Take A Position.** Experts have a view. Offer one, with reasons, and mark what you do not know. Sophisticated clients respond to reasoning more than to a title.
    - "My view is the name matters less than the story. I could be wrong, and here is what would change my mind."
-5. **Give First, Small And Real.** A useful observation or clear next step. Reciprocity buys short-term payback only; long-term trust needs real care (Davis). Do not bank favours to collect later.
+5. **Give First, Small And Real.** A useful observation or clear next step. Reciprocity buys short-term payback only; long-term trust needs real care. Do not bank favours to collect later.
    - "Something I noticed on your site that is worth fixing either way."
-6. **Be The Steadiest, Keep Small Promises.** Aim to be the steadiest person in the room, not the smartest (Davis). Authority is behaviour plus habits (Hughes): start and end on time, prepare, follow through, and match what you say, do and show (Sinek).
-7. **Honest Appreciation.** Specific, true, about something they chose. Use "and", not "but", after praise, and do not follow it with an ask (Carnegie).
+6. **Be The Steadiest, Keep Small Promises.** Aim to be the steadiest person in the room, not the smartest. Authority is behaviour plus habits: start and end on time, prepare, follow through, and match what you say, do and show.
+7. **Honest Appreciation.** Specific, true, about something they chose. Use "and", not "but", after praise, and do not follow it with an ask.
    - "Cutting the offer to one page made the decision easy for your clients."
 8. **Name The Leap (Botsman).** Trust is a bridge into the unknown. Shrink the leap with a small first step and plain expectations.
    - "Hiring someone new is a leap. Here is what the first two weeks look like, so nothing is a surprise."
    - If you can guess the likely reason, offer it as a question, not a verdict: "Is it that you are not sure yet whether this is the right fit, or whether the timing works?"
    - Welcome comparison out loud: "Please talk to other advisors too. I would rather you choose with a clear view."
    - Say plainly how they can stop: the notice, what they pay, what they keep. For example: 14 days written notice, work done is paid, files returned. "You can stop with 14 days written notice. You pay for work done and keep every file."
-9. **Own It Early.** Admit a mistake quickly and fully, before they find it (Carnegie).
+9. **Own It Early.** Admit a mistake quickly and fully, before they find it.
    - "I missed this. Here is what happened, what I am doing about it, and when you will hear from me."
    - Give the true reason in one sentence, as an explanation, not an excuse: "It slipped because I underestimated the review step."
    - Apologise once, plainly, then move to the fix. Repeating it shifts the work onto them to comfort you.
    - Offer a remedy you can deliver, in time or attention (a redo, an extra call), not a price cut.
 10. **Stay Useful Without Selling.** After delivery, a short relevant note with no ask. "Saw this and thought of your launch. No reply needed."
-11. **Name The Step.** If a call includes a sales step, call it that (Thiel, as a warning about disguised titles).
+11. **Name The Step.** If a call includes a sales step, call it that (a warning about disguised titles).
    - "This is a sales conversation. If we both think it fits, the next step is a proposal."
-12. **Let Trust Be An Outcome (Davis).** Do not set out to get them to trust you so you can influence them. Trust follows real care for their success and promises kept. When it feels low, name which part is thin: the information you bring, the judgments you make, or whether you deliver (Forum's three parts).
+12. **Let Trust Be An Outcome.** Do not set out to get them to trust you so you can influence them. Trust follows real care for their success and promises kept. When it feels low, name which part is thin: the information you bring, the judgments you make, or whether you deliver.
    - "What would help you feel confident about the next step?"
-13. **Credit And Defer Honestly (Davis).** When a client or their expert makes a sound point, say yes quickly and say it was theirs. Ask before editing their material, and change only what their point touches. Back their lead where it is sound, and keep your own view where it matters.
+13. **Credit And Defer Honestly.** When a client or their expert makes a sound point, say yes quickly and say it was theirs. Ask before editing their material, and change only what their point touches. Back their lead where it is sound, and keep your own view where it matters.
    - "That is your point, and it changes my plan. I will update it. My advice on X stays as it was, because [one-sentence reason]."
-14. **Treat Every Small Contact As The Real One (Davis).** Reply promptly, clearly and warmly, as if the client were on the other end of the line. Small repeated acts read as character. The source is one anecdote, so use it as a habit nudge, not proof.
+14. **Treat Every Small Contact As The Real One.** Reply promptly, clearly and warmly, as if the client were on the other end of the line. Small repeated acts read as character. The source is one anecdote, so use it as a habit nudge, not proof.
 
 ## Channel Versions
 - **Live call:** be specific, speak slower, admit the edge of what you know, ask before advising, use their name plainly.
@@ -61,13 +61,13 @@ Trust grows when four things line up: they believe what you say, you do what you
 - **Proposal and site:** a point of view, then proof (specific results, short named testimonials the client approved), then the process. No logo walls without context.
 
 ## Where The Experts Disagree
-- **Cialdini vs Maister, Green and Galford:** Cialdini lists levers that work in a moment; Maister, Green and Galford argue durable trust comes from low self-orientation over time. Cialdini for first impressions, the advisor model for any ongoing relationship.
-- **Davis vs strangers:** Davis's quiet influence needs a relationship and does not cover influencing strangers. For a cold contact, aim for one honest first conversation.
-- **Greene vs Davis on authority:** Greene says authority rests on vision and empathy and that nods are not respect; Davis says care first. Both agree rank alone is thin. Where Greene teaches staging, keep one memorable idea and drop the theatre.
+- **Moment levers vs durable trust:** one approach lists levers that work in a moment; another argues durable trust comes from low self-orientation over time. Use the levers for first impressions, the advisor model for any ongoing relationship.
+- **Quiet influence vs strangers:** quiet influence needs a relationship and does not cover influencing strangers. For a cold contact, aim for one honest first conversation.
+- **Vision and empathy vs care first:** one view says authority rests on vision and empathy and that nods are not respect; the other says care first. Both agree rank alone is thin. Where authority advice teaches staging, keep one memorable idea and drop the theatre.
 - **Authority vs intimacy:** pair a clear point of view with warmth and curiosity.
-- **Trust check vs Davis:** the trust check measures trust; Davis says trust cannot be aimed at, only earned. Use the check to diagnose and Davis as a guard against chasing trust as a tactic.
+- **Trust check vs earning it:** the trust check measures trust; another view says trust cannot be aimed at, only earned. Use the check to diagnose and that view as a guard against chasing trust as a tactic.
 - **Scarcity:** only real capacity, stated plainly. Never manufactured.
-- **Sales as acting:** one view treats sales as performance, which conflicts with honest consultancy; take only Thiel's warning about disguised titles.
+- **Sales as acting:** one view treats sales as performance, which conflicts with honest consultancy; take only the warning about disguised titles.
 
 ## Backfire And Red Flags
 - You list achievements and the room cools. Recovery: "Enough about me. What matters most to you here?"
@@ -75,11 +75,11 @@ Trust grows when four things line up: they believe what you say, you do what you
 - You guess the trust gap wrong. Recovery: "What would make this feel safer to you?"
 - You avoid bad news. It always surfaces. Recovery: tell it now, with a plan.
 - You defer so much that you stop advising. Recovery: "I agree with that part. On this part I see it differently, and here is my reasoning."
-- Tactics to recognise if aimed at you: staged crowds, "everyone is joining", favours followed by an ask, praise right before a request (Hughes; Williams). Honest alternative: real numbers with a named sample, gifts with no strings.
+- Tactics to watch for if aimed at you: staged crowds, "everyone is joining", favours followed by an ask, praise right before a request. Honest alternative: real numbers with a named sample, gifts with no strings.
 - Red flag in yourself: you rehearse proofs more than questions.
 
 ## The Honest Line
-Test every move aloud: "I am showing you real evidence, telling you what I think, and making the first step small so you can decide calmly." Never fake credentials, invent results, stage social proof, manufacture scarcity, use guilt, or discourage clients from checking references or consulting other advisors. Cialdini himself warns that deceit may win once and then kills the audience's willingness to listen.
+Test every move aloud: "I am showing you real evidence, telling you what I think, and making the first step small so you can decide calmly." Never fake credentials, invent results, stage social proof, manufacture scarcity, use guilt, or discourage clients from checking references or consulting other advisors. Deceit may win once and then kills the audience's willingness to listen.
 
 ## Test Set
 1. Cold DM to a stranger founder. A good answer opens with something specific about them, offers one useful thought, asks nothing big.

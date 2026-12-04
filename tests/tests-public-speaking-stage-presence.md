@@ -170,3 +170,6 @@ New gaps seen (not applied): PS1 test says "about 12 slides" but the skill's Mov
 03DEC2026 | PS4 | pass | Pause, fair restatement, agrees on logo point, about 55 spoken words, offers to continue
 03DEC2026 | PS5 | pass | Non-replication and withdrawal, debated narrower claim, harmless reset, reappraisal, no promise
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 11, after 2 (distinct); lines made neutral 3; coined terms replaced 0; test lines touched: none.

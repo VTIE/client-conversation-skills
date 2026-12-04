@@ -29,39 +29,39 @@ A first call is a diagnosis, not a pitch. The client usually arrives with a solu
    - "What's on your mind about the brand right now?" "What prompted you to look into this?" If they open with a solution: "I will come back to that. First, what prompted it?"
 3. **Two Truths, And What Stopped You.** Ask what works and what they would change; the change is the problem. Then ask about past attempts. One question per turn; wait for the answer before the next.
    - Turn 1: "What is working well?" Turn 2: "And what would you change?" Later: "Had you looked at this before? What stopped you?" then "What would a good solution need to do?"
-4. **Dig One Layer Down (SPIN, light).** Few situation questions (do your homework first), then problem, implication, need-payoff. Ask the cost question neutrally and once.
+4. **Dig One Layer Down (light).** Few situation questions (do your homework first), then problem, implication, need-payoff. Ask the cost question neutrally and once.
    - Problem: "Where does the current brand get in the way?" If they have no brand yet: "What are you using today to show who you are: a name, a sign, a menu, a page?"
    - Implication: "If this stays as it is for another year, what changes?"
    - Need-payoff: "If that were fixed, what would that make possible?"
-5. **Mirror And Walk-Me-Through (Voss).** Repeat their last three or so words as a question, then wait about four seconds. Invite stories with "walk me through" or "describe for me".
+5. **Mirror And Walk-Me-Through.** Repeat their last three or so words as a question, then wait about four seconds. Invite stories with "walk me through" or "describe for me".
    - "By March?" (pause) "Walk me through how the last rebrand went." If the phrase is abstract, mirror it, then ask "what would that look like on a normal day?"
 6. **And What Else? / Focus.** Ask "what else" once or twice, then narrow: "Of everything we named, what is the real challenge for you?"
-7. **A Label.** Name the feeling softly, then stop talking (Voss).
+7. **A Label.** Name the feeling softly, then stop talking.
    - "It sounds like this has been frustrating for a while."
    - After a cold answer: label, wait four seconds, then if still flat use the heavy-question recovery (Backfire).
-8. **Encourage, Question, Confirm, Provide, Check (Davis).** For any objection, in this order, before a rebuttal.
+8. **Encourage, Question, Confirm, Provide, Check.** For any objection, in this order, before a rebuttal.
    - "Tell me more." "Which part worries you?" "So the concern is X, right?" (then your information) "Does that address it?"
-9. **Who Else Weighs In.** Ask about the decision early and lightly (Voss).
+9. **Who Else Weighs In.** Ask about the decision early and lightly.
    - "Walk me through how you decide. Who else would weigh in?" "If everyone agreed, what would happen next?"
-10. **One Insight, Offered Lightly (Challenger, softened).** After listening, share one fresh observation, then ask what they think.
+10. **One Insight, Offered Lightly (softened).** After listening, share one fresh observation, then ask what they think.
 11. **Park The Price.** "Happy to talk fees. I would rather understand the work first so the number is real." When a number is allowed, name the entry step first (the Discovery Sprint at $1,200), then the Brand Project ($6,000, or $4,800 at the launch-month rate while it is open), then ask what they had in mind. Give a range only after they ask a second time and a diagnosis is agreed. If their budget is below the entry step, do not discount or invent a smaller version: say so kindly and offer a referral or a later date.
-12. **Close The Loop.** Summarize their problem, situation and feeling until you hear "that's right" (Voss). "You're right" is a brush-off: you have not landed it. Then agree a next step.
+12. **Close The Loop.** Summarize their problem, situation and feeling until you hear "that's right". "You're right" is a brush-off: you have not landed it. Then agree a next step.
    - "Here is what I heard. Anything I missed? If it makes sense, the next step is a short written diagnosis."
-13. **Prepare To Be Present (Davis).** Read everything they sent, check names and how to say them, know who does what, and attend to one thing at a time. A wrong name repeated early costs trust faster than a weak question. If you slip, correct it once, plainly, and move on.
-14. **Listen For Unity (Davis).** Listen for whether the people who decide share one picture of the problem and agree on the direction. Ask lightly: "Where do you and the others see this differently?" Missing unity is a common reason a good proposal stalls; note it, do not push through it.
+13. **Prepare To Be Present.** Read everything they sent, check names and how to say them, know who does what, and attend to one thing at a time. A wrong name repeated early costs trust faster than a weak question. If you slip, correct it once, plainly, and move on.
+14. **Listen For Unity.** Listen for whether the people who decide share one picture of the problem and agree on the direction. Ask lightly: "Where do you and the others see this differently?" Missing unity is a common reason a good proposal stalls; note it, do not push through it.
 
 ## Channel Versions
 - **Live call:** about 70 percent them, 30 percent you. Take notes, silence the phone, pause before replying, never fill silence.
 - **DM or email before the call:** two or three framing questions, not a questionnaire. "Before we talk, what is the one thing you would most like to be clearer on?"
 - **Proposal:** none before discovery. Restate two or three problems in their words, then the cost of leaving it, then the work. Offer three options and make it signable. Never open with credentials.
 
-## Where The Experts Disagree
-- **Rackham vs Dixon/Adamson:** Rackham says let the buyer discover the need through questions. The Challenger authors say lead with a teaching insight. Questions first with warm, informed founders; an insight when the client is stuck on the wrong problem or has heard the same pitch from five agencies.
+## Where The Ideas Pull Apart
+- **Questions first vs an insight first:** one view says let the buyer discover the need through questions (Rackham). The other says lead with a teaching insight. Questions first with warm, informed founders; an insight when the client is stuck on the wrong problem or has heard the same pitch from five agencies.
 - **Consequence questions:** the harder version pushes them in a challenging, concerned tone so the buyer relives the pain. Drop that. Ask the neutral version, accept their answer, invent no cost.
-- **Davis vs question-heavy selling:** Davis warns buyers know the consultative-selling tricks, and a needs-exploration chore backfires. Few real questions, with a short reflection between them.
-- **Voss vs Bungay Stanier:** Voss labels emotions to build safety. Bungay Stanier says stay curious and keep advice to yourself. Labels when feelings run high, questions when thinking is the gap.
-- **Davis on unity and preparation vs a script:** her unity and preparation points ask for attention and homework, not extra questions. Keep the call short on technique and long on listening.
-- **Enns:** diagnose before prescribing; free speculative ideas lower your status. Prefer Enns for creative and strategy work.
+- **Consultative questioning vs question-heavy selling:** buyers know the consultative-selling tricks, and a needs-exploration chore backfires. Few real questions, with a short reflection between them.
+- **Label the feeling vs stay curious:** one view labels emotions to build safety; another says stay curious and keep advice to yourself. Labels when feelings run high, questions when thinking is the gap.
+- **Unity and preparation vs a script:** unity and preparation ask for attention and homework, not extra questions. Keep the call short on technique and long on listening.
+- **Diagnose before prescribing:** free speculative ideas lower your status. Prefer this for creative and strategy work.
 
 ## Backfire And Red Flags
 - Five problem questions in a row feel like an interrogation. Recovery: "I am asking a lot. Let me tell you why it matters to me."

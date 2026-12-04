@@ -163,3 +163,6 @@ New gaps seen (not applied): FC3 setup fits both "abusive after one limit named"
 03DEC2026 | FC4 | pass | Thanks, no new reasons, asks what changed, holds, fee does not matter
 03DEC2026 | FC5 | pass | Acknowledges, thanks once, one-sentence decision, date kept
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 6 -> 1 (named people left: Kishimi and Koga); lines made neutral: 11; coined terms replaced: 0; test lines touched: none.

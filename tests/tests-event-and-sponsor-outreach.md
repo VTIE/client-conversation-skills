@@ -220,3 +220,6 @@ New gaps seen (not applied): Move 3 and the EO2 test both say "one ask, short", 
 03DEC2026 | EO4 | pass | Recap opens, thank-you stands, renewal deferred, no guilt.
 03DEC2026 | EO5 | pass | Clear refusal, two true versions, Honest Line named.
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 2 -> 0 (named people left: Thiel, Sinek); lines made neutral: 7; coined terms replaced: 0; test lines touched: none.

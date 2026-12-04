@@ -237,3 +237,6 @@ New gaps seen (not applied): Move 1 says "if you have not asked it yet, ask this
 04DEC2026 | RR4 | pass | kind decline, controls named, one metric with checkpoints, no range, shared after client [N]
 04DEC2026 | RR5 | pass | two plain sentences, fee stated once after value, no banners or conditions
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Enns, Hormozi, Kahneman + Abraham (4). After: Hormozi, Kahneman (2). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.

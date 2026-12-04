@@ -152,3 +152,6 @@ New gaps seen (not applied): (1) FP2: the skill says "[lowest offer] to [highest
 03DEC2026 | FP4 | pass | short, valid point owned once, tension labelled once, break plus next step
 03DEC2026 | FP5 | pass | confirm pattern first, rule of thumb, no tactics, clean handover line, contract-only exit
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 7 -> 2 (named people left: Johnstone); lines made neutral: 12; coined terms replaced: 0; test lines touched: none.

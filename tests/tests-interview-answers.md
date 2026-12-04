@@ -159,3 +159,6 @@ New gaps seen (not applied): (1) IA1 needed filler to reach 130 words from the g
 03DEC2026 | IA4 | pass | scope question first, range from facts, exit exact
 03DEC2026 | IA5 | pass | four questions, none on pay; Q4 mildly presumes prior attempts
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 3 -> 1 (named people left: Sinek, Thiel); lines made neutral: 10; coined terms replaced: 0; test lines touched: none.

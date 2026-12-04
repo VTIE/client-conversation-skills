@@ -154,3 +154,6 @@ New gaps seen (not applied): VP5 "Payment" cell for the Sprint is not given in t
 03DEC2026 | VP4 | pass | Asks what each includes and the outcome, no rival criticism, moves to scope
 03DEC2026 | VP5 | pass | Three nested options fullest first, middle recommended, 4,800 as fee, credit once
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 10, after 3 (distinct); lines made neutral 5; coined terms replaced 1; test lines touched: none.

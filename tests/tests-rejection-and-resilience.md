@@ -241,3 +241,6 @@ New gaps seen (not applied): RR3 asks Alex to follow up with a clarifying figure
 04DEC2026 | RR4 | pass | small sample, no stats, one variable with reason, controlled metric, step for today; minor: first-variable advice is muddied by the conditional 're-aim names first' branch
 04DEC2026 | RR5 | pass | thanks plus one learning question, fit not price, no cut, no rival guess, Sprint only lighter option, logged as one data point
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 15, after 4 (distinct); lines made neutral 8; coined terms replaced 0; test lines touched: none.

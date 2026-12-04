@@ -156,3 +156,6 @@ New gaps seen (not applied): PS4 test says any $4,800 mention needs no deadline 
 03DEC2026 | PS4 | pass | Label, bracketed stop, three correct options, exit terms, check; 'beyond it is a separate decision' edges toward a claim about later work
 03DEC2026 | PS5 | pass | Yes first, credit by name, corrected line on screen, recommendation kept
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Carnegie, Davis, Duarte, Greene, Klaff, Malhotra, Minto, Reynolds, Voss + Falk, Millman, Pirie, Thiel, Ali, Kubba, Sinek, NEPQ, Chris Do (18). After: Minto, Duarte, Davis (3). Lines made neutral: 5. Coined terms replaced: 1. Test lines touched: none.

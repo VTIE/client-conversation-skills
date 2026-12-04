@@ -203,3 +203,6 @@ New gaps seen (not applied): B2 does not say who receives the reply (client cont
 03DEC2026 | B4 | pass | Round counted warmly, tied to criteria, two clean choices
 03DEC2026 | B5 | pass | Borderline: first question asks why she likes the rival look rather than why it suits Juniper Kitchen, but it ties to her guests; current-state comparison, test route and risk present
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 10 -> 4 (named people left: Fisher, Voss, Kahneman); lines made neutral: 7; coined terms replaced: 1; test lines touched: none.

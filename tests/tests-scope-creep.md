@@ -191,3 +191,6 @@ New gaps seen (not applied): S1 setup calls the ask a tweak, but Move 2 says a s
 03DEC2026 | S4 | pass | Forward only, one-line miss, written change path
 03DEC2026 | S5 | pass | Stall, no snap yes, three doors next day, short warm no to folding in unchanged
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 12, after 0 (distinct); lines made neutral 5; coined terms replaced 0; test lines touched: none.

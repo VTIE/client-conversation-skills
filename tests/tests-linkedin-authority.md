@@ -262,3 +262,6 @@ New gaps seen (not applied): none.
 04DEC2026 | LA4 | pass | no pitch or price, references topics by slot, soft close, like is not an enquiry, Sprint only as later option; leads with a hold note before the draft
 04DEC2026 | LA5 | pass | belief filter, leaves it out, fitting alternatives, no trend-chasing
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Hormozi, Welsh + Thiel, Alic, Gerhardt, Chris Do, Sinek, Falk, Acosta, van der Blom (10). After: Hormozi (1). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.

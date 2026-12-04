@@ -155,3 +155,6 @@ New gaps seen (not applied): (1) Move 9 "counts every message sent" is unclear f
 03DEC2026 | F4 | pass | nothing today, one trigger slot, re-check
 03DEC2026 | F5 | pass | wait, cadence, nothing new offered
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 9 -> 1 (named people left: none); lines made neutral: 6; coined terms replaced: 0; test lines touched: none.

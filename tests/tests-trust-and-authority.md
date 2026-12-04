@@ -146,3 +146,6 @@ New gaps seen (not applied): (1) TA2: the test wants the leap, the Sprint, the e
 03DEC2026 | TA4 | pass | opens with the slip, owns once, firm date and next contact bracketed, in-kind remedy
 03DEC2026 | TA5 | pass | yes first, credits COO, concrete change, keeps strategy-first with one-sentence reason
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 12, after 2 (distinct); lines made neutral 6; coined terms replaced 0; test lines touched: none.

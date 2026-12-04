@@ -167,3 +167,6 @@ New gaps seen (not applied): (1) RPS2: the test asks for the pack and the dated 
 03DEC2026 | RPS4 | pass | no accusation, step-by-step ask, independent checks, decides on evidence
 03DEC2026 | RPS5 | pass | pivot as hypothesis, one process question, no discount, one-line release
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Greene, Hughes, Kahneman, Voss + Williams, Navarro, Ekman, Barrett, Hartwig, Levine, Van Edwards (11). After: Navarro, Ekman, Levine (3). Lines made neutral: 3. Coined terms replaced: 0. Test lines touched: none.

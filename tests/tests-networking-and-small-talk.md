@@ -169,3 +169,6 @@ New gaps seen (not applied): (1) NS4 done-when wants follow-up in one or two day
 03DEC2026 | NS4 | pass | one-two day follow-up, triage, specific message, notes
 03DEC2026 | NS5 | pass | no pitch, Sam included, price answer correct, two-day follow-up
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Carnegie, Davis, Ferrazzi, Hughes, Lowndes + Williams, RoAne, Van Edwards, Boothby, Levin, Walter, Murnighan (12). After: Carnegie, Ferrazzi (2). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.

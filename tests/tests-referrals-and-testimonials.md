@@ -177,3 +177,6 @@ New gaps seen (not applied): Move 8 allows "a small gesture" when thanking refer
 03DEC2026 | RT4 | pass | Permission first, blurb, might be, easy out.
 03DEC2026 | RT5 | pass | Both ideas rejected kindly, honest alternatives.
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before about 7, after 2 (distinct); lines made neutral 5; coined terms replaced 0; test lines touched: none.

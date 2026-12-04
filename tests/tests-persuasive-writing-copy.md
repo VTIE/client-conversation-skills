@@ -210,3 +210,6 @@ New gaps seen (not applied): the skill's short offer line says "if you continue 
 03DEC2026 | PW4 | pass | Pressure removed, launch rate stated with date not set, exclusions, exit terms.
 03DEC2026 | PW5 | pass | Price tier, banner will not close, Sprint credit, distribution slot, 10 word headline.
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Cialdini, Hormozi, Kahneman + Falk, Sinek, Thiel, Ogilvy, Hopkins, Handley, Wiebe, Schwartz (11). After: Cialdini, Kahneman, Schwartz (3). Lines made neutral: 2. Coined terms replaced: 0. Test lines touched: none.

@@ -22,7 +22,7 @@ Feedback is a reaction from a person, not yet a decision about the work. Your jo
    - "We will judge these against three things from our brief: [A], [B], [C]. Who makes the final call on behalf of the team?"
 2. **Rationale before reveal.** Reconnect to the problem, then show the idea, then the evidence it solves it. Present few options, one recommended.
    - "Here is what we heard, here is what we found, here is the idea that answers it."
-3. **Receive without defending.** Pause, thank them, write it down, and do not argue in the first minute. Acknowledge what you agree with before giving your view, and say "I see this differently" rather than "I disagree" (Fisher). Name the feeling underneath only if you can see it: "It sounds like a change this big worries the board" (Voss).
+3. **Receive without defending.** Pause, thank them, write it down, and do not argue in the first minute. Acknowledge what you agree with before giving your view, and say "I see this differently" rather than "I disagree" (Fisher). Label the feeling underneath only if you can see it: "It sounds like a change this big worries the board" (Voss).
    - "Thank you. That is useful. Let me make sure I understand before I respond."
 4. **Find the underneath.** Replace "why" with softer questions.
    - Ask which question they are answering: "Do I like it?" or "Will our buyer respond?" The quick reaction often swaps the easy one for the hard one (Kahneman). Use it on yourself first.
@@ -30,22 +30,22 @@ Feedback is a reaction from a person, not yet a decision about the work. Your jo
 5. **Translate taste into criteria.** Reflect it back as a goal.
    - "So you want it to feel more confident. Which of these two feels closer? I will use that as the test."
    - If you do not yet know the client's feeling, ask the one question first ("What did you hope to feel?"); after her answer, offer the bracketed test: "Then I will judge it by [criterion from her answer]. Is that right?" In that second message, give the bracketed test first, then, if it helps, two options built from her own words as the pick: "Which feels closer: [option A from her words] or [option B from her words]?"
-6. **Committee notes.** Collect feedback separately and in writing, before anyone speaks, so the loudest voice does not set the anchor (Kahneman; Falk), merge duplicates yourself, mark conflicts, and ask the decision owner to rank against the brief.
+6. **Committee notes.** Collect feedback separately and in writing, before anyone speaks, so the loudest voice does not set the anchor, merge duplicates yourself, mark conflicts, and ask the decision owner to rank against the brief.
    - "Two notes pull in opposite directions. I will not guess. [Name], which one serves the brief better?"
    - If notes already arrived mixed, merge them yourself, then say how you will collect them next round: separately and in writing.
 7. **Strategy pushback.** First check if it is taste dressed as strategy. If it is real, restate the diagnosis, show the evidence, and offer a small test or a decision record.
-   - Show, do not argue: a before and after, a mock in context or a small test beats a longer defence (Greene). Keep one familiar equity (a colour, a name) when changing the rest, and acknowledge the attachment to the current brand (Greene; Kahneman). If they are certain, run a premortem: "Imagine this failed in a year; why?" (Kahneman). If the hope is that the logo fixes everything, ask what else stays the same.
+   - Show, do not argue: a before and after, a mock in context or a small test beats a longer defence. Keep one familiar equity (a colour, a name) when changing the rest, and acknowledge the attachment to the current brand. If they are certain, run a premortem: "Imagine this failed in a year; why?" If the hope is that the logo fixes everything, ask what else stays the same.
    - "Thank you for pushing on this. Our strategy rests on what we saw: [evidence]. If you see something we missed, show me and we will adjust. If not, I would recommend we proceed and check the result at [date]."
 8. **Bound the rounds.** State rounds at the start, count them out loud, and tie later changes to criteria. See scope-creep.
    - "That is the last round we agreed. Anything further should serve criterion A, B or C. Shall we check each note against them?"
    - Warmer: "This is our third round, and we planned on two. Shall we check each note against the criteria?" Offer two clean choices: add a round at the agreed rate [add-on round rate], or lock this version and move on. If no add-on rate is written down, leave the bracket; never invent a figure.
-9. **Know when to yield.** Yield on harmless taste (a shade, a layout). Hold on anything that breaks the brief, accessibility, legal or the strategy's core. Say which kind it is. Ask "do we need to agree on this, and now?" for small debates (Fisher).
+9. **Know when to yield.** Yield on harmless taste (a shade, a layout). Hold on anything that breaks the brief, accessibility, legal or the strategy's core. Say which kind it is. Ask "do we need to agree on this, and now?" for small debates.
    - "I am happy to change the colour, that is a taste call. I would not change the mark's proportions because it hurts legibility small."
    - Before you know which kind it is: "For now this is a taste note; it becomes a brief note if it lands on a goal."
-10. **Name the move in plain words.** Use these privately to think; aloud, ask the plain question (Pirie). "My nephew thinks" or "everyone else does it": ask what applies to this client. Trivial objection: agree the small point, return to the main one. One example refuted: the thesis does not rest on one case. "Not perfect": compare with the current brand, not with perfect. Agree what "modern" or "premium" means before judging work. "Everyone in our category does it this way": "What does that give your guests that you want? Compare it with where you are today. I would test three: current, theirs, and a route that keeps something of yours."
+10. **Name the move in plain words.** Use these privately to think; aloud, ask the plain question. "My nephew thinks" or "everyone else does it": ask what applies to this client. Trivial objection: agree the small point, return to the main one. One example refuted: the thesis does not rest on one case. "Not perfect": compare with the current brand, not with perfect. Agree what "modern" or "premium" means before judging work. "Everyone in our category does it this way": "What does that give your guests that you want? Compare it with where you are today. I would test three: current, theirs, and a route that keeps something of yours."
    - If the client names a specific rival to copy, ask what about that rival she wants her guests to feel, then run the same three-route test with the rival's look as one route.
    - Name the risk of copying as logic, not as fact: "If you look like them, guests have less reason to pick you out. I have no data on that yet, so I would treat it as something to test."
-11. **Confirm what is true, then ask for their expertise.** "You know your customers better than I do; show me where it feels wrong to them." Only say it when it is true (Greene, with the honesty filter).
+11. **Confirm what is true, then ask for their expertise.** "You know your customers better than I do; show me where it feels wrong to them." Only say it when it is true.
 12. **Record decisions.** One friendly line after the meeting: "We agreed X, parked Y, and will test Z."
 
 ## Channel Versions
@@ -55,11 +55,11 @@ Feedback is a reaction from a person, not yet a decision about the work. Your jo
 - **Proposal:** include review process, number of rounds, named decision owner, and a pre-agreed criteria page.
 - **Channel not stated:** default to email.
 
-## Where The Experts Disagree
-- **Chris Do:** probe for the why before reacting; treat client work as a commercial exchange, and be willing to step away from a mismatch. **Mike Monteiro:** designers must present rationale and take responsibility for the outcome, not outsource decisions to clients. **Blair Enns:** diagnose and lead; do not be an order taker.
-- **Jonathan Stark:** focus on the business objective, not deliverables. **Alan Weiss:** objections show engagement; welcome them and answer calmly. **Debbie Millman:** prepare for the worst case, including a full rejection.
-- **Other voices:** Fisher and Greene soften by acknowledging first; Greene and Kahneman prefer evidence and process to argument. Carnegie's "never say you are wrong" and Fisher agree on tone; neither says to hide a real risk.
-- **Which wins when:** vague taste, Do's probing. Committee conflict, Monteiro's single decider and recorded rationale. Strategy attack, Enns and Stark (diagnosis and objective). Heavy resistance, Millman's rehearsal and Weiss's welcome.
+## Where The Ideas Pull Apart
+- **Probe for the why vs present and lead:** one school asks questions first and treats client work as a commercial exchange, with a willingness to step away from a mismatch. Another says designers must present their rationale and own the outcome, and should diagnose and lead rather than take orders.
+- **Business objective vs deliverables:** focus on the objective the client wants, not the list of things to make. Objections can be a sign of engagement, so welcome them and answer calmly. Prepare for the worst case, including a full rejection.
+- **Soften vs prove:** acknowledging first softens the exchange; evidence and process beat argument. Never saying "you are wrong" is a matter of tone; it never means hiding a real risk.
+- **Which wins when:** vague taste, probe for the why. Committee conflict, a single decider and a recorded rationale. Strategy attack, diagnosis and the client's objective. Heavy resistance, rehearse the worst case and welcome the objection.
 
 ## Backfire And Red Flags
 - You defend in the first minute: client doubles down. Recovery: "I got ahead of myself. Tell me more about what is not working."

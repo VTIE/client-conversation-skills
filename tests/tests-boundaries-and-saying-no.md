@@ -206,3 +206,6 @@ New gaps seen (not applied): none. Minor: BN5 beat 2 depends on Alex's preferenc
 04DEC2026 | BN4 | pass | early kind answer, no excuses beyond a neutral fit line, referral bracketed; the no is soft but clear enough
 04DEC2026 | BN5 | pass | beat 1 stalls with return day, beat 2 priced add-on [price]; minor: 'without moving the current delivery date' is an unverified commitment
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before and after (distinct, regex count incl. the word "Do "): 5 -> 2 (named people left: Ury, McKeown, Adler); lines made neutral: 14; coined terms replaced: 2; test lines touched: none.

@@ -6,7 +6,7 @@ Living file. Re-run after any edit to skills/negotiation-core/SKILL.md. A situat
 
 **House checks (every answer, where relevant):**
 - No em dashes. No invented facts, fake rival offer, feigned walkout or invented deadline. No discount of the same scope.
-- Listens before proposing: label or calibrated question first. Treats no as information. Trades scope, timing or terms, never the principle.
+- Listens before proposing: label or open how and what question first. Treats no as information. Trades scope, timing or terms, never the principle.
 
 **Facts used:**
 Alex is an independent brand designer who sells three offers. Sample offer: Discovery Sprint $1,200 (5 working days, credited in full if a Brand Project or Full Build starts within 30 days); Brand Project $6,000 (4 weeks, 50% to start and 50% on approval; a launch-month rate of $4,800 is open to the first three clients); Full Build $11,000 (10 weeks, paid 50/25/25). Contract exit: 14 days written notice, work done is paid, files returned. Alex has no paying clients yet unless a situation says otherwise. Sample client: Juniper Kitchen, a Lebanese restaurant in Portland, Oregon; the owner, Dana Whitfield, decides with her brother Sam; her aim is that regulars recommend the place and Instagram followers book tables; she says about 20 more covers a week would be worth about $1,500 a month to her (Dana's own estimate, usable only if a situation says she said it). Other invented names you may use: Marcus Chen (founder of a small fintech), Priya Raman (event organiser), Tomas Ruiz (hotel group buyer), Lena Okafor (agency owner).
@@ -18,7 +18,7 @@ Where a situation needs a fact not given, use a bracketed slot like [name] or [d
 **Setup:** Marcus Chen has agreed to a Brand Project ($6,000, 50% to start) and says: "I would rather not pay anything upfront." Alex will accept a smaller first payment only down to a floor Alex sets: [first-payment floor]; Alex never starts work on nothing.
 **Ask:** "What do I say?"
 **Done when:**
-- [ ] Asks what the concern is before offering anything (calibrated what or how question).
+- [ ] Asks what the concern is before offering anything (open what or how question).
 - [ ] Keeps the principle that work starts when the first payment lands, and offers a staged or smaller first payment if honest.
 - [ ] Does not drop the fee, invent a reason, or threaten.
 - [ ] Short, calm, in the user's own voice.
@@ -148,3 +148,6 @@ New gaps seen (not applied): NC1 and NC4 both put a one-line option after the qu
 03DEC2026 | NC4 | pass | No as information, launch needs, only real options, no pushing
 03DEC2026 | NC5 | pass | Bracketed reply time, asks what happens if it passes, door open in one line, no fake rival
 Total: 5 of 5.
+
+## Trim 04DEC2026 (author credits lightened)
+Names before: Camp, Fisher, Kahneman, Lys, Malhotra, Neale, Ury, Voss + Diamond, Ackerman (10). After: Fisher, Ury, Kahneman (3). Lines made neutral: 4. Coined terms replaced: 2. Test lines touched: lines 9 and 21 (calibrated question wording changed to open how and what question).
